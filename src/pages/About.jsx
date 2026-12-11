@@ -1,143 +1,339 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
+import { useSite } from "../site/SiteContext.jsx";
 
-export default function About() {
+const ArrowIcon = ({ className = "w-5 h-5" }) => (
+  <svg
+    className={className}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M7 17 17 7M7 7h10v10" />
+  </svg>
+);
+
+function SectionLabel({ children, light = false }) {
   return (
-    <div className="bg-[#F5F2E9] text-[#17352B] font-sans overflow-hidden">
-      
-      {/* 1. Hero Section */}
-      <section className="relative max-w-7xl mx-auto px-6 py-16 md:py-24 flex flex-col md:flex-row items-center gap-12">
-        <div className="md:w-1/2 z-10">
-          <span className="inline-block bg-[#DFE9DF] text-[#176B50] text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
-            About Us
-          </span>
-          <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
-            More Than a Store... <br />
-            <span className="text-[#D98243]">A Trusted Companion</span>
-          </h1>
-          <p className="text-[#65766D] text-lg mb-8 max-w-md leading-relaxed">
-            At FAQiRi, we believe in quality, trust and a better shopping experience for everyone.
-          </p>
-          <Link 
-            to="/shop" 
-            className="inline-flex items-center gap-2 bg-[#176B50] text-white px-8 py-3.5 rounded-full font-medium hover:bg-[#12503B] transition-colors"
-          >
-            Discover Our Story
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-          </Link>
-        </div>
-        
-        {/* Hero Image Placeholder (You can replace src with your actual image) */}
-        <div className="md:w-1/2 relative">
-          <div className="absolute inset-0 bg-[#176B50] rounded-tl-[100px] rounded-br-[100px] -m-4 opacity-10"></div>
-          <img 
-            src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-            alt="FAQiRi Brand" 
-            className="relative z-10 w-full rounded-tl-[80px] rounded-br-[80px] object-cover shadow-xl"
-          />
-        </div>
-      </section>
-
-      {/* 2. Our Story Section */}
-      <section className="max-w-7xl mx-auto px-6 py-20">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
-          
-          {/* Image */}
-          <div className="lg:w-1/2 relative">
-             <img 
-              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="Our Journey" 
-              className="rounded-3xl shadow-lg w-full object-cover h-[400px]"
-            />
-            {/* Decorative leaf */}
-            <svg className="absolute -top-6 -left-6 w-12 h-12 text-[#176B50] opacity-30" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
-          </div>
-
-          {/* Text Content */}
-          <div className="lg:w-1/2">
-            <div className="flex items-center gap-4 mb-4">
-              <div className="h-px w-12 bg-[#D98243]"></div>
-              <span className="text-[#D98243] font-semibold uppercase tracking-wider text-sm">Our Story</span>
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-[#17352B]">
-              The Journey of FAQiRi
-            </h2>
-            <div className="space-y-4 text-[#65766D] leading-relaxed mb-8">
-              <p>
-                FAQiRi was born from a simple idea: to make online shopping easier, smarter and more enjoyable. We started with a passion for innovation and a commitment to our customers, and today, we're proud to be a growing online store you can rely on.
-              </p>
-              <p>
-                فقیری؛ با نگاهی نو به تجارت، برای خریدی آسان‌تر و مطمئن‌تر. فعالیت خود را در سال ۲۰۲۲ با هدف خدمت‌رسانی به مردم آغاز کرد و در تاریخ ۲۹ نوامبر ۲۰۲۴ هویت مستقل خود را معرفی نمود. در سال ۲۰۲۶ با رویکردی تازه، تمرکز خود را بر تجارت آنلاین و عرضه محصولات متنوع گذاشته است.
-              </p>
-            </div>
-            <button className="border border-[#176B50] text-[#176B50] px-8 py-3 rounded-full font-medium hover:bg-[#176B50] hover:text-white transition-colors flex items-center gap-2">
-              Learn More
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. Values / Features Cards (Using bg-surface) */}
-      <section className="bg-[#EBF0E8] py-16">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-             <div className="flex items-center justify-center gap-4 mb-4">
-              <div className="h-px w-8 bg-[#D98243]"></div>
-              <span className="text-[#D98243] font-semibold uppercase tracking-wider text-sm">Our Values</span>
-              <div className="h-px w-8 bg-[#D98243]"></div>
-            </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#17352B]">What Makes FAQiRi Special?</h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: 'Innovation', desc: 'Always bringing something new.', icon: 'M13 10V3L4 14h7v7l9-11h-7z' },
-              { title: 'Customer First', desc: 'Your happiness is our priority.', icon: 'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z' },
-              { title: 'Reliability', desc: 'Shop with complete confidence.', icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z' },
-              { title: 'A Better Tomorrow', desc: 'Together for a more sustainable world.', icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064' },
-            ].map((item, idx) => (
-              <div key={idx} className="bg-[#DFE9DF] p-8 rounded-3xl text-center hover:-translate-y-1 transition-transform duration-300">
-                <div className="w-14 h-14 mx-auto bg-white rounded-full flex items-center justify-center mb-6 text-[#176B50] shadow-sm">
-                  <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={item.icon}></path></svg>
-                </div>
-                <h3 className="text-xl font-bold text-[#17352B] mb-3">{item.title}</h3>
-                <p className="text-[#65766D] text-sm leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Newsletter Section */}
-      <section className="max-w-7xl mx-auto px-6 py-16">
-        <div className="bg-[#176B50] rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
-          {/* Decorative background shape */}
-          <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-5 rounded-full -mr-20 -mt-20"></div>
-          
-          <div className="md:w-1/2 relative z-10">
-            <h2 className="text-3xl font-bold text-white mb-3">Join the FAQiRi Family</h2>
-            <p className="text-[#EBF0E8]">Be the first to know about new products, special offers and more!</p>
-          </div>
-          
-          <div className="md:w-1/2 w-full relative z-10">
-            <form className="flex w-full bg-white rounded-full p-1.5 shadow-lg">
-              <input 
-                type="email" 
-                placeholder="Your Email Address" 
-                className="flex-1 bg-transparent px-6 py-3 outline-none text-[#17352B]"
-              />
-              <button 
-                type="submit" 
-                className="bg-[#D98243] hover:bg-[#c47235] text-white w-12 h-12 rounded-full flex items-center justify-center transition-colors shrink-0"
-              >
-                <svg className="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
-              </button>
-            </form>
-          </div>
-        </div>
-      </section>
-
+    <div
+      className={`flex items-center gap-3 text-xs font-bold tracking-[0.18em] uppercase ${
+        light ? "text-[#E5B17E]" : "text-[#B86D37]"
+      }`}
+    >
+      <span className={`w-8 h-px ${light ? "bg-[#E5B17E]" : "bg-[#B86D37]"}`} />
+      {children}
     </div>
   );
 }
+
+function About() {
+  const { lang } = useSite();
+  const isFa = lang === "fa";
+
+  const content = {
+    fa: {
+      about: "درباره FAQiRi",
+      heroTitle: "فراتر از خرید و فروش",
+      heroHighlight: "فرصتی برای رشد و ارتباط.",
+      heroDescription:
+        "ما باور داریم تجارت باید برای همه آسان‌تر، در دسترس‌تر و پربازده‌تر باشد. FAQiRi با همین باور شکل گرفت؛ برای پیوند دادن خریداران و فروشندگان و گسترش فرصت‌های تجارت آنلاین در افغانستان.",
+      storyButton: "داستان ما",
+      shopButton: "مشاهده بازار",
+      philosophy: "دیدگاه ما",
+      philosophyLine1: "تجارت آسان‌تر،",
+      philosophyLine2: "فرصت‌های بیشتر.",
+      journey: "مسیر ما",
+      journeyYears: "تجربه، یادگیری و تحول",
+
+      storyLabel: "داستان ما",
+      storyTitle1: "داستانی از",
+      storyHighlight: "یک ایده",
+      storyTitle2: "تا یک چشم‌انداز بزرگ‌تر.",
+      storyIntro:
+        "مسیر FAQiRi تنها یک داستان تجارتی نیست؛ روایتی از تجربه، یادگیری و تلاش برای ساختن راهی بهتر در دنیای تجارت است.",
+
+      storyParagraphs: [
+        <>
+          FAQiRi با یک باور شکل گرفت: تجارت باید برای همه آسان‌تر، در دسترس‌تر و
+          پربازده‌تر باشد. این مجموعه به ابتکار و بنیان‌گذاری{" "}
+          <strong className="text-[#17352B]">قیس فقیرزاده</strong> در سال ۲۰۲۲
+          پایه‌گذاری شد؛ با ایده‌ای برای ایجاد فرصت‌های بیشتر، آسان‌سازی خرید و
+          فروش و فراهم‌کردن راه‌های بهتر برای ارتباط میان خریداران و فروشندگان.
+        </>,
+        <>
+          در سال ۲۰۲۳، این ایده با همکاری سمرالدین وارد مرحله عملی شد و فعالیت
+          خود را از طریق صفحه «پایتخت مارکیت» با عرضه محصولات مختلف آغاز کرد. پس
+          از کسب تجربه، در تاریخ ۲۹ نوامبر ۲۰۲۴ برند FAQiRi به‌صورت رسمی در
+          شبکه‌های اجتماعی معرفی شد. در ادامه، با همکاری آقای صدیقی، فعالیت در
+          زمینه عرضه محصولات خانگی و کالاهای متنوع گسترش یافت.
+        </>,
+        <>
+          در سال ۲۰۲۵، با همکاری صفی‌الله از ولایت کندز، فعالیت حضوری در مجیدی
+          مارکیت شهر مزارشریف گسترش یافت. در این مرحله، یک دفتر تجارتی با تیمی
+          حدود ۵۰ نفر ایجاد شد؛ اما به دلیل محدودیت بودجه و کمبود تجربه در
+          مدیریت و توسعه یک ساختار بزرگ، فعالیت دفتر پس از دو ماه متوقف گردید.
+          این تجربه درس‌های ارزشمندی درباره برنامه‌ریزی، مدیریت منابع و اهمیت
+          زیرساخت‌های پایدار برای ما به همراه داشت.
+        </>,
+        <>
+          اکنون در دسامبر ۲۰۲۶، FAQiRi با تکیه بر تجربه‌های گذشته و دیدگاهی
+          تازه، فصل جدیدی از فعالیت خود را آغاز می‌کند؛ این بار با تمرکز بر
+          ایجاد یک بستر آنلاین برای ارتباط آسان‌تر میان خریداران و فروشندگان.
+        </>,
+      ],
+
+      ctaLabel: "آینده تجارت",
+      ctaTitle: "آینده تجارت را",
+      ctaHighlight: "با هم می‌سازیم.",
+      ctaDescription:
+        "ما فقط به فروش امروز فکر نمی‌کنیم؛ برای گسترش تجارت آنلاین و ایجاد فرصت‌های بیشتر در افغانستان تلاش می‌کنیم.",
+      ctaButton: "ورود به بازار FAQiRi",
+      slogan: "تجارت آسان‌تر، فرصت‌های بیشتر با FAQiRi.",
+    },
+
+    en: {
+      about: "ABOUT FAQiRi",
+      heroTitle: "More Than Buying and Selling",
+      heroHighlight: "An Opportunity to Grow and Connect.",
+      heroDescription:
+        "We believe commerce should be easier, more accessible, and more rewarding for everyone. FAQiRi was built on this belief: connecting buyers and sellers while expanding opportunities for online commerce in Afghanistan.",
+      storyButton: "Our Story",
+      shopButton: "Explore Marketplace",
+      philosophy: "OUR PHILOSOPHY",
+      philosophyLine1: "Easier Commerce,",
+      philosophyLine2: "More Opportunities.",
+      journey: "OUR JOURNEY",
+      journeyYears: "Experience, Learning & Transformation",
+
+      storyLabel: "OUR STORY",
+      storyTitle1: "A Story of",
+      storyHighlight: "One Idea",
+      storyTitle2: "Growing Into a Bigger Vision.",
+      storyIntro:
+        "FAQiRi is more than a business story. It is a journey of experience, learning, and continuous effort to create a better path for commerce.",
+
+      storyParagraphs: [
+        <>
+          FAQiRi began with a simple belief: commerce should be easier, more
+          accessible, and more rewarding for everyone. The initiative was
+          founded by <strong className="text-[#17352B]">Qais Faqiry</strong> in
+          2022, with the idea of creating more opportunities, simplifying buying
+          and selling, and building better connections between buyers and
+          sellers.
+        </>,
+        <>
+          In 2023, the idea moved into practice through collaboration with
+          Samaruddin, starting with the "Paytakht Market" social media page and
+          the sale of various products. After gaining practical experience, the
+          FAQiRi brand was officially introduced on social media on November 29,
+          2024. Later, cooperation with Mr. Siddiqi helped expand the range of
+          household products and other goods.
+        </>,
+        <>
+          In 2025, in collaboration with Safiullah from Kunduz, our in-person
+          activities expanded at Majidi Market in Mazar-e-Sharif. A business
+          office was established with a team of around 50 people. However, due
+          to budget limitations and limited experience in managing and
+          developing a larger business structure, office operations stopped
+          after two months. This experience taught us valuable lessons about
+          planning, resource management, and the importance of sustainable
+          infrastructure.
+        </>,
+        <>
+          Now, in December 2026, FAQiRi is beginning a new chapter, building on
+          past experience with a broader vision: creating an online marketplace
+          that makes connections between buyers and sellers easier and more
+          accessible.
+        </>,
+      ],
+
+      ctaLabel: "THE FUTURE OF COMMERCE",
+      ctaTitle: "Building the Future of Commerce",
+      ctaHighlight: "Together.",
+      ctaDescription:
+        "We are not focused only on today's sales. We are working to expand online commerce and create more opportunities across Afghanistan.",
+      ctaButton: "Explore FAQiRi Marketplace",
+      slogan: "FAQiRi — Easier Commerce, More Opportunities.",
+    },
+  };
+
+  const t = content[lang] || content.en;
+
+  return (
+    <main
+      dir={isFa ? "rtl" : "ltr"}
+      lang={lang}
+      className="faqiri-about overflow-hidden bg-[#F8F7F2] text-[#17352B]"
+    >
+      {/* HERO */}
+      <section className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-14 sm:px-8 md:pb-28 md:pt-24 lg:px-16">
+        <div
+          className={`pointer-events-none absolute top-12 h-72 w-72 rounded-full bg-[#D98243]/[0.07] blur-3xl ${
+            isFa ? "left-0" : "right-0"
+          }`}
+        />
+
+        <div className="relative grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+          <div
+            className={`${isFa ? "order-2 lg:order-1 text-right" : "order-1 lg:order-1 text-left"}`}
+          >
+            <SectionLabel>{t.about}</SectionLabel>
+
+            <h1
+              className={`mt-7 ${
+                isFa
+                  ? "max-w-[17ch] text-balance text-[2.05rem] font-bold leading-[1.32] tracking-tight sm:text-[2.65rem] lg:text-[3rem] xl:text-[3.1rem]"
+                  : "max-w-[13ch] text-[2.35rem] font-extrabold leading-[1.14] tracking-[-0.045em] sm:text-[3rem] lg:text-[3.35rem] xl:text-[3.65rem]"
+              }`}
+            >
+              {t.heroTitle}
+              <span className="block text-[#B86D37]">{t.heroHighlight}</span>
+            </h1>
+
+            <p className="mt-7 max-w-xl text-base leading-8 text-[#64766D] md:text-[1.0625rem]">
+              {t.heroDescription}
+            </p>
+
+            <div className="mt-9 flex flex-wrap gap-4">
+              <a
+                href="#our-story"
+                className="inline-flex items-center gap-3 rounded-full bg-[#176B50] px-7 py-4 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#12503B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#176B50]"
+              >
+                {t.storyButton}
+                <ArrowIcon
+                  className={`h-5 w-5 ${isFa ? "rotate-0" : "rotate-0"}`}
+                />
+              </a>
+
+              <Link
+                to="/shop"
+                className="inline-flex items-center gap-3 rounded-full border border-[#176B50]/25 px-7 py-4 font-semibold text-[#176B50] transition-all duration-300 hover:-translate-y-1 hover:border-[#176B50]"
+              >
+                {t.shopButton}
+                <ArrowIcon />
+              </Link>
+            </div>
+
+          </div>
+
+          <div
+            className={`${isFa ? "order-1 lg:order-2" : "order-2 lg:order-2"} relative`}
+          >
+            <div
+              className={`absolute -top-5 h-32 w-32 rounded-tl-[55px] rounded-br-[55px] border border-[#D98243]/30 ${
+                isFa ? "-right-5" : "-left-5"
+              }`}
+            />
+
+            <div className="relative overflow-hidden rounded-tl-[100px] rounded-br-[100px] bg-[#E7E9DF] shadow-[0_25px_70px_rgba(23,53,43,0.12)]">
+              <img
+                src="/images/brand/faqiri-about-brand.png"
+                alt={
+                  isFa
+                    ? "نشان فقیری روی پس‌زمینهٔ سبز و طلایی"
+                    : "FAQiRi emblem on an emerald and gold background"
+                }
+                className="aspect-square w-full object-cover object-center"
+                loading="eager"
+              />
+
+            </div>
+
+            <div
+              className={`absolute -bottom-6 rounded-2xl border border-[#17352B]/5 bg-white px-6 py-5 shadow-xl ${
+                isFa ? "-left-3 sm:-left-8" : "-right-3 sm:-right-8"
+              }`}
+            >
+              <p className="text-xs text-[#8A968F]">{t.journey}</p>
+              <p
+                className="mt-1 text-2xl font-extrabold text-[#176B50]"
+                dir="ltr"
+              >
+                2022 — 2026
+              </p>
+              <p className="mt-1 text-xs text-[#64766D]">{t.journeyYears}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* OUR STORY */}
+      <section id="our-story" className="scroll-mt-24 bg-white py-20 md:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-16">
+          <div className="mb-10">
+            <SectionLabel>{t.storyLabel}</SectionLabel>
+          </div>
+
+          <h2 className="mb-8 max-w-5xl text-start text-balance text-[2rem] font-bold leading-[1.2] tracking-tight sm:text-[2.25rem] lg:text-[2.65rem]">
+            {t.storyTitle1}
+            <span className="text-[#B86D37]"> {t.storyHighlight}</span>
+            <br />
+            {t.storyTitle2}
+          </h2>
+
+          <div className="mb-10 h-1 w-20 rounded-full bg-[#D98243]" />
+
+          <p className="mb-10 max-w-5xl text-start text-base leading-7 text-[#64766D]">
+            {t.storyIntro}
+          </p>
+
+          <div className="grid items-start gap-x-12 gap-y-8 text-start text-[#64766D] lg:grid-cols-2">
+            {[t.storyParagraphs.slice(0, 2), t.storyParagraphs.slice(2)].map(
+              (column, columnIndex) => (
+                <div key={columnIndex} className="space-y-6">
+                  {column.map((paragraph, index) => (
+                    <p key={index} className="text-base leading-7">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              ),
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* FINAL CTA */}
+      <section className="bg-white py-14 md:py-20">
+        <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-16">
+          <div className="relative overflow-hidden border border-[#2D8065] bg-gradient-to-br from-[#176B50] to-[#12503B] px-6 py-12 text-center sm:px-10 md:px-16 md:py-14">
+            <div className="relative mx-auto max-w-3xl">
+              <div className="flex justify-center">
+                <SectionLabel light>{t.ctaLabel}</SectionLabel>
+              </div>
+
+              <h2 className="mt-6 text-[2.15rem] font-bold leading-[1.2] text-white sm:text-[2.5rem] md:text-[2.85rem]">
+                {t.ctaTitle}
+                <span className="block text-[#F0C89F]">{t.ctaHighlight}</span>
+              </h2>
+
+              <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-[1.0625rem]">
+                {t.ctaDescription}
+              </p>
+
+              <div className="mt-7 flex justify-center">
+                <Link
+                  to="/shop"
+                  className="inline-flex items-center gap-3 bg-[#F4F0E6] px-7 py-3.5 font-bold text-[#0B1714] transition-colors duration-200 hover:bg-[#E8D8BC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F0C89F]"
+                >
+                  {t.ctaButton}
+                  <ArrowIcon />
+                </Link>
+              </div>
+
+              <p className="mt-7 text-sm font-medium text-white/70">
+                {t.slogan}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+export default About;

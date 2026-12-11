@@ -1,2 +1,42 @@
-import {Link,useParams} from 'react-router-dom';import {products} from '../data/products.js';
-export default function ProductDetails(){const{id}=useParams();const p=products.find(x=>x.id===id);if(!p)return <section className="page faqiri-container"><h1>Product not found</h1><Link to="/shop">Back to shop</Link></section>;return <section className="page faqiri-container"><div className="card"><div className="product-art">{p.icon}</div><h1>{p.name}</h1><p className="muted">{p.category}</p><p>{p.description}</p><p className="muted">Price and availability are not confirmed in this demo.</p><Link className="button" to={`/order/${p.id}`}>Continue to order form</Link></div></section>}
+import { useNavigate, useParams } from "react-router-dom";
+
+import ProductPage from "../components/shop/ProductPage.jsx";
+import { ShopRuntime, useShop } from "../components/shop/ShopRuntime.jsx";
+
+function ProductDetailsPage() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+  const shop = useShop();
+  const product = shop.products.find((item) => String(item.id) === id);
+
+  if (!product) {
+    return (
+      <div className="pdp">
+        <div className="crumbs">{shop.fa ? "محصول پیدا نشد" : "Product not found"}</div>
+        <button className="btn" onClick={() => navigate("/shop")}>{shop.t.back}</button>
+      </div>
+    );
+  }
+
+  return (
+    <ProductPage
+      key={product.id}
+      p={product}
+      t={shop.t}
+      lang={shop.lang}
+      num={shop.num}
+      money={shop.money}
+      onAdd={shop.onAdd}
+      onOpen={shop.onOpen}
+      onHome={shop.onHome}
+    />
+  );
+}
+
+export default function ProductDetails() {
+  return (
+    <ShopRuntime>
+      <ProductDetailsPage />
+    </ShopRuntime>
+  );
+}

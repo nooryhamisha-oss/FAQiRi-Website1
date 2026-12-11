@@ -1,0 +1,13 @@
+// Delivery zones and prices (AFN), transcribed from the Mazar-i-Sharif delivery price map.
+// [persian, english, price, group]   group: axis = main squares (chowk), area = neighbourhoods
+const Z = [
+  ['چوک میدان', 'Chowk-e Maidan', 100, 'axis'], ['چوک الفتح', 'Chowk-e Al-Fath', 80, 'axis'], ['چوک فردوسی', 'Chowk-e Ferdowsi', 70, 'axis'], ['چوک سنجارکی', 'Chowk-e Sanjarki', 50, 'axis'],
+  ['مسلخ', 'Maslakh', 100, 'axis'], ['کوچه صفری دشت شور', 'Kocha-ye Safari, Dasht-e Shor', 80, 'axis'], ['چوک خبرنگار', 'Chowk-e Khabarnegar', 70, 'axis'], ['چوک الگوزی', 'Chowk-e Alguzi', 50, 'axis'],
+  ['سیلو پوسته', 'Silo Posta', 100, 'axis'], ['چوک شمع', 'Chowk-e Shama', 80, 'axis'], ['چوک نور', 'Chowk-e Noor', 70, 'axis'], ['چوک ذبیح الله', 'Chowk-e Zabihullah', 50, 'axis'],
+  ['دروازه بلخ', 'Darwaza-ye Balkh', 50, 'axis'], ['چوک برکت', 'Chowk-e Barakat', 70, 'axis'], ['چوک سلیم', 'Chowk-e Salim', 80, 'axis'], ['چوک شیرآباد', 'Chowk-e Shirabad', 100, 'axis'],
+  ['امانی', 'Amani', 100, 'area'], ['انصاری', 'Ansari', 100, 'area'], ['ایشانی', 'Ishani', 100, 'area'], ['شهرک متحد', 'Shahrak-e Muttahid', 100, 'area'], ['پل تصدی', 'Pul-e Tasdi', 100, 'area'], ['شهرک صفا', 'Shahrak-e Safa', 100, 'area'], ['نورخدا', 'Noor Khuda', 100, 'area'],
+  ['کارته وحدت', 'Karta-e Wahdat', 100, 'area'], ['علی آباد', 'Ali Abad', 150, 'area'], ['پسته مزار', 'Pista Mazar', 150, 'area'], ['قرارگاه جمعه سک', 'Qararga-e Jumma Sak', 100, 'area'], ['علی چوپان', 'Ali Chopan', 120, 'area'], ['نصرت آباد', 'Nusrat Abad', 150, 'area'], ['سجادیه', 'Sajadiya', 100, 'area'], ['کارته سینا', 'Karta-e Sina', 100, 'area'], ['شهرک امیری', 'Shahrak-e Amiri', 100, 'area'], ['عده کابل', 'Ada-e Kabul', 100, 'area'],
+  ['یکه توت', 'Yaka Toot', 150, 'area'], ['مال بازار', 'Mal Bazar', 130, 'area'], ['دشت شور', 'Dasht-e Shor', 100, 'area'], ['نوشاد', 'Noshad', 150, 'area'], ['پاین قشلاق', 'Pain Qeshlaq', 150, 'area'], ['کارته عدالت', 'Karta-e Adalat', 100, 'area'], ['پروژه S', 'Project S', 100, 'area'], ['پروژه علم خان', 'Project Alam Khan', 150, 'area'], ['نوآباد', 'Naw Abad', 100, 'area'], ['عده شبرغان', 'Ada-e Sheberghan', 100, 'area'], ['زراعت', 'Zeraat', 100, 'area'],
+  ['نساجی', 'Nassaji', 130, 'area'], ['پروژه همدرد', 'Project Hamdard', 150, 'area'], ['بلاک های آریانا', 'Aryana Blocks', 100, 'area'], ['حوض صدف', 'Hawz-e Sadaf', 100, 'area'], ['جوی هاجر', 'Joy-e Hajar', 100, 'area'], ['یکه باغ', 'Yaka Bagh', 150, 'area'], ['میر ولی', 'Mir Wali', 100, 'area'], ['یلمرب', 'Yalmarab', 100, 'area'], ['کارته بابه شیرعلی', 'Karta-e Baba Sherali', 100, 'area'], ['فقرآباد', 'Faqr Abad', 100, 'area'], ['چوک هاشمی', 'Chowk-e Hashemi', 100, 'area'],
+]
+export const ZONES = Z.map(([fa, en, price, group], i) => ({ id: 'z' + i, fa, en, price, group }))

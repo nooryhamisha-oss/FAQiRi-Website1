@@ -1,0 +1,87 @@
+.faqiri-store-root {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-family: var(--font-sans, Inter, Vazirmatn, sans-serif);
+}
+
+.faqiri-store-root[data-theme="dark"] {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(900px 420px at 85% -5%, rgb(47 181 133 / 22%), transparent 70%),
+    radial-gradient(700px 400px at 0% 30%, rgb(245 154 35 / 6%), transparent 70%);
+}
+
+.faqiri-store-root[dir="rtl"],
+.faqiri-store-root[dir="rtl"] button,
+.faqiri-store-root[dir="rtl"] input,
+.faqiri-store-root[dir="rtl"] select,
+.faqiri-store-root .card h3,
+.faqiri-store-root .cartbtn em {
+  font-family: var(--font-sans, Vazirmatn, Inter, sans-serif);
+}
+
+@media (max-width: 960px) {
+  .faqiri-store-root .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 3.75rem);
+  }
+
+  .faqiri-store-root .layout,
+  .faqiri-store-root .pdp {
+    padding-inline: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .faqiri-store-root .hero {
+    min-height: 280px;
+    padding: 28px 16px;
+  }
+
+  .faqiri-store-root .hero h1 {
+    font-size: clamp(2.1rem, 10vw, 3rem);
+  }
+
+  .faqiri-store-root .hero p {
+    margin-bottom: 16px;
+  }
+
+  .faqiri-store-root .cats {
+    padding: 16px;
+    gap: 10px;
+  }
+
+  .faqiri-store-root .layout,
+  .faqiri-store-root .pdp {
+    padding-inline: 16px;
+  }
+
+  .faqiri-store-root .bar {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .faqiri-store-root .barr {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .faqiri-store-root .search {
+    width: min(100%, 220px);
+  }
+
+  .faqiri-store-root .item {
+    grid-template-columns: 50px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .faqiri-store-root .mini {
+    width: 50px;
+    height: 50px;
+  }
+
+  .faqiri-store-root .buy h1 {
+    font-size: clamp(1.7rem, 8vw, 2.25rem);
+    overflow-wrap: anywhere;
+  }
+}

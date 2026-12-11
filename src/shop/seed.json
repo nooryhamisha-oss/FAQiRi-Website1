@@ -1,0 +1,1171 @@
+{
+  "products": [
+    {
+      "id": 3,
+      "cat": "electronics",
+      "name": {
+        "en": "Portable Rechargeable Blender (380 ml)",
+        "fa": "Ù…Ø®Ù„ÙˆØ·â€ŒÚ©Ù† Ø´Ø§Ø±Ú˜ÛŒ Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Û³Û¸Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±)"
+      },
+      "desc": {
+        "en": "Available in 4 colours (green, pink, blue, purple)\n- Available in 4 colours (green\n- pink\n- blue\n- purple)",
+        "fa": "Ù…ÙˆØ¬ÙˆØ¯ Ø¯Ø± Û´ Ø±Ù†Ú¯ (Ø³Ø¨Ø²ØŒ ØµÙˆØ±ØªÛŒØŒ Ø¢Ø¨ÛŒØŒ Ø¨Ù†ÙØ´)\n- Ù…ÙˆØ¬ÙˆØ¯ Ø¯Ø± Û´ Ø±Ù†Ú¯ (Ø³Ø¨Ø²\n- ØµÙˆØ±ØªÛŒ\n- Ø¢Ø¨ÛŒ\n- Ø¨Ù†ÙØ´)"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "special",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/3.png",
+        "/images/products/brand/Colorful%20Portable%20Blenders%20with%20Fresh%20Fruit.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Special price",
+        "fa": "Ù‚ÛŒÙ…Øª ÙˆÛŒÚ˜Ù‡"
+      }
+    },
+    {
+      "id": 4,
+      "cat": "electronics",
+      "name": {
+        "en": "Portable Rechargeable Juicer (HP-9)",
+        "fa": "Ø¢Ø¨Ù…ÛŒÙˆÙ‡â€ŒØ³Ø§Ø² Ø´Ø§Ø±Ú˜ÛŒ Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Ù…Ø¯Ù„ HP-9)"
+      },
+      "desc": {
+        "en": "600 ml capacity, 10 blades, 3000 mAh battery, digital display\\n- 600 ml capacity\\n- 10 blades\\n- 3000 mAh battery\\n- digital display",
+        "fa": "Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Û±Û° Ù¾Ø±Ù‡ØŒ Ø¨Ø§ØªØ±ÛŒ Û³Û°Û°Û°mAhØŒ Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„\\n- Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\\n- Û±Û° Ù¾Ø±Ù‡\\n- Ø¨Ø§ØªØ±ÛŒ Û³Û°Û°Û°mAh\\n- Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+      },
+      "price": 750,
+      "old": null,
+      "badge": "special",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/4.png",
+        "/images/products/brand/Magic%20Ice-Crushing%20Juicer%20Display.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Special price",
+        "fa": "Ù‚ÛŒÙ…Øª ÙˆÛŒÚ˜Ù‡"
+      }
+    },
+    {
+      "id": 5,
+      "cat": "electronics",
+      "name": {
+        "en": "Multi-function Electric Blender",
+        "fa": "Ù…Ø®Ù„ÙˆØ·â€ŒÚ©Ù† Ø¨Ø±Ù‚ÛŒ Ú†Ù†Ø¯Ú©Ø§Ø±Ù‡"
+      },
+      "desc": {
+        "en": "600 ml capacity, 10 blades, digital display\\n- 600 ml capacity\\n- 10 blades\\n- digital display",
+        "fa": "Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Û±Û° Ù¾Ø±Ù‡ØŒ Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„\\n- Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\\n- Û±Û° Ù¾Ø±Ù‡\\n- Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+      },
+      "price": 900,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/brand/Bright%20Mango%20Kitchen%20Blender%20Display.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 6,
+      "cat": "electronics",
+      "name": {
+        "en": "Rechargeable Citrus Juicer",
+        "fa": "Ø¢Ø¨â€ŒÙ…Ø±Ú©Ø¨Ø§Øªâ€ŒÚ¯ÛŒØ± Ø´Ø§Ø±Ú˜ÛŒ"
+      },
+      "desc": {
+        "en": "USB rechargeable, one-button use\n- USB rechargeable\n- one-button use",
+        "fa": "Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ USBØŒ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¨Ø§ ÛŒÚ© Ø¯Ú©Ù…Ù‡\n- Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ USB\n- Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¨Ø§ ÛŒÚ© Ø¯Ú©Ù…Ù‡"
+      },
+      "price": 550,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/6.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 8,
+      "cat": "electronics",
+      "name": {
+        "en": "PTC Desktop Electric Heater (WTH-N2013)",
+        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒ PTC (Ù…Ø¯Ù„ WTH-N2013)"
+      },
+      "desc": {
+        "en": "2000 W, desktop design, adjustable heat\n- 2000 W\n- desktop design\n- adjustable heat",
+        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ø·Ø±Ø§Ø­ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒØŒ ØªÙ†Ø¸ÛŒÙ… Ø­Ø±Ø§Ø±Øª\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\n- Ø·Ø±Ø§Ø­ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒ\n- ØªÙ†Ø¸ÛŒÙ… Ø­Ø±Ø§Ø±Øª"
+      },
+      "price": 1800,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/8.JPG"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Fixed price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø«Ø§Ø¨Øª"
+      }
+    },
+    {
+      "id": 9,
+      "cat": "electronics",
+      "name": {
+        "en": "Westinghouse Fan Electric Heater (WTH-N2036)",
+        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ ÙÙ†â€ŒØ¯Ø§Ø± ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ (Ù…Ø¯Ù„ WTH-N2036)"
+      },
+      "desc": {
+        "en": "2000 W, free-standing, space-saving design\n- 2000 W\n- free-standing\n- space-saving design",
+        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ø·Ø±Ø§Ø­ÛŒ Ø§ÛŒØ³ØªØ§Ø¯Ù‡ Ùˆ Ú©Ù…â€ŒØ¬Ø§\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\n- Ø·Ø±Ø§Ø­ÛŒ Ø§ÛŒØ³ØªØ§Ø¯Ù‡ Ùˆ Ú©Ù…â€ŒØ¬Ø§"
+      },
+      "price": 1800,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/9.jpg",
+        "/images/products/brand/Westinghouse%20Portable%20Heater%20Fan%20on%20Wooden%20Table.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 10,
+      "cat": "electronics",
+      "name": {
+        "en": "Westinghouse PTC Electric Heater (WTH-P13)",
+        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ PTC (Ù…Ø¯Ù„ WTH-P13)"
+      },
+      "desc": {
+        "en": "1500 W, PTC heating system\n- 1500 W\n- PTC heating system",
+        "fa": "ØªÙˆØ§Ù† Û±ÛµÛ°Û° ÙˆØ§ØªØŒ Ø³ÛŒØ³ØªÙ… Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ PTC\n- ØªÙˆØ§Ù† Û±ÛµÛ°Û° ÙˆØ§Øª\n- Ø³ÛŒØ³ØªÙ… Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ PTC"
+      },
+      "price": 1200,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/10.JPG"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 12,
+      "cat": "electronics",
+      "name": {
+        "en": "Westinghouse Portable Electric Heater (WTH-N2015)",
+        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ (Ù…Ø¯Ù„ WTH-N2015)"
+      },
+      "desc": {
+        "en": "2200 W, with carry handle\\n- 2200 W\\n- with carry handle",
+        "fa": "ØªÙˆØ§Ù† Û²Û²Û°Û° ÙˆØ§ØªØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø¯Ø³ØªÙ‡ Ø­Ù…Ù„\\n- ØªÙˆØ§Ù† Û²Û²Û°Û° ÙˆØ§Øª\\n- Ø¯Ø§Ø±Ø§ÛŒ Ø¯Ø³ØªÙ‡ Ø­Ù…Ù„"
+      },
+      "price": 950,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/12.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 13,
+      "cat": "electronics",
+      "name": {
+        "en": "Digital Standing Electric Heater (YND-2000R)",
+        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ù¾Ø§ÛŒÙ‡â€ŒØ¯Ø§Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ÛŒ (Ù…Ø¯Ù„ YND-2000R)"
+      },
+      "desc": {
+        "en": "2000 W, remote control, timer, 90Â° oscillation\\n- 2000 W\\n- remote control\\n- timer\\n- 90Â° oscillation",
+        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ú©Ù†ØªØ±Ù„ Ø§Ø² Ø±Ø§Ù‡ Ø¯ÙˆØ±ØŒ ØªØ§ÛŒÙ…Ø±ØŒ Ú†Ø±Ø®Ø´ Û¹Û° Ø¯Ø±Ø¬Ù‡\\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\\n- Ú©Ù†ØªØ±Ù„ Ø§Ø² Ø±Ø§Ù‡ Ø¯ÙˆØ±\\n- ØªØ§ÛŒÙ…Ø±\\n- Ú†Ø±Ø®Ø´ Û¹Û° Ø¯Ø±Ø¬Ù‡"
+      },
+      "price": 1900,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/13.png",
+        "/images/products/brand/Modern%20Electric%20Heater%20in%20Cozy%20Living%20Room.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Fixed price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø«Ø§Ø¨Øª"
+      }
+    },
+    {
+      "id": 14,
+      "cat": "electronics",
+      "name": {
+        "en": "Rechargeable Lint Remover",
+        "fa": "Ù¾Øªâ€ŒÚ¯ÛŒØ± (Ù¾Ø±Ø²Ú¯ÛŒØ±) Ù„Ø¨Ø§Ø³ Ø´Ø§Ø±Ú˜ÛŒ"
+      },
+      "desc": {
+        "en": "USB rechargeable, light and compact\n- USB rechargeable\n- light and compact",
+        "fa": "Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ Ú©Ø§Ø¨Ù„ USBØŒ Ø³Ø¨Ú© Ùˆ Ø¬Ù…Ø¹â€ŒÙˆØ¬ÙˆØ±\n- Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ Ú©Ø§Ø¨Ù„ USB\n- Ø³Ø¨Ú© Ùˆ Ø¬Ù…Ø¹â€ŒÙˆØ¬ÙˆØ±"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/14.JPG"
+      ],
+      "minQty": 1,
+      "deal": {
+        "qty": 2,
+        "price": 700
+      },
+      "note": {
+        "en": "Single 400 | 2 for 700 AFN",
+        "fa": "ØªÚ©ÛŒ Û´Û°Û° | Ø¯Ùˆ Ø¹Ø¯Ø¯ Û·Û°Û° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 15,
+      "cat": "electronics",
+      "name": {
+        "en": "Stainless Steel Electric Kettle 2 L",
+        "fa": "Ú©ØªØ±ÛŒ Ø¨Ø±Ù‚ÛŒ Ø§Ø³ØªÛŒÙ„ Û² Ù„ÛŒØªØ±ÛŒ"
+      },
+      "desc": {
+        "en": "2 L capacity, detachable base, auto shut-off\n- 2 L capacity\n- detachable base\n- auto shut-off",
+        "fa": "Ø¸Ø±ÙÛŒØª Û² Ù„ÛŒØªØ±ØŒ Ù¾Ø§ÛŒÙ‡ Ø¬Ø¯Ø§Ø´ÙˆÙ†Ø¯Ù‡ØŒ Ø®Ø§Ù…ÙˆØ´ÛŒ Ø®ÙˆØ¯Ú©Ø§Ø±\n- Ø¸Ø±ÙÛŒØª Û² Ù„ÛŒØªØ±\n- Ù¾Ø§ÛŒÙ‡ Ø¬Ø¯Ø§Ø´ÙˆÙ†Ø¯Ù‡\n- Ø®Ø§Ù…ÙˆØ´ÛŒ Ø®ÙˆØ¯Ú©Ø§Ø±"
+      },
+      "price": 450,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/15.jpg"
+      ],
+      "minQty": 1,
+      "deal": {
+        "qty": 2,
+        "price": 900
+      },
+      "note": {
+        "en": "Each 450 | 2 for 900 AFN",
+        "fa": "Ù‡Ø± Ø¹Ø¯Ø¯ Û´ÛµÛ° | Ø¯Ùˆ Ø¹Ø¯Ø¯ Û¹Û°Û° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 16,
+      "cat": "electronics",
+      "name": {
+        "en": "Electric Mattress Pad (Single)",
+        "fa": "Ø¯ÙˆØ´Ú© Ø¨Ø±Ù‚ÛŒ ÛŒÚ©â€ŒÙ†ÙØ±Ù‡"
+      },
+      "desc": {
+        "en": "Excellent heating, suitable for bedrooms\\n- Excellent heating\\n- suitable for bedrooms",
+        "fa": "Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨\\n- Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒ\\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨"
+      },
+      "price": 550,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%201.46.58%20PM.jpeg",
+        "/images/products/brand/WhatsApp%20mage%202026-12-10%20at%2011.46.59%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 17,
+      "cat": "electronics",
+      "name": {
+        "en": "Electric Mattress Pad (Double)",
+        "fa": "Ø¯ÙˆØ´Ú© Ø¨Ø±Ù‚ÛŒ Ø¯ÙˆÙ†ÙØ±Ù‡"
+      },
+      "desc": {
+        "en": "Excellent heating, suitable for bedrooms\\n- Excellent heating\\n- suitable for bedrooms",
+        "fa": "Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨\\n- Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒ\\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨"
+      },
+      "price": 650,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%201.46.59%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 18,
+      "cat": "care",
+      "name": {
+        "en": "Professional Medical & Sports Knee Support",
+        "fa": "Ø²Ø§Ù†ÙˆØ¨Ù†Ø¯ Ø·Ø¨ÛŒ Ùˆ ÙˆØ±Ø²Ø´ÛŒ Ø­Ø±ÙÙ‡â€ŒØ§ÛŒ"
+      },
+      "desc": {
+        "en": "3D knitted fabric, adjustable hook-and-loop strap\n- 3D knitted fabric\n- adjustable hook-and-loop strap",
+        "fa": "Ø¨Ø§ÙØª Ú©Ø´Ø¨Ø§Ù Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒØŒ Ø¨Ù†Ø¯ Ú†Ø³Ø¨ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…\n- Ø¨Ø§ÙØª Ú©Ø´Ø¨Ø§Ù Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒ\n- Ø¨Ù†Ø¯ Ú†Ø³Ø¨ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…"
+      },
+      "price": 300,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/18.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "300 AFN per pair",
+        "fa": "Ù‡Ø± Ø¬ÙˆØ±Ù‡ Û³Û°Û° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 19,
+      "cat": "care",
+      "name": {
+        "en": "Slimming Belt (Hot Shapers - Hot Belt Power)",
+        "fa": "Ú©Ù…Ø±Ø¨Ù†Ø¯ Ù„Ø§ØºØ±ÛŒ (Hot Shapers â€“ Hot Belt Power)"
+      },
+      "desc": {
+        "en": "Neotex fabric, suitable for 50 to 90 kg body weight\\n- Neotex fabric\\n- suitable for 50 to 90 kg body weight",
+        "fa": "Ù¾Ø§Ø±Ú†Ù‡ NeotexØŒ Ù…Ù†Ø§Ø³Ø¨ ÙˆØ²Ù† ÛµÛ° ØªØ§ Û¹Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ù…\\n- Ù¾Ø§Ø±Ú†Ù‡ Neotex\\n- Ù…Ù†Ø§Ø³Ø¨ ÙˆØ²Ù† ÛµÛ° ØªØ§ Û¹Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ù…"
+      },
+      "price": 350,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/19.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Fixed price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø«Ø§Ø¨Øª"
+      }
+    },
+    {
+      "id": 20,
+      "cat": "care",
+      "name": {
+        "en": "Electric Heating Pouch",
+        "fa": "Ù…Ø´Ú©ÙˆÙ„Ù‡ Ø¨Ø±Ù‚ÛŒ Ú¯Ø±Ù…â€ŒÚ©Ù†"
+      },
+      "desc": {
+        "en": "Soft and plush, low power consumption\\n- Soft and plush\\n- low power consumption",
+        "fa": "Ù†Ø±Ù… Ùˆ Ù¾Ø±Ø²Ø¯Ø§Ø±ØŒ Ù…ØµØ±Ù Ø¨Ø±Ù‚ Ú©Ù…\\n- Ù†Ø±Ù… Ùˆ Ù¾Ø±Ø²Ø¯Ø§Ø±\\n- Ù…ØµØ±Ù Ø¨Ø±Ù‚ Ú©Ù…"
+      },
+      "price": 300,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/20.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 21,
+      "cat": "care",
+      "name": {
+        "en": "Manual Breast Pump for Mothers",
+        "fa": "Ø´ÛŒØ±Ø¯ÙˆØ´ Ø¯Ø³ØªÛŒ Ù…Ø®ØµÙˆØµ Ù…Ø§Ø¯Ø±Ø§Ù†"
+      },
+      "desc": {
+        "en": "With milk collection bottle, light and portable\n- With milk collection bottle\n- light and portable",
+        "fa": "Ø¯Ø§Ø±Ø§ÛŒ Ø´ÛŒØ´Ù‡ Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ Ø´ÛŒØ±ØŒ Ø³Ø¨Ú© Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„\n- Ø¯Ø§Ø±Ø§ÛŒ Ø´ÛŒØ´Ù‡ Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ Ø´ÛŒØ±\n- Ø³Ø¨Ú© Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/21.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 22,
+      "cat": "care",
+      "name": {
+        "en": "Portable Nebulizer (Rechargeable)",
+        "fa": "Ù†Ø¨ÙˆÙ„Ø§ÛŒØ²Ø± Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Ø´Ø§Ø±Ú˜ÛŒ)"
+      },
+      "desc": {
+        "en": "For children and adults, USB rechargeable, quiet\\n- For children and adults\\n- USB rechargeable\\n- quiet",
+        "fa": "Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù† Ùˆ Ø¨Ø²Ø±Ú¯Ø³Ø§Ù„Ø§Ù†ØŒ Ø´Ø§Ø±Ú˜ÛŒ USBØŒ Ú©Ù…â€ŒØµØ¯Ø§\\n- Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù† Ùˆ Ø¨Ø²Ø±Ú¯Ø³Ø§Ù„Ø§Ù†\\n- Ø´Ø§Ø±Ú˜ÛŒ USB\\n- Ú©Ù…â€ŒØµØ¯Ø§"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/22.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 23,
+      "cat": "care",
+      "name": {
+        "en": "Fat-Burning Slimming Belt (Latbaz)",
+        "fa": "Ú©Ù…Ø±Ø¨Ù†Ø¯ Ø³Ù„ÙØ±Ø¯Ø§Ø± Ú†Ø±Ø¨ÛŒâ€ŒØ³ÙˆØ² Ù„Ø§Øªâ€ŒØ¨Ø§Ø²"
+      },
+      "desc": {
+        "en": "Suitable for workouts and daily activity",
+        "fa": "Ù…Ù†Ø§Ø³Ø¨ ØªÙ…Ø±ÛŒÙ† Ùˆ ÙØ¹Ø§Ù„ÛŒØª Ø±ÙˆØ²Ø§Ù†Ù‡"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/23.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 24,
+      "cat": "care",
+      "name": {
+        "en": "Medical Bunion Corrector (Original, Graduated)",
+        "fa": "Ø§Ù†Ø­Ø±Ø§Ùâ€ŒÚ¯ÛŒØ± Ø·Ø¨ÛŒ Ø´Ø³Øª Ù¾Ø§ (Ø¯Ø±Ø¬Ù‡â€ŒØ¯Ø§Ø± Ø§ØµÙ„ÛŒ)"
+      },
+      "desc": {
+        "en": "Soft and light, helps align the big toe\\n- Soft and light\\n- helps align the big toe",
+        "fa": "Ù†Ø±Ù… Ùˆ Ø³Ø¨Ú©ØŒ Ú©Ù…Ú© Ø¨Ù‡ ØªÙ†Ø¸ÛŒÙ… Ø´Ø³Øª Ù¾Ø§\\n- Ù†Ø±Ù… Ùˆ Ø³Ø¨Ú©\\n- Ú©Ù…Ú© Ø¨Ù‡ ØªÙ†Ø¸ÛŒÙ… Ø´Ø³Øª Ù¾Ø§"
+      },
+      "price": 500,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/24.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 25,
+      "cat": "care",
+      "name": {
+        "en": "Heated Knee Massager with Digital Display",
+        "fa": "Ø²Ø§Ù†ÙˆØ¨Ù†Ø¯ Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ Ùˆ Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ÛŒ"
+      },
+      "desc": {
+        "en": "Adjustable heating, massager and digital display\n- Adjustable heating\n- massager and digital display",
+        "fa": "Ú¯Ø±Ù…Ø§ÛŒØ´ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…ØŒ Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ùˆ ØµÙØ­Ù‡ Ù†Ù…Ø§ÛŒØ´ Ø¯ÛŒØ¬ÛŒØªØ§Ù„\n- Ú¯Ø±Ù…Ø§ÛŒØ´ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…\n- Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ùˆ ØµÙØ­Ù‡ Ù†Ù…Ø§ÛŒØ´ Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+      },
+      "price": 600,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/25.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 26,
+      "cat": "decor",
+      "name": {
+        "en": "Modern Stylish Desk Decor",
+        "fa": "Ø¯ÛŒÚ©ÙˆØ± Ø³Ø±Ù…ÛŒØ²ÛŒ Ù…Ø¯Ø±Ù† Ùˆ Ø´ÛŒÚ©"
+      },
+      "desc": {
+        "en": "Power bank and USB Type-C connection, various designs\\n- Power bank and USB Type-C connection\\n- various designs",
+        "fa": "Ø§ØªØµØ§Ù„ Ø¨Ù‡ Ù¾Ø§ÙˆØ±Ø¨Ø§Ù†Ú© Ùˆ USB Type-CØŒ Ø¯ÛŒØ²Ø§ÛŒÙ†â€ŒÙ‡Ø§ÛŒ Ù…ØªÙ†ÙˆØ¹\\n- Ø§ØªØµØ§Ù„ Ø¨Ù‡ Ù¾Ø§ÙˆØ±Ø¨Ø§Ù†Ú© Ùˆ USB Type-C\\n- Ø¯ÛŒØ²Ø§ÛŒÙ†â€ŒÙ‡Ø§ÛŒ Ù…ØªÙ†ÙˆØ¹"
+      },
+      "price": 290,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/26.png",
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%2011.46.56%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 27,
+      "cat": "decor",
+      "name": {
+        "en": "Fancy Bunny Night Light",
+        "fa": "Ú†Ø±Ø§Øº Ø®ÙˆØ§Ø¨ Ø®Ø±Ú¯ÙˆØ´ÛŒ ÙØ§Ù†ØªØ²ÛŒ"
+      },
+      "desc": {
+        "en": "Soft light, suitable for bedrooms and gifts\n- Soft light\n- suitable for bedrooms and gifts",
+        "fa": "Ù†ÙˆØ± Ù…Ù„Ø§ÛŒÙ…ØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨ Ùˆ Ù‡Ø¯ÛŒÙ‡\n- Ù†ÙˆØ± Ù…Ù„Ø§ÛŒÙ…\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨ Ùˆ Ù‡Ø¯ÛŒÙ‡"
+      },
+      "price": 450,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/27.JPG"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 28,
+      "cat": "decor",
+      "name": {
+        "en": "Star Crystal Table Lamp",
+        "fa": "Ú†Ø±Ø§Øº Ø±ÙˆÙ…ÛŒØ²ÛŒ Ú©Ø±ÛŒØ³ØªØ§Ù„ÛŒ Ø³ØªØ§Ø±Ù‡â€ŒØ§ÛŒ"
+      },
+      "desc": {
+        "en": "Colourful lights, touch control\n- Colourful lights\n- touch control",
+        "fa": "Ù†ÙˆØ±Ù‡Ø§ÛŒ Ø±Ù†Ú¯ÛŒØŒ Ù„Ù…Ø³ÛŒ\n- Ù†ÙˆØ±Ù‡Ø§ÛŒ Ø±Ù†Ú¯ÛŒ\n- Ù„Ù…Ø³ÛŒ"
+      },
+      "price": 390,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/28.jpg",
+        "/images/products/brand/Glowing%20Crystal%20Spheres%20on%20Wooden%20Bases.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 29,
+      "cat": "decor",
+      "name": {
+        "en": "Smart RGB Cool Mist Diffuser",
+        "fa": "Ø¯Ø³ØªÚ¯Ø§Ù‡ Ø¨Ø®ÙˆØ± Ø³Ø±Ø¯ RGB Ù‡ÙˆØ´Ù…Ù†Ø¯"
+      },
+      "desc": {
+        "en": "RGB lighting, reacts to sound and music, aroma diffuser\\n- RGB lighting\\n- reacts to sound and music\\n- aroma diffuser",
+        "fa": "Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ RGBØŒ ÙˆØ§Ú©Ù†Ø´ Ø¨Ù‡ ØµØ¯Ø§ Ùˆ Ù…ÙˆØ³ÛŒÙ‚ÛŒØŒ Ø®ÙˆØ´Ø¨ÙˆÚ©Ù†Ù†Ø¯Ù‡\\n- Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ RGB\\n- ÙˆØ§Ú©Ù†Ø´ Ø¨Ù‡ ØµØ¯Ø§ Ùˆ Ù…ÙˆØ³ÛŒÙ‚ÛŒ\\n- Ø®ÙˆØ´Ø¨ÙˆÚ©Ù†Ù†Ø¯Ù‡"
+      },
+      "price": 650,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/29.png",
+        "/images/products/brand/Rainbow%20Mist%20Diffuser%20with%20Bunny%20Accent.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 30,
+      "cat": "decor",
+      "name": {
+        "en": "Golden LED Curtain Lights (3x3 m)",
+        "fa": "Ø±ÛŒØ³Ù‡ Ù¾Ø±Ø¯Ù‡â€ŒØ§ÛŒ LED Ø·Ù„Ø§ÛŒÛŒ (Û³Ã—Û³ Ù…ØªØ±)"
+      },
+      "desc": {
+        "en": "10 LED strands, multiple lighting modes\n- 10 LED strands\n- multiple lighting modes",
+        "fa": "Û±Û° Ø±Ø¯ÛŒÙ Ø³ÛŒÙ… LEDØŒ Ú†Ù†Ø¯ Ø­Ø§Ù„Øª Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ\n- Û±Û° Ø±Ø¯ÛŒÙ Ø³ÛŒÙ… LED\n- Ú†Ù†Ø¯ Ø­Ø§Ù„Øª Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ"
+      },
+      "price": 400,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/30.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Single-unit price",
+        "fa": "Ù‚ÛŒÙ…Øª ØªÚ©ÛŒ"
+      }
+    },
+    {
+      "id": 31,
+      "cat": "decor",
+      "name": {
+        "en": "Rotating Galaxy Moon & Star Night Light",
+        "fa": "Ú†Ø±Ø§Øº Ø®ÙˆØ§Ø¨ Ú©Ù‡Ú©Ø´Ø§Ù†ÛŒ Ú†Ø±Ø®Ø´ÛŒ Ù…Ø§Ù‡ Ùˆ Ø³ØªØ§Ø±Ù‡"
+      },
+      "desc": {
+        "en": "Pink, blue and purple, works on USB and battery\\n- Pink\\n- blue and purple\\n- works on USB and battery",
+        "fa": "Ø±Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØµÙˆØ±ØªÛŒØŒ Ø¢Ø¨ÛŒØŒ Ø¨Ù†ÙØ´ØŒ Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ\\n- Ø±Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØµÙˆØ±ØªÛŒ\\n- Ø¢Ø¨ÛŒ\\n- Ø¨Ù†ÙØ´\\n- Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ"
+      },
+      "price": 450,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/31.png",
+        "/images/products/brand/Colorful%20Galaxy%20Star%20Projector%20Lamp.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 32,
+      "cat": "decor",
+      "name": {
+        "en": "Decorative LED Tabletop Fountain with Stones",
+        "fa": "Ø¢Ø¨Ù†Ù…Ø§ÛŒ Ø¯Ú©ÙˆØ±Ø§ØªÛŒÙˆ Ø±ÙˆÙ…ÛŒØ²ÛŒ LED Ø¨Ø§ Ø³Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØªØ²Ø¦ÛŒÙ†ÛŒ"
+      },
+      "desc": {
+        "en": "4 LED lights, runs on 2 AA batteries\n- 4 LED lights\n- runs on 2 AA batteries",
+        "fa": "Û´ Ú†Ø±Ø§Øº LEDØŒ Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ Û² Ø¨Ø§ØªØ±ÛŒ Ù‚Ù„Ù…ÛŒ AA\n- Û´ Ú†Ø±Ø§Øº LED\n- Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ Û² Ø¨Ø§ØªØ±ÛŒ Ù‚Ù„Ù…ÛŒ AA"
+      },
+      "price": 600,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/32.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 33,
+      "cat": "decor",
+      "name": {
+        "en": "Hanging Teapot Decorative Fountain",
+        "fa": "Ø¢Ø¨Ù†Ù…Ø§ÛŒ Ø¯Ú©ÙˆØ±ÛŒ Ø·Ø±Ø­ Ù‚ÙˆØ±ÛŒ Ù…Ø¹Ù„Ù‚"
+      },
+      "desc": {
+        "en": "4 LED lights, 12 decorative stones, quiet pump, USB and battery\n- 4 LED lights\n- 12 decorative stones\n- quiet pump\n- USB and battery",
+        "fa": "Û´ Ú†Ø±Ø§Øº LEDØŒ Û±Û² Ø³Ù†Ú¯ ØªØ²Ø¦ÛŒÙ†ÛŒØŒ Ù¾Ù…Ù¾ Ú©Ù…â€ŒØµØ¯Ø§ØŒ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ\n- Û´ Ú†Ø±Ø§Øº LED\n- Û±Û² Ø³Ù†Ú¯ ØªØ²Ø¦ÛŒÙ†ÛŒ\n- Ù¾Ù…Ù¾ Ú©Ù…â€ŒØµØ¯Ø§\n- USB Ùˆ Ø¨Ø§ØªØ±ÛŒ"
+      },
+      "price": 590,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/33.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 34,
+      "cat": "decor",
+      "name": {
+        "en": "Modern Decorative Fireplace (3D Flame)",
+        "fa": "Ø´ÙˆÙ…ÛŒÙ†Ù‡ Ø¯Ú©ÙˆØ±ÛŒ Ù…Ø¯Ø±Ù† (Ø´Ø¹Ù„Ù‡ Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒ)"
+      },
+      "desc": {
+        "en": "Adjustable colour lighting",
+        "fa": "Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ Ø±Ù†Ú¯ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…"
+      },
+      "price": 700,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/34.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 35,
+      "cat": "beauty",
+      "name": {
+        "en": "SIMISI Men's Perfumed Soap",
+        "fa": "ØµØ§Ø¨ÙˆÙ† Ø¹Ø·Ø±ÛŒ Ù…Ø±Ø¯Ø§Ù†Ù‡ SIMISI"
+      },
+      "desc": {
+        "en": "Fragrance lasts 7 to 8 hours",
+        "fa": "Ù…Ø§Ù†Ø¯Ú¯Ø§Ø±ÛŒ Ø±Ø§ÛŒØ­Ù‡ Û· ØªØ§ Û¸ Ø³Ø§Ø¹Øª"
+      },
+      "price": 90,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/35.jpeg"
+      ],
+      "minQty": 3,
+      "deal": null,
+      "note": {
+        "en": "90 AFN each (sold from 3 pieces)",
+        "fa": "Ø¯Ø§Ù†Ù‡ Û¹Û° Ø§ÙØºØ§Ù†ÛŒ (ÙØ±ÙˆØ´ Ø§Ø² Û³ Ø¹Ø¯Ø¯ Ø¨Ù‡ Ø¨Ø§Ù„Ø§)"
+      }
+    },
+    {
+      "id": 36,
+      "cat": "beauty",
+      "name": {
+        "en": "14-Day Hair Root Shampoo",
+        "fa": "Ø´Ø§Ù…Ù¾Ùˆ Ø±ÛŒØ´Ù‡ Û±Û´ Ø±ÙˆØ²Ù‡"
+      },
+      "desc": {
+        "en": "Herbal formula, strengthens hair roots\n- Herbal formula\n- strengthens hair roots",
+        "fa": "ÙØ±Ù…ÙˆÙ„ Ú¯ÛŒØ§Ù‡ÛŒØŒ ØªÙ‚ÙˆÛŒØª Ø±ÛŒØ´Ù‡ Ù…Ùˆ\n- ÙØ±Ù…ÙˆÙ„ Ú¯ÛŒØ§Ù‡ÛŒ\n- ØªÙ‚ÙˆÛŒØª Ø±ÛŒØ´Ù‡ Ù…Ùˆ"
+      },
+      "price": 110,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/36.JPG"
+      ],
+      "minQty": 5,
+      "deal": null,
+      "note": {
+        "en": "110 AFN each (sold from 5 pieces)",
+        "fa": "Ø¯Ø§Ù†Ù‡ Û±Û±Û° Ø§ÙØºØ§Ù†ÛŒ (ÙØ±ÙˆØ´ Ø§Ø² Ûµ Ø¹Ø¯Ø¯ Ø¨Ù‡ Ø¨Ø§Ù„Ø§)"
+      }
+    },
+    {
+      "id": 37,
+      "cat": "beauty",
+      "name": {
+        "en": "Peach Face Wash Foam (One Spring)",
+        "fa": "ÙÙˆÙ… Ø´Ø³ØªØ´ÙˆÛŒ ØµÙˆØ±Øª Ù‡Ù„Ùˆ (One Spring)"
+      },
+      "desc": {
+        "en": "168 ml, contains peach extract\n- 168 ml\n- contains peach extract",
+        "fa": "Ø­Ø¬Ù… Û±Û¶Û¸ Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Ø­Ø§ÙˆÛŒ Ø¹ØµØ§Ø±Ù‡ Ù‡Ù„Ùˆ\n- Ø­Ø¬Ù… Û±Û¶Û¸ Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\n- Ø­Ø§ÙˆÛŒ Ø¹ØµØ§Ø±Ù‡ Ù‡Ù„Ùˆ"
+      },
+      "price": 190,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/37.jpg"
+      ],
+      "minQty": 2,
+      "deal": null,
+      "note": {
+        "en": "190 AFN each (sold from 2 pieces)",
+        "fa": "Ø¯Ø§Ù†Ù‡ Û±Û¹Û° Ø§ÙØºØ§Ù†ÛŒ (ÙØ±ÙˆØ´ Ø§Ø² Û² Ø¹Ø¯Ø¯ Ø¨Ù‡ Ø¨Ø§Ù„Ø§)"
+      }
+    },
+    {
+      "id": 38,
+      "cat": "beauty",
+      "name": {
+        "en": "Retinol Eye Cream (SILKDERMIS)",
+        "fa": "Ú©Ø±Ù… Ø¯ÙˆØ± Ú†Ø´Ù… Ø±ØªÛŒÙ†ÙˆÙ„ (SILKDERMIS)"
+      },
+      "desc": {
+        "en": "20 g, with authenticity QR code\n- 20 g\n- with authenticity QR code",
+        "fa": "Ø­Ø¬Ù… Û²Û° Ú¯Ø±Ø§Ù…ØŒ Ø¯Ø§Ø±Ø§ÛŒ QR Ú©Ø¯ Ø§ØµØ§Ù„Øª\n- Ø­Ø¬Ù… Û²Û° Ú¯Ø±Ø§Ù…\n- Ø¯Ø§Ø±Ø§ÛŒ QR Ú©Ø¯ Ø§ØµØ§Ù„Øª"
+      },
+      "price": 180,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/38.jpeg"
+      ],
+      "minQty": 2,
+      "deal": null,
+      "note": {
+        "en": "180 AFN each (sold from 2 pieces)",
+        "fa": "Ø¯Ø§Ù†Ù‡ Û±Û¸Û° Ø§ÙØºØ§Ù†ÛŒ (ÙØ±ÙˆØ´ Ø§Ø² Û² Ø¹Ø¯Ø¯ Ø¨Ù‡ Ø¨Ø§Ù„Ø§)"
+      }
+    },
+    {
+      "id": 40,
+      "cat": "beauty",
+      "name": {
+        "en": "Ginger Shampoo (EBUG, 500 ml)",
+        "fa": "Ø´Ø§Ù…Ù¾Ùˆ Ø²Ù†Ø¬Ø¨ÛŒÙ„ (EBUG - ÛµÛ°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±)"
+      },
+      "desc": {
+        "en": "Natural ginger extract, anti hair-loss\n- Natural ginger extract\n- anti hair-loss",
+        "fa": "Ø¹ØµØ§Ø±Ù‡ Ø·Ø¨ÛŒØ¹ÛŒ Ø²Ù†Ø¬Ø¨ÛŒÙ„ØŒ Ø¶Ø¯Ø±ÛŒØ²Ø´\n- Ø¹ØµØ§Ø±Ù‡ Ø·Ø¨ÛŒØ¹ÛŒ Ø²Ù†Ø¬Ø¨ÛŒÙ„\n- Ø¶Ø¯Ø±ÛŒØ²Ø´"
+      },
+      "price": 300,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/40.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "300 AFN each (discount for 2 pieces)",
+        "fa": "ØªÚ©ÛŒ Û³Û°Û° Ø§ÙØºØ§Ù†ÛŒ (Ø¯Ùˆ Ø¹Ø¯Ø¯ ØªØ®ÙÛŒÙ Ø¯Ø§Ø±Ø¯)"
+      }
+    },
+    {
+      "id": 41,
+      "cat": "beauty",
+      "name": {
+        "en": "Youth & Hydration Skin Ampoules (60-pack)",
+        "fa": "Ø¢Ù…Ù¾ÙˆÙ„ Ø¬ÙˆØ§Ù†Ø³Ø§Ø² Ùˆ Ø¢Ø¨Ø±Ø³Ø§Ù† Ù‚ÙˆÛŒ Ù¾ÙˆØ³Øª (Ù¾Ú© Û¶Û° Ø¹Ø¯Ø¯ÛŒ)"
+      },
+      "desc": {
+        "en": "60-piece night serum pack",
+        "fa": "Ù¾Ú© Û¶Û° Ø¹Ø¯Ø¯ÛŒ Ø³Ø±Ù… Ø´Ø¨Ø§Ù†Ù‡"
+      },
+      "price": 500,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/41.jpg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale 500 AFN (bigger discount for more units)",
+        "fa": "Ø¹Ù…Ø¯Ù‡ ÛµÛ°Û° Ø§ÙØºØ§Ù†ÛŒ (ØªØ¹Ø¯Ø§Ø¯ Ø¨ÛŒØ´ØªØ± ØªØ®ÙÛŒÙ Ø¯Ø§Ø±Ø¯)"
+      }
+    },
+    {
+      "id": 42,
+      "cat": "beauty",
+      "name": {
+        "en": "Olive Eye Cream (ZOZU)",
+        "fa": "Ú©Ø±Ù… Ø¯ÙˆØ± Ú†Ø´Ù… Ø²ÛŒØªÙˆÙ† (ZOZU)"
+      },
+      "desc": {
+        "en": "Contains olive oil, hydrates the eye area\n- Contains olive oil\n- hydrates the eye area",
+        "fa": "Ø­Ø§ÙˆÛŒ Ø±ÙˆØºÙ† Ø²ÛŒØªÙˆÙ†ØŒ Ø¢Ø¨Ø±Ø³Ø§Ù† Ø¯ÙˆØ± Ú†Ø´Ù…\n- Ø­Ø§ÙˆÛŒ Ø±ÙˆØºÙ† Ø²ÛŒØªÙˆÙ†\n- Ø¢Ø¨Ø±Ø³Ø§Ù† Ø¯ÙˆØ± Ú†Ø´Ù…"
+      },
+      "price": 200,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/42.jpg"
+      ],
+      "minQty": 1,
+      "deal": {
+        "qty": 2,
+        "price": 350
+      },
+      "note": {
+        "en": "Single 200 | 2 for 350 AFN",
+        "fa": "ØªÚ©ÛŒ Û²Û°Û° | Ø¯Ùˆ Ø¹Ø¯Ø¯ Û³ÛµÛ° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 43,
+      "cat": "beauty",
+      "name": {
+        "en": "Kids Doll-Style Perfume Spray",
+        "fa": "Ø¹Ø·Ø±Ù¾Ø§Ø´ Ú©ÙˆØ¯Ú©Ø§Ù†Ù‡ Ø¹Ø±ÙˆØ³Ú©ÛŒ Ùˆ ÙØ§Ù†ØªØ²ÛŒ"
+      },
+      "desc": {
+        "en": "Fancy doll design for children",
+        "fa": "Ø·Ø±Ø­ ÙØ§Ù†ØªØ²ÛŒ Ùˆ Ø¹Ø±ÙˆØ³Ú©ÛŒ Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù†"
+      },
+      "price": 550,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/43.jpg",
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%2011.47.01%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Special wholesale discount",
+        "fa": "ØªØ®ÙÛŒÙ ÙˆÛŒÚ˜Ù‡ Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 44,
+      "cat": "home",
+      "name": {
+        "en": "Multi-function Kitchen Grater with Container",
+        "fa": "Ø±Ù†Ø¯Ù‡ Ú†Ù†Ø¯Ú©Ø§Ø±Ù‡ Ø¢Ø´Ù¾Ø²Ø®Ø§Ù†Ù‡ (Ø¸Ø±Ùâ€ŒØ¯Ø§Ø±)"
+      },
+      "desc": {
+        "en": "Stainless steel blades, with collection container\\n- Stainless steel blades\\n- with collection container",
+        "fa": "ØªÛŒØºÙ‡â€ŒÙ‡Ø§ÛŒ Ø§Ø³ØªÛŒÙ„ØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø¸Ø±Ù Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ\\n- ØªÛŒØºÙ‡â€ŒÙ‡Ø§ÛŒ Ø§Ø³ØªÛŒÙ„\\n- Ø¯Ø§Ø±Ø§ÛŒ Ø¸Ø±Ù Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ"
+      },
+      "price": 300,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/44.jpeg",
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%2011.46.54%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": {
+        "qty": 2,
+        "price": 500
+      },
+      "note": {
+        "en": "Single 300 | 2 for 500 AFN",
+        "fa": "ØªÚ©ÛŒ Û³Û°Û° | Ø¯Ùˆ Ø¹Ø¯Ø¯ ÛµÛ°Û° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 45,
+      "cat": "home",
+      "name": {
+        "en": "Single Inflatable Sofa",
+        "fa": "Ù…Ø¨Ù„ Ø¨Ø§Ø¯ÛŒ ØªÚ©â€ŒÙ†ÙØ±Ù‡ (Inflatable Sofa)"
+      },
+      "desc": {
+        "en": "85x74 cm, supports up to 100 kg, includes repair patch\\n- 85x74 cm\\n- supports up to 100 kg\\n- includes repair patch",
+        "fa": "Ø§Ø¨Ø¹Ø§Ø¯ Û¸ÛµÃ—Û·Û´ Ø³Ø§Ù†ØªÛŒâ€ŒÙ…ØªØ±ØŒ ØªØ­Ù…Ù„ ÙˆØ²Ù† ØªØ§ Û±Û°Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ø§Ù…ØŒ Ù‡Ù…Ø±Ø§Ù‡ Ø¨Ø±Ú†Ø³Ø¨ ØªØ±Ù…ÛŒÙ…\\n- Ø§Ø¨Ø¹Ø§Ø¯ Û¸ÛµÃ—Û·Û´ Ø³Ø§Ù†ØªÛŒâ€ŒÙ…ØªØ±\\n- ØªØ­Ù…Ù„ ÙˆØ²Ù† ØªØ§ Û±Û°Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ø§Ù…\\n- Ù‡Ù…Ø±Ø§Ù‡ Ø¨Ø±Ú†Ø³Ø¨ ØªØ±Ù…ÛŒÙ…"
+      },
+      "price": 800,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/45.jpeg",
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%2011.46.48%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": {
+        "qty": 2,
+        "price": 1500
+      },
+      "note": {
+        "en": "Single 800 | 2 for 1,500 AFN",
+        "fa": "ØªÚ©ÛŒ Û¸Û°Û° | Ø¯Ùˆ Ø¹Ø¯Ø¯ Û±ÛµÛ°Û° Ø§ÙØºØ§Ù†ÛŒ"
+      }
+    },
+    {
+      "id": 46,
+      "cat": "home",
+      "name": {
+        "en": "3-Tier Corner Shelf for Bathroom & Kitchen",
+        "fa": "Ø´Ù„Ù Ú©Ù†Ø¬ÛŒ Ø³Ù‡â€ŒØ·Ø¨Ù‚Ù‡ Ø­Ù…Ø§Ù… Ùˆ Ø¢Ø´Ù¾Ø²Ø®Ø§Ù†Ù‡"
+      },
+      "desc": {
+        "en": "Water and moisture resistant, easy to install\\n- Water and moisture resistant\\n- easy to install",
+        "fa": "Ù…Ù‚Ø§ÙˆÙ… Ø¯Ø± Ø¨Ø±Ø§Ø¨Ø± Ø¢Ø¨ Ùˆ Ø±Ø·ÙˆØ¨ØªØŒ Ù†ØµØ¨ Ø¢Ø³Ø§Ù†\\n- Ù…Ù‚Ø§ÙˆÙ… Ø¯Ø± Ø¨Ø±Ø§Ø¨Ø± Ø¢Ø¨ Ùˆ Ø±Ø·ÙˆØ¨Øª\\n- Ù†ØµØ¨ Ø¢Ø³Ø§Ù†"
+      },
+      "price": 450,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/46.png",
+        "/images/products/brand/Modern%20Shower%20Shelf%20with%20Organized%20Toiletries.png"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    },
+    {
+      "id": 47,
+      "cat": "home",
+      "name": {
+        "en": "Atomic Gas Lighter, Gun Design (with clock)",
+        "fa": "ÙÙ†Ø¯Ú© Ú¯Ø§Ø²ÛŒ Ø§ØªÙ…ÛŒ Ø·Ø±Ø­ Ø§Ø³Ù„Ø­Ù‡ (Ø³Ø§Ø¹Øªâ€ŒØ¯Ø§Ø±)"
+      },
+      "desc": {
+        "en": "Blue atomic flame, foldable, analogue clock\n- Blue atomic flame\n- foldable\n- analogue clock",
+        "fa": "Ø´Ø¹Ù„Ù‡ Ø¢Ø¨ÛŒ Ø§ØªÙ…ÛŒØŒ ØªØ§Ø´ÙˆØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø³Ø§Ø¹Øª Ø¢Ù†Ø§Ù„ÙˆÚ¯\n- Ø´Ø¹Ù„Ù‡ Ø¢Ø¨ÛŒ Ø§ØªÙ…ÛŒ\n- ØªØ§Ø´Ùˆ\n- Ø¯Ø§Ø±Ø§ÛŒ Ø³Ø§Ø¹Øª Ø¢Ù†Ø§Ù„ÙˆÚ¯"
+      },
+      "price": 600,
+      "old": null,
+      "badge": "",
+      "inStock": true,
+      "rating": 0,
+      "reviews": 0,
+      "images": [
+        "/images/products/catalog/images/47.jpg",
+        "/images/products/brand/WhatsApp%20Image%202026-12-10%20at%2011.46.50%20PM.jpeg"
+      ],
+      "minQty": 1,
+      "deal": null,
+      "note": {
+        "en": "Wholesale price",
+        "fa": "Ù‚ÛŒÙ…Øª Ø¹Ù…Ø¯Ù‡"
+      }
+    }
+  ],
+  "settings": {
+    "whatsapp": "93706673585",
+    "heroImage": "https://images.pexels.com/photos/7166943/pexels-photo-7166943.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  }
+}
