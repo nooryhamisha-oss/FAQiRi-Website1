@@ -6,9 +6,10 @@ export const config = {
 };
 
 export default async function api(request) {
-  const body = Buffer.from(await request.arrayBuffer());
   const headers = Object.fromEntries(request.headers.entries());
-  const nodeRequest = Readable.from(body.length ? [body] : []);
+  const nodeRequest = request.body
+    ? Readable.fromWeb(request.body)
+    : Readable.from([]);
   nodeRequest.method = request.method;
   nodeRequest.url = `${new URL(request.url).pathname}${new URL(request.url).search}`;
   nodeRequest.headers = headers;

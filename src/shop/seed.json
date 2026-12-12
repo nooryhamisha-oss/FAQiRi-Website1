@@ -5,11 +5,11 @@
       "cat": "electronics",
       "name": {
         "en": "Portable Rechargeable Blender (380 ml)",
-        "fa": "Ù…Ø®Ù„ÙˆØ·â€ŒÚ©Ù† Ø´Ø§Ø±Ú˜ÛŒ Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Û³Û¸Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±)"
+        "fa": "مخلوط‌کن شارژی قابل‌حمل (۳۸۰ میلی‌لیتر)"
       },
       "desc": {
-        "en": "Available in 4 colours (green, pink, blue, purple)\n- Available in 4 colours (green\n- pink\n- blue\n- purple)",
-        "fa": "Ù…ÙˆØ¬ÙˆØ¯ Ø¯Ø± Û´ Ø±Ù†Ú¯ (Ø³Ø¨Ø²ØŒ ØµÙˆØ±ØªÛŒØŒ Ø¢Ø¨ÛŒØŒ Ø¨Ù†ÙØ´)\n- Ù…ÙˆØ¬ÙˆØ¯ Ø¯Ø± Û´ Ø±Ù†Ú¯ (Ø³Ø¨Ø²\n- ØµÙˆØ±ØªÛŒ\n- Ø¢Ø¨ÛŒ\n- Ø¨Ù†ÙØ´)"
+        "en": "Available in four colours: green, pink, blue, and purple.",
+        "fa": "در چهار رنگ سبز، صورتی، آبی و بنفش موجود است."
       },
       "price": 400,
       "old": null,
@@ -33,11 +33,11 @@
       "cat": "electronics",
       "name": {
         "en": "Portable Rechargeable Juicer (HP-9)",
-        "fa": "Ø¢Ø¨Ù…ÛŒÙˆÙ‡â€ŒØ³Ø§Ø² Ø´Ø§Ø±Ú˜ÛŒ Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Ù…Ø¯Ù„ HP-9)"
+        "fa": "آبمیوه‌گیری شارژی قابل‌حمل (مدل HP-9)"
       },
       "desc": {
-        "en": "600 ml capacity, 10 blades, 3000 mAh battery, digital display\\n- 600 ml capacity\\n- 10 blades\\n- 3000 mAh battery\\n- digital display",
-        "fa": "Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Û±Û° Ù¾Ø±Ù‡ØŒ Ø¨Ø§ØªØ±ÛŒ Û³Û°Û°Û°mAhØŒ Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„\\n- Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\\n- Û±Û° Ù¾Ø±Ù‡\\n- Ø¨Ø§ØªØ±ÛŒ Û³Û°Û°Û°mAh\\n- Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+        "en": "600 ml capacity, 10 blades, a 3,000 mAh battery, and a digital display.",
+        "fa": "ظرفیت ۶۰۰ میلی‌لیتر، ۱۰ تیغه، باتری ۳۰۰۰ میلی‌آمپرساعتی و نمایشگر دیجیتال."
       },
       "price": 750,
       "old": null,
@@ -61,11 +61,11 @@
       "cat": "electronics",
       "name": {
         "en": "Multi-function Electric Blender",
-        "fa": "Ù…Ø®Ù„ÙˆØ·â€ŒÚ©Ù† Ø¨Ø±Ù‚ÛŒ Ú†Ù†Ø¯Ú©Ø§Ø±Ù‡"
+        "fa": "مخلوط‌کن برقی چندکاره"
       },
       "desc": {
-        "en": "600 ml capacity, 10 blades, digital display\\n- 600 ml capacity\\n- 10 blades\\n- digital display",
-        "fa": "Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Û±Û° Ù¾Ø±Ù‡ØŒ Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„\\n- Ø¸Ø±ÙÛŒØª Û¶Û°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\\n- Û±Û° Ù¾Ø±Ù‡\\n- Ù†Ù…Ø§ÛŒØ´Ú¯Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+        "en": "600 ml capacity, 10 blades, and a digital display.",
+        "fa": "ظرفیت ۶۰۰ میلی‌لیتر، ۱۰ تیغه و نمایشگر دیجیتال."
       },
       "price": 900,
       "old": null,
@@ -88,11 +88,11 @@
       "cat": "electronics",
       "name": {
         "en": "Rechargeable Citrus Juicer",
-        "fa": "Ø¢Ø¨â€ŒÙ…Ø±Ú©Ø¨Ø§Øªâ€ŒÚ¯ÛŒØ± Ø´Ø§Ø±Ú˜ÛŒ"
+        "fa": "آب‌مرکبات‌گیری شارژی"
       },
       "desc": {
-        "en": "USB rechargeable, one-button use\n- USB rechargeable\n- one-button use",
-        "fa": "Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ USBØŒ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¨Ø§ ÛŒÚ© Ø¯Ú©Ù…Ù‡\n- Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ USB\n- Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¨Ø§ ÛŒÚ© Ø¯Ú©Ù…Ù‡"
+        "en": "USB rechargeable with one-button operation.",
+        "fa": "با USB شارژ می‌شود و با یک دکمه کار می‌کند."
       },
       "price": 550,
       "old": null,
@@ -115,11 +115,11 @@
       "cat": "electronics",
       "name": {
         "en": "PTC Desktop Electric Heater (WTH-N2013)",
-        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒ PTC (Ù…Ø¯Ù„ WTH-N2013)"
+        "fa": "بخاری برقی رومیزی PTC (مدل WTH-N2013)"
       },
       "desc": {
-        "en": "2000 W, desktop design, adjustable heat\n- 2000 W\n- desktop design\n- adjustable heat",
-        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ø·Ø±Ø§Ø­ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒØŒ ØªÙ†Ø¸ÛŒÙ… Ø­Ø±Ø§Ø±Øª\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\n- Ø·Ø±Ø§Ø­ÛŒ Ø±ÙˆÙ…ÛŒØ²ÛŒ\n- ØªÙ†Ø¸ÛŒÙ… Ø­Ø±Ø§Ø±Øª"
+        "en": "2000 W power, a desktop design, and adjustable heat settings.",
+        "fa": "توان ۲۰۰۰ وات، طراحی رومیزی و قابلیت تنظیم حرارت."
       },
       "price": 1800,
       "old": null,
@@ -142,11 +142,11 @@
       "cat": "electronics",
       "name": {
         "en": "Westinghouse Fan Electric Heater (WTH-N2036)",
-        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ ÙÙ†â€ŒØ¯Ø§Ø± ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ (Ù…Ø¯Ù„ WTH-N2036)"
+        "fa": "بخاری برقی فن‌دار وستینگهاوس (مدل WTH-N2036)"
       },
       "desc": {
-        "en": "2000 W, free-standing, space-saving design\n- 2000 W\n- free-standing\n- space-saving design",
-        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ø·Ø±Ø§Ø­ÛŒ Ø§ÛŒØ³ØªØ§Ø¯Ù‡ Ùˆ Ú©Ù…â€ŒØ¬Ø§\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\n- Ø·Ø±Ø§Ø­ÛŒ Ø§ÛŒØ³ØªØ§Ø¯Ù‡ Ùˆ Ú©Ù…â€ŒØ¬Ø§"
+        "en": "2000 W power, a freestanding design, and a compact footprint.",
+        "fa": "توان ۲۰۰۰ وات، طراحی ایستاده و کم‌جا."
       },
       "price": 1800,
       "old": null,
@@ -170,11 +170,11 @@
       "cat": "electronics",
       "name": {
         "en": "Westinghouse PTC Electric Heater (WTH-P13)",
-        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ PTC (Ù…Ø¯Ù„ WTH-P13)"
+        "fa": "بخاری برقی PTC وستینگهاوس (مدل WTH-P13)"
       },
       "desc": {
-        "en": "1500 W, PTC heating system\n- 1500 W\n- PTC heating system",
-        "fa": "ØªÙˆØ§Ù† Û±ÛµÛ°Û° ÙˆØ§ØªØŒ Ø³ÛŒØ³ØªÙ… Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ PTC\n- ØªÙˆØ§Ù† Û±ÛµÛ°Û° ÙˆØ§Øª\n- Ø³ÛŒØ³ØªÙ… Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ PTC"
+        "en": "1500 W power with a PTC heating system.",
+        "fa": "توان ۱۵۰۰ وات با سیستم گرمایشی PTC."
       },
       "price": 1200,
       "old": null,
@@ -197,11 +197,11 @@
       "cat": "electronics",
       "name": {
         "en": "Westinghouse Portable Electric Heater (WTH-N2015)",
-        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ ÙˆØ³ØªÛŒÙ†Ú¯â€ŒÙ‡Ø§ÙˆØ³ (Ù…Ø¯Ù„ WTH-N2015)"
+        "fa": "بخاری برقی قابل‌حمل وستینگهاوس (مدل WTH-N2015)"
       },
       "desc": {
-        "en": "2200 W, with carry handle\\n- 2200 W\\n- with carry handle",
-        "fa": "ØªÙˆØ§Ù† Û²Û²Û°Û° ÙˆØ§ØªØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø¯Ø³ØªÙ‡ Ø­Ù…Ù„\\n- ØªÙˆØ§Ù† Û²Û²Û°Û° ÙˆØ§Øª\\n- Ø¯Ø§Ø±Ø§ÛŒ Ø¯Ø³ØªÙ‡ Ø­Ù…Ù„"
+        "en": "2200 W power and a convenient carry handle.",
+        "fa": "توان ۲۲۰۰ وات و دستهٔ مناسب برای حمل."
       },
       "price": 950,
       "old": null,
@@ -224,11 +224,11 @@
       "cat": "electronics",
       "name": {
         "en": "Digital Standing Electric Heater (YND-2000R)",
-        "fa": "Ø¨Ø®Ø§Ø±ÛŒ Ø¨Ø±Ù‚ÛŒ Ù¾Ø§ÛŒÙ‡â€ŒØ¯Ø§Ø± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ÛŒ (Ù…Ø¯Ù„ YND-2000R)"
+        "fa": "بخاری برقی دیجیتال پایه‌دار (مدل YND-2000R)"
       },
       "desc": {
-        "en": "2000 W, remote control, timer, 90Â° oscillation\\n- 2000 W\\n- remote control\\n- timer\\n- 90Â° oscillation",
-        "fa": "ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§ØªØŒ Ú©Ù†ØªØ±Ù„ Ø§Ø² Ø±Ø§Ù‡ Ø¯ÙˆØ±ØŒ ØªØ§ÛŒÙ…Ø±ØŒ Ú†Ø±Ø®Ø´ Û¹Û° Ø¯Ø±Ø¬Ù‡\\n- ØªÙˆØ§Ù† Û²Û°Û°Û° ÙˆØ§Øª\\n- Ú©Ù†ØªØ±Ù„ Ø§Ø² Ø±Ø§Ù‡ Ø¯ÙˆØ±\\n- ØªØ§ÛŒÙ…Ø±\\n- Ú†Ø±Ø®Ø´ Û¹Û° Ø¯Ø±Ø¬Ù‡"
+        "en": "2000 W power, remote control, a timer, and 90° oscillation.",
+        "fa": "توان ۲۰۰۰ وات، کنترل از راه دور، تایمر و چرخش ۹۰ درجه."
       },
       "price": 1900,
       "old": null,
@@ -252,11 +252,11 @@
       "cat": "electronics",
       "name": {
         "en": "Rechargeable Lint Remover",
-        "fa": "Ù¾Øªâ€ŒÚ¯ÛŒØ± (Ù¾Ø±Ø²Ú¯ÛŒØ±) Ù„Ø¨Ø§Ø³ Ø´Ø§Ø±Ú˜ÛŒ"
+        "fa": "پرزگیر شارژی لباس"
       },
       "desc": {
-        "en": "USB rechargeable, light and compact\n- USB rechargeable\n- light and compact",
-        "fa": "Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ Ú©Ø§Ø¨Ù„ USBØŒ Ø³Ø¨Ú© Ùˆ Ø¬Ù…Ø¹â€ŒÙˆØ¬ÙˆØ±\n- Ø´Ø§Ø±Ú˜ÛŒ Ø¨Ø§ Ú©Ø§Ø¨Ù„ USB\n- Ø³Ø¨Ú© Ùˆ Ø¬Ù…Ø¹â€ŒÙˆØ¬ÙˆØ±"
+        "en": "USB rechargeable, lightweight, and compact.",
+        "fa": "با USB شارژ می‌شود؛ سبک و جمع‌وجور است."
       },
       "price": 400,
       "old": null,
@@ -282,11 +282,11 @@
       "cat": "electronics",
       "name": {
         "en": "Stainless Steel Electric Kettle 2 L",
-        "fa": "Ú©ØªØ±ÛŒ Ø¨Ø±Ù‚ÛŒ Ø§Ø³ØªÛŒÙ„ Û² Ù„ÛŒØªØ±ÛŒ"
+        "fa": "کتری برقی استیل ۲ لیتری"
       },
       "desc": {
-        "en": "2 L capacity, detachable base, auto shut-off\n- 2 L capacity\n- detachable base\n- auto shut-off",
-        "fa": "Ø¸Ø±ÙÛŒØª Û² Ù„ÛŒØªØ±ØŒ Ù¾Ø§ÛŒÙ‡ Ø¬Ø¯Ø§Ø´ÙˆÙ†Ø¯Ù‡ØŒ Ø®Ø§Ù…ÙˆØ´ÛŒ Ø®ÙˆØ¯Ú©Ø§Ø±\n- Ø¸Ø±ÙÛŒØª Û² Ù„ÛŒØªØ±\n- Ù¾Ø§ÛŒÙ‡ Ø¬Ø¯Ø§Ø´ÙˆÙ†Ø¯Ù‡\n- Ø®Ø§Ù…ÙˆØ´ÛŒ Ø®ÙˆØ¯Ú©Ø§Ø±"
+        "en": "2 L capacity, a detachable base, and automatic shut-off.",
+        "fa": "ظرفیت ۲ لیتر، پایهٔ جداشونده و خاموشی خودکار."
       },
       "price": 450,
       "old": null,
@@ -312,11 +312,11 @@
       "cat": "electronics",
       "name": {
         "en": "Electric Mattress Pad (Single)",
-        "fa": "Ø¯ÙˆØ´Ú© Ø¨Ø±Ù‚ÛŒ ÛŒÚ©â€ŒÙ†ÙØ±Ù‡"
+        "fa": "تشکچهٔ برقی یک‌نفره"
       },
       "desc": {
-        "en": "Excellent heating, suitable for bedrooms\\n- Excellent heating\\n- suitable for bedrooms",
-        "fa": "Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨\\n- Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒ\\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨"
+        "en": "Provides heat and is suitable for use in the bedroom.",
+        "fa": "گرمادهی مناسب برای استفاده در اتاق خواب."
       },
       "price": 550,
       "old": null,
@@ -340,11 +340,11 @@
       "cat": "electronics",
       "name": {
         "en": "Electric Mattress Pad (Double)",
-        "fa": "Ø¯ÙˆØ´Ú© Ø¨Ø±Ù‚ÛŒ Ø¯ÙˆÙ†ÙØ±Ù‡"
+        "fa": "تشکچهٔ برقی دونفره"
       },
       "desc": {
-        "en": "Excellent heating, suitable for bedrooms\\n- Excellent heating\\n- suitable for bedrooms",
-        "fa": "Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨\\n- Ú¯Ø±Ù…Ø§Ø¯Ù‡ÛŒ Ø¹Ø§Ù„ÛŒ\\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨"
+        "en": "Provides heat and is suitable for use in the bedroom.",
+        "fa": "گرمادهی مناسب برای استفاده در اتاق خواب."
       },
       "price": 650,
       "old": null,
@@ -367,11 +367,11 @@
       "cat": "care",
       "name": {
         "en": "Professional Medical & Sports Knee Support",
-        "fa": "Ø²Ø§Ù†ÙˆØ¨Ù†Ø¯ Ø·Ø¨ÛŒ Ùˆ ÙˆØ±Ø²Ø´ÛŒ Ø­Ø±ÙÙ‡â€ŒØ§ÛŒ"
+        "fa": "زانوبند طبی ورزشی حرفه‌ای"
       },
       "desc": {
-        "en": "3D knitted fabric, adjustable hook-and-loop strap\n- 3D knitted fabric\n- adjustable hook-and-loop strap",
-        "fa": "Ø¨Ø§ÙØª Ú©Ø´Ø¨Ø§Ù Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒØŒ Ø¨Ù†Ø¯ Ú†Ø³Ø¨ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…\n- Ø¨Ø§ÙØª Ú©Ø´Ø¨Ø§Ù Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒ\n- Ø¨Ù†Ø¯ Ú†Ø³Ø¨ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…"
+        "en": "3D knitted fabric with an adjustable hook-and-loop strap.",
+        "fa": "پارچهٔ کشباف سه‌بعدی با بند چسبی قابل تنظیم."
       },
       "price": 300,
       "old": null,
@@ -394,11 +394,11 @@
       "cat": "care",
       "name": {
         "en": "Slimming Belt (Hot Shapers - Hot Belt Power)",
-        "fa": "Ú©Ù…Ø±Ø¨Ù†Ø¯ Ù„Ø§ØºØ±ÛŒ (Hot Shapers â€“ Hot Belt Power)"
+        "fa": "کمربند لاغری Hot Shapers (Hot Belt Power)"
       },
       "desc": {
-        "en": "Neotex fabric, suitable for 50 to 90 kg body weight\\n- Neotex fabric\\n- suitable for 50 to 90 kg body weight",
-        "fa": "Ù¾Ø§Ø±Ú†Ù‡ NeotexØŒ Ù…Ù†Ø§Ø³Ø¨ ÙˆØ²Ù† ÛµÛ° ØªØ§ Û¹Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ù…\\n- Ù¾Ø§Ø±Ú†Ù‡ Neotex\\n- Ù…Ù†Ø§Ø³Ø¨ ÙˆØ²Ù† ÛµÛ° ØªØ§ Û¹Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ù…"
+        "en": "Made with Neotex fabric; suitable for body weights from 50 to 90 kg.",
+        "fa": "ساخته‌شده از پارچهٔ Neotex؛ مناسب برای وزن ۵۰ تا ۹۰ کیلوگرم."
       },
       "price": 350,
       "old": null,
@@ -421,11 +421,11 @@
       "cat": "care",
       "name": {
         "en": "Electric Heating Pouch",
-        "fa": "Ù…Ø´Ú©ÙˆÙ„Ù‡ Ø¨Ø±Ù‚ÛŒ Ú¯Ø±Ù…â€ŒÚ©Ù†"
+        "fa": "کیسهٔ گرم‌کن برقی"
       },
       "desc": {
-        "en": "Soft and plush, low power consumption\\n- Soft and plush\\n- low power consumption",
-        "fa": "Ù†Ø±Ù… Ùˆ Ù¾Ø±Ø²Ø¯Ø§Ø±ØŒ Ù…ØµØ±Ù Ø¨Ø±Ù‚ Ú©Ù…\\n- Ù†Ø±Ù… Ùˆ Ù¾Ø±Ø²Ø¯Ø§Ø±\\n- Ù…ØµØ±Ù Ø¨Ø±Ù‚ Ú©Ù…"
+        "en": "Soft and plush, with low power consumption.",
+        "fa": "نرم و مخملی، با مصرف برق کم."
       },
       "price": 300,
       "old": null,
@@ -448,11 +448,11 @@
       "cat": "care",
       "name": {
         "en": "Manual Breast Pump for Mothers",
-        "fa": "Ø´ÛŒØ±Ø¯ÙˆØ´ Ø¯Ø³ØªÛŒ Ù…Ø®ØµÙˆØµ Ù…Ø§Ø¯Ø±Ø§Ù†"
+        "fa": "شیردوش دستی مادران"
       },
       "desc": {
-        "en": "With milk collection bottle, light and portable\n- With milk collection bottle\n- light and portable",
-        "fa": "Ø¯Ø§Ø±Ø§ÛŒ Ø´ÛŒØ´Ù‡ Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ Ø´ÛŒØ±ØŒ Ø³Ø¨Ú© Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„\n- Ø¯Ø§Ø±Ø§ÛŒ Ø´ÛŒØ´Ù‡ Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ Ø´ÛŒØ±\n- Ø³Ø¨Ú© Ùˆ Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„"
+        "en": "Includes a milk-collection bottle; lightweight and portable.",
+        "fa": "دارای شیشهٔ جمع‌آوری شیر؛ سبک و قابل حمل."
       },
       "price": 400,
       "old": null,
@@ -475,11 +475,11 @@
       "cat": "care",
       "name": {
         "en": "Portable Nebulizer (Rechargeable)",
-        "fa": "Ù†Ø¨ÙˆÙ„Ø§ÛŒØ²Ø± Ù‚Ø§Ø¨Ù„ Ø­Ù…Ù„ (Ø´Ø§Ø±Ú˜ÛŒ)"
+        "fa": "نبولایزر شارژی قابل‌حمل"
       },
       "desc": {
-        "en": "For children and adults, USB rechargeable, quiet\\n- For children and adults\\n- USB rechargeable\\n- quiet",
-        "fa": "Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù† Ùˆ Ø¨Ø²Ø±Ú¯Ø³Ø§Ù„Ø§Ù†ØŒ Ø´Ø§Ø±Ú˜ÛŒ USBØŒ Ú©Ù…â€ŒØµØ¯Ø§\\n- Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù† Ùˆ Ø¨Ø²Ø±Ú¯Ø³Ø§Ù„Ø§Ù†\\n- Ø´Ø§Ø±Ú˜ÛŒ USB\\n- Ú©Ù…â€ŒØµØ¯Ø§"
+        "en": "For children and adults. USB rechargeable and quiet during operation.",
+        "fa": "مناسب کودکان و بزرگسالان؛ با USB شارژ می‌شود و کم‌صدا است."
       },
       "price": 400,
       "old": null,
@@ -502,11 +502,11 @@
       "cat": "care",
       "name": {
         "en": "Fat-Burning Slimming Belt (Latbaz)",
-        "fa": "Ú©Ù…Ø±Ø¨Ù†Ø¯ Ø³Ù„ÙØ±Ø¯Ø§Ø± Ú†Ø±Ø¨ÛŒâ€ŒØ³ÙˆØ² Ù„Ø§Øªâ€ŒØ¨Ø§Ø²"
+        "fa": "کمربند لاغری چربی‌سوز Latbaz"
       },
       "desc": {
-        "en": "Suitable for workouts and daily activity",
-        "fa": "Ù…Ù†Ø§Ø³Ø¨ ØªÙ…Ø±ÛŒÙ† Ùˆ ÙØ¹Ø§Ù„ÛŒØª Ø±ÙˆØ²Ø§Ù†Ù‡"
+        "en": "Suitable for workouts and everyday activities.",
+        "fa": "مناسب برای تمرین و فعالیت‌های روزمره."
       },
       "price": 400,
       "old": null,
@@ -529,11 +529,11 @@
       "cat": "care",
       "name": {
         "en": "Medical Bunion Corrector (Original, Graduated)",
-        "fa": "Ø§Ù†Ø­Ø±Ø§Ùâ€ŒÚ¯ÛŒØ± Ø·Ø¨ÛŒ Ø´Ø³Øª Ù¾Ø§ (Ø¯Ø±Ø¬Ù‡â€ŒØ¯Ø§Ø± Ø§ØµÙ„ÛŒ)"
+        "fa": "اصلاح‌کنندهٔ طبی انحراف شست پا (اصل، درجه‌بندی‌شده)"
       },
       "desc": {
-        "en": "Soft and light, helps align the big toe\\n- Soft and light\\n- helps align the big toe",
-        "fa": "Ù†Ø±Ù… Ùˆ Ø³Ø¨Ú©ØŒ Ú©Ù…Ú© Ø¨Ù‡ ØªÙ†Ø¸ÛŒÙ… Ø´Ø³Øª Ù¾Ø§\\n- Ù†Ø±Ù… Ùˆ Ø³Ø¨Ú©\\n- Ú©Ù…Ú© Ø¨Ù‡ ØªÙ†Ø¸ÛŒÙ… Ø´Ø³Øª Ù¾Ø§"
+        "en": "Soft and lightweight; helps align the big toe.",
+        "fa": "نرم و سبک؛ به تنظیم راستای شست پا کمک می‌کند."
       },
       "price": 500,
       "old": null,
@@ -556,11 +556,11 @@
       "cat": "care",
       "name": {
         "en": "Heated Knee Massager with Digital Display",
-        "fa": "Ø²Ø§Ù†ÙˆØ¨Ù†Ø¯ Ú¯Ø±Ù…Ø§ÛŒØ´ÛŒ Ùˆ Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ø¯ÛŒØ¬ÛŒØªØ§Ù„ÛŒ"
+        "fa": "زانوبند ماساژور گرمایشی با نمایشگر دیجیتال"
       },
       "desc": {
-        "en": "Adjustable heating, massager and digital display\n- Adjustable heating\n- massager and digital display",
-        "fa": "Ú¯Ø±Ù…Ø§ÛŒØ´ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…ØŒ Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ùˆ ØµÙØ­Ù‡ Ù†Ù…Ø§ÛŒØ´ Ø¯ÛŒØ¬ÛŒØªØ§Ù„\n- Ú¯Ø±Ù…Ø§ÛŒØ´ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…\n- Ù…Ø§Ø³Ø§Ú˜ÙˆØ± Ùˆ ØµÙØ­Ù‡ Ù†Ù…Ø§ÛŒØ´ Ø¯ÛŒØ¬ÛŒØªØ§Ù„"
+        "en": "Features adjustable heat, a massager, and a digital display.",
+        "fa": "دارای حرارت قابل تنظیم، ماساژور و نمایشگر دیجیتال."
       },
       "price": 600,
       "old": null,
@@ -583,11 +583,11 @@
       "cat": "decor",
       "name": {
         "en": "Modern Stylish Desk Decor",
-        "fa": "Ø¯ÛŒÚ©ÙˆØ± Ø³Ø±Ù…ÛŒØ²ÛŒ Ù…Ø¯Ø±Ù† Ùˆ Ø´ÛŒÚ©"
+        "fa": "دکوری رومیزی مدرن و شیک"
       },
       "desc": {
-        "en": "Power bank and USB Type-C connection, various designs\\n- Power bank and USB Type-C connection\\n- various designs",
-        "fa": "Ø§ØªØµØ§Ù„ Ø¨Ù‡ Ù¾Ø§ÙˆØ±Ø¨Ø§Ù†Ú© Ùˆ USB Type-CØŒ Ø¯ÛŒØ²Ø§ÛŒÙ†â€ŒÙ‡Ø§ÛŒ Ù…ØªÙ†ÙˆØ¹\\n- Ø§ØªØµØ§Ù„ Ø¨Ù‡ Ù¾Ø§ÙˆØ±Ø¨Ø§Ù†Ú© Ùˆ USB Type-C\\n- Ø¯ÛŒØ²Ø§ÛŒÙ†â€ŒÙ‡Ø§ÛŒ Ù…ØªÙ†ÙˆØ¹"
+        "en": "Connects to a power bank via USB Type-C and comes in various designs.",
+        "fa": "از طریق USB Type-C به پاوربانک وصل می‌شود و در طرح‌های گوناگون عرضه شده است."
       },
       "price": 290,
       "old": null,
@@ -611,11 +611,11 @@
       "cat": "decor",
       "name": {
         "en": "Fancy Bunny Night Light",
-        "fa": "Ú†Ø±Ø§Øº Ø®ÙˆØ§Ø¨ Ø®Ø±Ú¯ÙˆØ´ÛŒ ÙØ§Ù†ØªØ²ÛŒ"
+        "fa": "چراغ خواب خرگوشی فانتزی"
       },
       "desc": {
-        "en": "Soft light, suitable for bedrooms and gifts\n- Soft light\n- suitable for bedrooms and gifts",
-        "fa": "Ù†ÙˆØ± Ù…Ù„Ø§ÛŒÙ…ØŒ Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨ Ùˆ Ù‡Ø¯ÛŒÙ‡\n- Ù†ÙˆØ± Ù…Ù„Ø§ÛŒÙ…\n- Ù…Ù†Ø§Ø³Ø¨ Ø§ØªØ§Ù‚ Ø®ÙˆØ§Ø¨ Ùˆ Ù‡Ø¯ÛŒÙ‡"
+        "en": "Emits a soft light and is suitable for bedrooms or as a gift.",
+        "fa": "نور ملایمی دارد و برای اتاق خواب یا هدیه مناسب است."
       },
       "price": 450,
       "old": null,
@@ -638,11 +638,11 @@
       "cat": "decor",
       "name": {
         "en": "Star Crystal Table Lamp",
-        "fa": "Ú†Ø±Ø§Øº Ø±ÙˆÙ…ÛŒØ²ÛŒ Ú©Ø±ÛŒØ³ØªØ§Ù„ÛŒ Ø³ØªØ§Ø±Ù‡â€ŒØ§ÛŒ"
+        "fa": "چراغ رومیزی کریستالی ستاره‌ای"
       },
       "desc": {
-        "en": "Colourful lights, touch control\n- Colourful lights\n- touch control",
-        "fa": "Ù†ÙˆØ±Ù‡Ø§ÛŒ Ø±Ù†Ú¯ÛŒØŒ Ù„Ù…Ø³ÛŒ\n- Ù†ÙˆØ±Ù‡Ø§ÛŒ Ø±Ù†Ú¯ÛŒ\n- Ù„Ù…Ø³ÛŒ"
+        "en": "Colourful lights with touch control.",
+        "fa": "دارای نورهای رنگی و کنترل لمسی."
       },
       "price": 390,
       "old": null,
@@ -666,11 +666,11 @@
       "cat": "decor",
       "name": {
         "en": "Smart RGB Cool Mist Diffuser",
-        "fa": "Ø¯Ø³ØªÚ¯Ø§Ù‡ Ø¨Ø®ÙˆØ± Ø³Ø±Ø¯ RGB Ù‡ÙˆØ´Ù…Ù†Ø¯"
+        "fa": "دستگاه بخور سرد هوشمند RGB"
       },
       "desc": {
-        "en": "RGB lighting, reacts to sound and music, aroma diffuser\\n- RGB lighting\\n- reacts to sound and music\\n- aroma diffuser",
-        "fa": "Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ RGBØŒ ÙˆØ§Ú©Ù†Ø´ Ø¨Ù‡ ØµØ¯Ø§ Ùˆ Ù…ÙˆØ³ÛŒÙ‚ÛŒØŒ Ø®ÙˆØ´Ø¨ÙˆÚ©Ù†Ù†Ø¯Ù‡\\n- Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ RGB\\n- ÙˆØ§Ú©Ù†Ø´ Ø¨Ù‡ ØµØ¯Ø§ Ùˆ Ù…ÙˆØ³ÛŒÙ‚ÛŒ\\n- Ø®ÙˆØ´Ø¨ÙˆÚ©Ù†Ù†Ø¯Ù‡"
+        "en": "Features RGB lighting, sound and music response, and aroma-diffuser functionality.",
+        "fa": "دارای نورپردازی RGB، واکنش به صدا و موسیقی و قابلیت پخش رایحه."
       },
       "price": 650,
       "old": null,
@@ -694,11 +694,11 @@
       "cat": "decor",
       "name": {
         "en": "Golden LED Curtain Lights (3x3 m)",
-        "fa": "Ø±ÛŒØ³Ù‡ Ù¾Ø±Ø¯Ù‡â€ŒØ§ÛŒ LED Ø·Ù„Ø§ÛŒÛŒ (Û³Ã—Û³ Ù…ØªØ±)"
+        "fa": "ریسهٔ پرده‌ای LED طلایی (۳×۳ متر)"
       },
       "desc": {
-        "en": "10 LED strands, multiple lighting modes\n- 10 LED strands\n- multiple lighting modes",
-        "fa": "Û±Û° Ø±Ø¯ÛŒÙ Ø³ÛŒÙ… LEDØŒ Ú†Ù†Ø¯ Ø­Ø§Ù„Øª Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ\n- Û±Û° Ø±Ø¯ÛŒÙ Ø³ÛŒÙ… LED\n- Ú†Ù†Ø¯ Ø­Ø§Ù„Øª Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ"
+        "en": "3 × 3 m curtain lights with 10 LED strands and multiple lighting modes.",
+        "fa": "چراغ پرده‌ای ۳×۳ متر با ۱۰ رشتهٔ LED و چند حالت نورپردازی."
       },
       "price": 400,
       "old": null,
@@ -721,11 +721,11 @@
       "cat": "decor",
       "name": {
         "en": "Rotating Galaxy Moon & Star Night Light",
-        "fa": "Ú†Ø±Ø§Øº Ø®ÙˆØ§Ø¨ Ú©Ù‡Ú©Ø´Ø§Ù†ÛŒ Ú†Ø±Ø®Ø´ÛŒ Ù…Ø§Ù‡ Ùˆ Ø³ØªØ§Ø±Ù‡"
+        "fa": "چراغ خواب چرخشی کهکشانی با طرح ماه و ستاره"
       },
       "desc": {
-        "en": "Pink, blue and purple, works on USB and battery\\n- Pink\\n- blue and purple\\n- works on USB and battery",
-        "fa": "Ø±Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØµÙˆØ±ØªÛŒØŒ Ø¢Ø¨ÛŒØŒ Ø¨Ù†ÙØ´ØŒ Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ\\n- Ø±Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØµÙˆØ±ØªÛŒ\\n- Ø¢Ø¨ÛŒ\\n- Ø¨Ù†ÙØ´\\n- Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ"
+        "en": "Available in pink, blue, and purple. Operates via USB or batteries.",
+        "fa": "در رنگ‌های صورتی، آبی و بنفش موجود است و با USB یا باتری کار می‌کند."
       },
       "price": 450,
       "old": null,
@@ -749,11 +749,11 @@
       "cat": "decor",
       "name": {
         "en": "Decorative LED Tabletop Fountain with Stones",
-        "fa": "Ø¢Ø¨Ù†Ù…Ø§ÛŒ Ø¯Ú©ÙˆØ±Ø§ØªÛŒÙˆ Ø±ÙˆÙ…ÛŒØ²ÛŒ LED Ø¨Ø§ Ø³Ù†Ú¯â€ŒÙ‡Ø§ÛŒ ØªØ²Ø¦ÛŒÙ†ÛŒ"
+        "fa": "آبنمای رومیزی دکوری با چراغ‌های LED و سنگ‌های تزئینی"
       },
       "desc": {
-        "en": "4 LED lights, runs on 2 AA batteries\n- 4 LED lights\n- runs on 2 AA batteries",
-        "fa": "Û´ Ú†Ø±Ø§Øº LEDØŒ Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ Û² Ø¨Ø§ØªØ±ÛŒ Ù‚Ù„Ù…ÛŒ AA\n- Û´ Ú†Ø±Ø§Øº LED\n- Ú©Ø§Ø±Ú©Ø±Ø¯ Ø¨Ø§ Û² Ø¨Ø§ØªØ±ÛŒ Ù‚Ù„Ù…ÛŒ AA"
+        "en": "Features four LED lights and runs on two AA batteries.",
+        "fa": "دارای چهار چراغ LED و قابل استفاده با دو باتری قلمی AA."
       },
       "price": 600,
       "old": null,
@@ -776,11 +776,11 @@
       "cat": "decor",
       "name": {
         "en": "Hanging Teapot Decorative Fountain",
-        "fa": "Ø¢Ø¨Ù†Ù…Ø§ÛŒ Ø¯Ú©ÙˆØ±ÛŒ Ø·Ø±Ø­ Ù‚ÙˆØ±ÛŒ Ù…Ø¹Ù„Ù‚"
+        "fa": "آبنمای دکوری آویز با طرح قوری"
       },
       "desc": {
-        "en": "4 LED lights, 12 decorative stones, quiet pump, USB and battery\n- 4 LED lights\n- 12 decorative stones\n- quiet pump\n- USB and battery",
-        "fa": "Û´ Ú†Ø±Ø§Øº LEDØŒ Û±Û² Ø³Ù†Ú¯ ØªØ²Ø¦ÛŒÙ†ÛŒØŒ Ù¾Ù…Ù¾ Ú©Ù…â€ŒØµØ¯Ø§ØŒ USB Ùˆ Ø¨Ø§ØªØ±ÛŒ\n- Û´ Ú†Ø±Ø§Øº LED\n- Û±Û² Ø³Ù†Ú¯ ØªØ²Ø¦ÛŒÙ†ÛŒ\n- Ù¾Ù…Ù¾ Ú©Ù…â€ŒØµØ¯Ø§\n- USB Ùˆ Ø¨Ø§ØªØ±ÛŒ"
+        "en": "Features four LED lights, 12 decorative stones, a quiet pump, and USB or battery power.",
+        "fa": "دارای چهار چراغ LED، ۱۲ سنگ تزئینی و پمپ کم‌صدا؛ با USB یا باتری کار می‌کند."
       },
       "price": 590,
       "old": null,
@@ -803,11 +803,11 @@
       "cat": "decor",
       "name": {
         "en": "Modern Decorative Fireplace (3D Flame)",
-        "fa": "Ø´ÙˆÙ…ÛŒÙ†Ù‡ Ø¯Ú©ÙˆØ±ÛŒ Ù…Ø¯Ø±Ù† (Ø´Ø¹Ù„Ù‡ Ø³Ù‡â€ŒØ¨Ø¹Ø¯ÛŒ)"
+        "fa": "شومینهٔ دکوری مدرن با شعلهٔ سه‌بعدی"
       },
       "desc": {
-        "en": "Adjustable colour lighting",
-        "fa": "Ù†ÙˆØ±Ù¾Ø±Ø¯Ø§Ø²ÛŒ Ø±Ù†Ú¯ÛŒ Ù‚Ø§Ø¨Ù„ ØªÙ†Ø¸ÛŒÙ…"
+        "en": "Features adjustable coloured lighting.",
+        "fa": "دارای نورپردازی رنگی قابل تنظیم."
       },
       "price": 700,
       "old": null,
@@ -830,11 +830,11 @@
       "cat": "beauty",
       "name": {
         "en": "SIMISI Men's Perfumed Soap",
-        "fa": "ØµØ§Ø¨ÙˆÙ† Ø¹Ø·Ø±ÛŒ Ù…Ø±Ø¯Ø§Ù†Ù‡ SIMISI"
+        "fa": "صابون عطری مردانهٔ SIMISI"
       },
       "desc": {
-        "en": "Fragrance lasts 7 to 8 hours",
-        "fa": "Ù…Ø§Ù†Ø¯Ú¯Ø§Ø±ÛŒ Ø±Ø§ÛŒØ­Ù‡ Û· ØªØ§ Û¸ Ø³Ø§Ø¹Øª"
+        "en": "The fragrance lasts for 7 to 8 hours.",
+        "fa": "رایحهٔ آن ۷ تا ۸ ساعت ماندگاری دارد."
       },
       "price": 90,
       "old": null,
@@ -857,11 +857,11 @@
       "cat": "beauty",
       "name": {
         "en": "14-Day Hair Root Shampoo",
-        "fa": "Ø´Ø§Ù…Ù¾Ùˆ Ø±ÛŒØ´Ù‡ Û±Û´ Ø±ÙˆØ²Ù‡"
+        "fa": "شامپوی تقویت ریشهٔ مو ۱۴ روزه"
       },
       "desc": {
-        "en": "Herbal formula, strengthens hair roots\n- Herbal formula\n- strengthens hair roots",
-        "fa": "ÙØ±Ù…ÙˆÙ„ Ú¯ÛŒØ§Ù‡ÛŒØŒ ØªÙ‚ÙˆÛŒØª Ø±ÛŒØ´Ù‡ Ù…Ùˆ\n- ÙØ±Ù…ÙˆÙ„ Ú¯ÛŒØ§Ù‡ÛŒ\n- ØªÙ‚ÙˆÛŒØª Ø±ÛŒØ´Ù‡ Ù…Ùˆ"
+        "en": "Herbal formula designed to help strengthen hair roots.",
+        "fa": "فرمول گیاهی برای کمک به تقویت ریشهٔ مو."
       },
       "price": 110,
       "old": null,
@@ -884,11 +884,11 @@
       "cat": "beauty",
       "name": {
         "en": "Peach Face Wash Foam (One Spring)",
-        "fa": "ÙÙˆÙ… Ø´Ø³ØªØ´ÙˆÛŒ ØµÙˆØ±Øª Ù‡Ù„Ùˆ (One Spring)"
+        "fa": "فوم شست‌وشوی صورت با عصارهٔ هلو (One Spring)"
       },
       "desc": {
-        "en": "168 ml, contains peach extract\n- 168 ml\n- contains peach extract",
-        "fa": "Ø­Ø¬Ù… Û±Û¶Û¸ Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±ØŒ Ø­Ø§ÙˆÛŒ Ø¹ØµØ§Ø±Ù‡ Ù‡Ù„Ùˆ\n- Ø­Ø¬Ù… Û±Û¶Û¸ Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±\n- Ø­Ø§ÙˆÛŒ Ø¹ØµØ§Ø±Ù‡ Ù‡Ù„Ùˆ"
+        "en": "168 ml, with peach extract.",
+        "fa": "حجم ۱۶۸ میلی‌لیتر، حاوی عصارهٔ هلو."
       },
       "price": 190,
       "old": null,
@@ -911,11 +911,11 @@
       "cat": "beauty",
       "name": {
         "en": "Retinol Eye Cream (SILKDERMIS)",
-        "fa": "Ú©Ø±Ù… Ø¯ÙˆØ± Ú†Ø´Ù… Ø±ØªÛŒÙ†ÙˆÙ„ (SILKDERMIS)"
+        "fa": "کرم دور چشم رتینول (SILKDERMIS)"
       },
       "desc": {
-        "en": "20 g, with authenticity QR code\n- 20 g\n- with authenticity QR code",
-        "fa": "Ø­Ø¬Ù… Û²Û° Ú¯Ø±Ø§Ù…ØŒ Ø¯Ø§Ø±Ø§ÛŒ QR Ú©Ø¯ Ø§ØµØ§Ù„Øª\n- Ø­Ø¬Ù… Û²Û° Ú¯Ø±Ø§Ù…\n- Ø¯Ø§Ø±Ø§ÛŒ QR Ú©Ø¯ Ø§ØµØ§Ù„Øª"
+        "en": "20 g, with a QR code for authenticity verification.",
+        "fa": "حجم ۲۰ گرام، همراه با کد QR برای بررسی اصالت."
       },
       "price": 180,
       "old": null,
@@ -938,11 +938,11 @@
       "cat": "beauty",
       "name": {
         "en": "Ginger Shampoo (EBUG, 500 ml)",
-        "fa": "Ø´Ø§Ù…Ù¾Ùˆ Ø²Ù†Ø¬Ø¨ÛŒÙ„ (EBUG - ÛµÛ°Û° Ù…ÛŒÙ„ÛŒâ€ŒÙ„ÛŒØªØ±)"
+        "fa": "شامپوی زنجبیل (EBUG، ۵۰۰ میلی‌لیتر)"
       },
       "desc": {
-        "en": "Natural ginger extract, anti hair-loss\n- Natural ginger extract\n- anti hair-loss",
-        "fa": "Ø¹ØµØ§Ø±Ù‡ Ø·Ø¨ÛŒØ¹ÛŒ Ø²Ù†Ø¬Ø¨ÛŒÙ„ØŒ Ø¶Ø¯Ø±ÛŒØ²Ø´\n- Ø¹ØµØ§Ø±Ù‡ Ø·Ø¨ÛŒØ¹ÛŒ Ø²Ù†Ø¬Ø¨ÛŒÙ„\n- Ø¶Ø¯Ø±ÛŒØ²Ø´"
+        "en": "Contains natural ginger extract and is marketed to help reduce hair loss.",
+        "fa": "حاوی عصارهٔ طبیعی زنجبیل و با ادعای کمک به کاهش ریزش مو."
       },
       "price": 300,
       "old": null,
@@ -965,11 +965,11 @@
       "cat": "beauty",
       "name": {
         "en": "Youth & Hydration Skin Ampoules (60-pack)",
-        "fa": "Ø¢Ù…Ù¾ÙˆÙ„ Ø¬ÙˆØ§Ù†Ø³Ø§Ø² Ùˆ Ø¢Ø¨Ø±Ø³Ø§Ù† Ù‚ÙˆÛŒ Ù¾ÙˆØ³Øª (Ù¾Ú© Û¶Û° Ø¹Ø¯Ø¯ÛŒ)"
+        "fa": "آمپول‌های پوستی جوان‌ساز و آبرسان (بستهٔ ۶۰ عددی)"
       },
       "desc": {
-        "en": "60-piece night serum pack",
-        "fa": "Ù¾Ú© Û¶Û° Ø¹Ø¯Ø¯ÛŒ Ø³Ø±Ù… Ø´Ø¨Ø§Ù†Ù‡"
+        "en": "A pack of 60 night-serum ampoules.",
+        "fa": "بستهٔ ۶۰ عددی آمپول سرم شب."
       },
       "price": 500,
       "old": null,
@@ -992,11 +992,11 @@
       "cat": "beauty",
       "name": {
         "en": "Olive Eye Cream (ZOZU)",
-        "fa": "Ú©Ø±Ù… Ø¯ÙˆØ± Ú†Ø´Ù… Ø²ÛŒØªÙˆÙ† (ZOZU)"
+        "fa": "کرم دور چشم با روغن زیتون (ZOZU)"
       },
       "desc": {
-        "en": "Contains olive oil, hydrates the eye area\n- Contains olive oil\n- hydrates the eye area",
-        "fa": "Ø­Ø§ÙˆÛŒ Ø±ÙˆØºÙ† Ø²ÛŒØªÙˆÙ†ØŒ Ø¢Ø¨Ø±Ø³Ø§Ù† Ø¯ÙˆØ± Ú†Ø´Ù…\n- Ø­Ø§ÙˆÛŒ Ø±ÙˆØºÙ† Ø²ÛŒØªÙˆÙ†\n- Ø¢Ø¨Ø±Ø³Ø§Ù† Ø¯ÙˆØ± Ú†Ø´Ù…"
+        "en": "Contains olive oil and is intended to moisturize the eye area.",
+        "fa": "حاوی روغن زیتون و مناسب برای آبرسانی پوست دور چشم."
       },
       "price": 200,
       "old": null,
@@ -1022,11 +1022,11 @@
       "cat": "beauty",
       "name": {
         "en": "Kids Doll-Style Perfume Spray",
-        "fa": "Ø¹Ø·Ø±Ù¾Ø§Ø´ Ú©ÙˆØ¯Ú©Ø§Ù†Ù‡ Ø¹Ø±ÙˆØ³Ú©ÛŒ Ùˆ ÙØ§Ù†ØªØ²ÛŒ"
+        "fa": "اسپری عطر کودکانه با طرح عروسکی فانتزی"
       },
       "desc": {
-        "en": "Fancy doll design for children",
-        "fa": "Ø·Ø±Ø­ ÙØ§Ù†ØªØ²ÛŒ Ùˆ Ø¹Ø±ÙˆØ³Ú©ÛŒ Ù…Ù†Ø§Ø³Ø¨ Ú©ÙˆØ¯Ú©Ø§Ù†"
+        "en": "A fancy doll-style design for children.",
+        "fa": "با طرح عروسکی و فانتزی، مناسب کودکان."
       },
       "price": 550,
       "old": null,
@@ -1050,11 +1050,11 @@
       "cat": "home",
       "name": {
         "en": "Multi-function Kitchen Grater with Container",
-        "fa": "Ø±Ù†Ø¯Ù‡ Ú†Ù†Ø¯Ú©Ø§Ø±Ù‡ Ø¢Ø´Ù¾Ø²Ø®Ø§Ù†Ù‡ (Ø¸Ø±Ùâ€ŒØ¯Ø§Ø±)"
+        "fa": "رندهٔ چندکارهٔ آشپزخانه با مخزن"
       },
       "desc": {
-        "en": "Stainless steel blades, with collection container\\n- Stainless steel blades\\n- with collection container",
-        "fa": "ØªÛŒØºÙ‡â€ŒÙ‡Ø§ÛŒ Ø§Ø³ØªÛŒÙ„ØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø¸Ø±Ù Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ\\n- ØªÛŒØºÙ‡â€ŒÙ‡Ø§ÛŒ Ø§Ø³ØªÛŒÙ„\\n- Ø¯Ø§Ø±Ø§ÛŒ Ø¸Ø±Ù Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ"
+        "en": "Stainless steel blades with a collection container.",
+        "fa": "دارای تیغه‌های استیل ضدزنگ و ظرف جمع‌آوری مواد."
       },
       "price": 300,
       "old": null,
@@ -1081,11 +1081,11 @@
       "cat": "home",
       "name": {
         "en": "Single Inflatable Sofa",
-        "fa": "Ù…Ø¨Ù„ Ø¨Ø§Ø¯ÛŒ ØªÚ©â€ŒÙ†ÙØ±Ù‡ (Inflatable Sofa)"
+        "fa": "مبل بادی یک‌نفره"
       },
       "desc": {
-        "en": "85x74 cm, supports up to 100 kg, includes repair patch\\n- 85x74 cm\\n- supports up to 100 kg\\n- includes repair patch",
-        "fa": "Ø§Ø¨Ø¹Ø§Ø¯ Û¸ÛµÃ—Û·Û´ Ø³Ø§Ù†ØªÛŒâ€ŒÙ…ØªØ±ØŒ ØªØ­Ù…Ù„ ÙˆØ²Ù† ØªØ§ Û±Û°Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ø§Ù…ØŒ Ù‡Ù…Ø±Ø§Ù‡ Ø¨Ø±Ú†Ø³Ø¨ ØªØ±Ù…ÛŒÙ…\\n- Ø§Ø¨Ø¹Ø§Ø¯ Û¸ÛµÃ—Û·Û´ Ø³Ø§Ù†ØªÛŒâ€ŒÙ…ØªØ±\\n- ØªØ­Ù…Ù„ ÙˆØ²Ù† ØªØ§ Û±Û°Û° Ú©ÛŒÙ„ÙˆÚ¯Ø±Ø§Ù…\\n- Ù‡Ù…Ø±Ø§Ù‡ Ø¨Ø±Ú†Ø³Ø¨ ØªØ±Ù…ÛŒÙ…"
+        "en": "Measures 85 × 74 cm, supports up to 100 kg, and includes a repair patch.",
+        "fa": "ابعاد ۸۵×۷۴ سانتی‌متر، تحمل وزن تا ۱۰۰ کیلوگرم، همراه با برچسب ترمیم."
       },
       "price": 800,
       "old": null,
@@ -1112,11 +1112,11 @@
       "cat": "home",
       "name": {
         "en": "3-Tier Corner Shelf for Bathroom & Kitchen",
-        "fa": "Ø´Ù„Ù Ú©Ù†Ø¬ÛŒ Ø³Ù‡â€ŒØ·Ø¨Ù‚Ù‡ Ø­Ù…Ø§Ù… Ùˆ Ø¢Ø´Ù¾Ø²Ø®Ø§Ù†Ù‡"
+        "fa": "شلف کنجی سه‌طبقه برای حمام و آشپزخانه"
       },
       "desc": {
-        "en": "Water and moisture resistant, easy to install\\n- Water and moisture resistant\\n- easy to install",
-        "fa": "Ù…Ù‚Ø§ÙˆÙ… Ø¯Ø± Ø¨Ø±Ø§Ø¨Ø± Ø¢Ø¨ Ùˆ Ø±Ø·ÙˆØ¨ØªØŒ Ù†ØµØ¨ Ø¢Ø³Ø§Ù†\\n- Ù…Ù‚Ø§ÙˆÙ… Ø¯Ø± Ø¨Ø±Ø§Ø¨Ø± Ø¢Ø¨ Ùˆ Ø±Ø·ÙˆØ¨Øª\\n- Ù†ØµØ¨ Ø¢Ø³Ø§Ù†"
+        "en": "Water- and moisture-resistant, with easy installation.",
+        "fa": "در برابر آب و رطوبت مقاوم است و به‌آسانی نصب می‌شود."
       },
       "price": 450,
       "old": null,
@@ -1140,11 +1140,11 @@
       "cat": "home",
       "name": {
         "en": "Atomic Gas Lighter, Gun Design (with clock)",
-        "fa": "ÙÙ†Ø¯Ú© Ú¯Ø§Ø²ÛŒ Ø§ØªÙ…ÛŒ Ø·Ø±Ø­ Ø§Ø³Ù„Ø­Ù‡ (Ø³Ø§Ø¹Øªâ€ŒØ¯Ø§Ø±)"
+        "fa": "فندک گازی طرح تفنگ با شعلهٔ آبی و ساعت"
       },
       "desc": {
-        "en": "Blue atomic flame, foldable, analogue clock\n- Blue atomic flame\n- foldable\n- analogue clock",
-        "fa": "Ø´Ø¹Ù„Ù‡ Ø¢Ø¨ÛŒ Ø§ØªÙ…ÛŒØŒ ØªØ§Ø´ÙˆØŒ Ø¯Ø§Ø±Ø§ÛŒ Ø³Ø§Ø¹Øª Ø¢Ù†Ø§Ù„ÙˆÚ¯\n- Ø´Ø¹Ù„Ù‡ Ø¢Ø¨ÛŒ Ø§ØªÙ…ÛŒ\n- ØªØ§Ø´Ùˆ\n- Ø¯Ø§Ø±Ø§ÛŒ Ø³Ø§Ø¹Øª Ø¢Ù†Ø§Ù„ÙˆÚ¯"
+        "en": "Features a blue flame, a foldable design, and an analogue clock.",
+        "fa": "دارای شعلهٔ آبی، طراحی تاشو و ساعت آنالوگ."
       },
       "price": 600,
       "old": null,

@@ -37,7 +37,7 @@ function ShopPage() {
   const [sort, setSort] = useState(() => saved.sort || "default");
   const [sortMenuOpen, setSortMenuOpen] = useState(false);
   const [page, setPage] = useState(() => saved.page || 1);
-  const [category, setCategory] = useState(() => saved.category || "all");
+  const [category, setCategory] = useState(() => new URLSearchParams(location.search).get("category") || saved.category || "all");
   const searchRef = useRef(null);
   const sortMenuRef = useRef(null);
   const mountedRef = useRef(false);
@@ -49,6 +49,14 @@ function ShopPage() {
     });
     return () => window.cancelAnimationFrame(frame);
   }, [location.hash]);
+
+  useEffect(() => {
+    const requestedCategory = new URLSearchParams(location.search).get("category");
+    if (!requestedCategory) return;
+    setCategory(requestedCategory);
+    setPage(1);
+    setQ("");
+  }, [location.search, setQ]);
 
   const query = q.trim().toLocaleLowerCase(lang === "fa" ? "fa-AF" : "en-US");
 

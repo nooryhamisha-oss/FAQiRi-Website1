@@ -13,6 +13,11 @@
 }
 
 .order-heading { margin: 0 0 .9rem; }
+.order-back-link { display: inline-flex; min-height: 2.25rem; align-items: center; gap: .45rem; margin: 0 0 .6rem; color: var(--order-accent); font-size: .88rem; font-weight: 700; text-decoration: none; }
+.order-back-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.order-back-link:focus-visible { outline: 2px solid var(--order-accent); outline-offset: 3px; }
+.order-back-link svg { width: 1rem; height: 1rem; }
+.order-page[dir="rtl"] .order-back-link svg { transform: rotate(180deg); }
 .order-heading h1 { margin: 0; color: var(--order-text); font-size: clamp(1.45rem, 2.5vw, 1.9rem); font-weight: 750; line-height: 1.25; }
 .order-heading p { margin: .3rem 0 0; color: var(--order-muted); font-size: .88rem; line-height: 1.45; }
 

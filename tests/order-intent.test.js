@@ -10,7 +10,8 @@ import { T } from "../src/shop/i18n.js";
 
 const require = createRequire(import.meta.url);
 const products = require("../src/shop/seed.json").products;
-const cases = [1, 14, 35].map((id) => products.find((product) => product.id === id));
+// Keep these examples tied to products present in the current seed catalog.
+const cases = [3, 14, 35].map((id) => products.find((product) => product.id === id));
 
 test("product details and order paths keep each selected product id", () => {
   for (const product of cases) {

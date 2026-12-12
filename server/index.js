@@ -190,8 +190,11 @@ async function sendWithResend(payload, idempotencyKey) {
     signal: AbortSignal.timeout(10_000),
   });
   if (!response.ok) {
-    // Provider response bodies can contain operational details; never return or log them.
-    throw Object.assign(new Error("mail_provider_failed"), { statusCode: response.status });
+    // Keep provider response bodies private; statuses are enough to diagnose common setup errors.
+    throw Object.assign(new Error("mail_provider_failed"), {
+      statusCode: response.status,
+      requestId: response.headers.get("x-resend-id") || response.headers.get("x-request-id") || "unavailable",
+    });
   }
   const result = await response.json().catch(() => null);
   return Boolean(result?.id);
@@ -278,13 +281,28 @@ async function handleContact(request, response, origin) {
     const sent = await record.result;
     if (!sent) {
       idempotencyRecords.delete(key);
-      return sendJson(response, 503, { ok: false, retryable: false }, origin);
+      console.error("Contact email is not configured: set RESEND_API_KEY, RESEND_FROM_EMAIL, and CONTACT_RECEIVER_EMAIL in the server environment.");
+      return sendJson(response, 503, {
+        ok: false,
+        code: "email_not_configured",
+        message: "Contact email is not configured yet. Please try again later.",
+        retryable: false,
+      }, origin);
     }
     return sendJson(response, 200, { ok: true }, origin);
-  } catch {
+  } catch (error) {
     idempotencyRecords.delete(key);
-    console.error("Contact email delivery failed.");
-    return sendJson(response, 502, { ok: false, retryable: true }, origin);
+    console.error("Contact email delivery failed:", {
+      status: Number.isInteger(error.statusCode) ? error.statusCode : "network_error",
+      requestId: error.requestId || "unavailable",
+      errorType: error.name || "Error",
+    });
+    return sendJson(response, 502, {
+      ok: false,
+      code: "email_delivery_failed",
+      message: "Your message could not be delivered right now. Please try again later.",
+      retryable: true,
+    }, origin);
   }
 }
 
@@ -361,7 +379,6 @@ async function getAssistantShopContext() {
         variants: item.variants,
       })),
       contact: { whatsapp: seed.settings?.whatsapp || "" },
-      currency: "AFN",
     };
   }
 
@@ -423,7 +440,13 @@ async function handleChat(request, response, origin) {
   }
 
   const apiKey = process.env.GROQ_API_KEY;
-  if (!apiKey) return sendJson(response, 503, { error: "Chat service is not configured." }, origin);
+  if (!apiKey) {
+    console.error("Groq chat is not configured: set GROQ_API_KEY in the server environment.");
+    return sendJson(response, 503, {
+      error: "The assistant is not configured yet. Please try again later.",
+      code: "groq_not_configured",
+    }, origin);
+  }
 
   try {
     const shopContext = await getAssistantShopContext();
@@ -448,18 +471,35 @@ async function handleChat(request, response, origin) {
       signal: AbortSignal.timeout(25_000),
     });
     if (!upstream.ok) {
-      console.error("Groq chat request failed with status:", upstream.status);
-      return sendJson(response, 502, { error: "The assistant is temporarily unavailable. Please try again." }, origin);
+      console.error("Groq chat request failed:", {
+        status: upstream.status,
+        model: process.env.GROQ_MODEL || "openai/gpt-oss-120b",
+        requestId: upstream.headers.get("x-request-id") || upstream.headers.get("cf-ray") || "unavailable",
+      });
+      return sendJson(response, 502, {
+        error: "The assistant is temporarily unavailable. Please try again.",
+        code: "groq_request_failed",
+      }, origin);
     }
     const result = await upstream.json().catch(() => null);
     const reply = result?.choices?.[0]?.message?.content;
     if (typeof reply !== "string" || !reply.trim()) {
-      return sendJson(response, 502, { error: "The assistant could not create a reply. Please try again." }, origin);
+      console.error("Groq chat response did not contain a text reply.");
+      return sendJson(response, 502, {
+        error: "The assistant could not create a reply. Please try again.",
+        code: "groq_invalid_response",
+      }, origin);
     }
     return sendJson(response, 200, { reply: reply.trim() }, origin);
-  } catch {
-    console.error("Groq chat request failed.");
-    return sendJson(response, 502, { error: "The assistant is temporarily unavailable. Please try again." }, origin);
+  } catch (error) {
+    console.error("Groq chat request failed before receiving a valid response:", {
+      errorType: error.name || "Error",
+      timedOut: error.name === "TimeoutError" || error.name === "AbortError",
+    });
+    return sendJson(response, 502, {
+      error: "The assistant is temporarily unavailable. Please try again.",
+      code: "groq_unavailable",
+    }, origin);
   }
 }
 
@@ -489,10 +529,16 @@ export async function handleApiRequest(request, response) {
     } else {
       sendJson(response, 404, { ok: false, error: "Not found." }, origin);
     }
-  } catch {
+  } catch (error) {
     if (!response.headersSent && !response.destroyed) {
-      console.error("Contact endpoint failed.");
-      sendJson(response, 500, { ok: false }, origin);
+      console.error("API request failed:", {
+        path: url.pathname,
+        errorType: error.name || "Error",
+      });
+      const isChat = url.pathname === "/api/chat";
+      sendJson(response, 500, isChat
+        ? { error: "The assistant is temporarily unavailable. Please try again.", code: "api_internal_error" }
+        : { ok: false, code: "api_internal_error", message: "The request could not be completed. Please try again." }, origin);
     }
   }
 }

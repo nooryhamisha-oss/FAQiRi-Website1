@@ -11,12 +11,12 @@ import {
 
 import { useSite } from "../site/SiteContext.jsx";
 
-const catImgs = [
-  "/images/categories/electronics.webp",
-  "/images/categories/home-appliances.webp",
-  "/images/categories/health-care.webp",
-  "/images/categories/decorative-items.webp",
-  "/images/categories/accessory.webp",
+const homeCategories = [
+  { id: "electronics", image: "/images/categories/electronics.webp" },
+  { id: "care", image: "/images/categories/health-care.webp" },
+  { id: "decor", image: "/images/categories/decorative-items.webp" },
+  { id: "beauty", image: "/images/categories/accessory.webp" },
+  { id: "home", image: "/images/categories/home-appliances.webp" },
 ];
 
 const whyIcons = [ShieldCheck, Zap, Headphones, Star];
@@ -143,23 +143,23 @@ export default function Home() {
         <SectionTitle>{t.ourCategories}</SectionTitle>
 
         <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-          {t.cats.map((c, k) => (
+          {homeCategories.map((category, k) => (
             <Link
-              key={c}
-              to="/#categories"
+              key={category.id}
+              to={`/shop?category=${category.id}#products`}
               className="group bg-[#DFE9DF] p-4 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:bg-[#1B3029]"
             >
               <div className="overflow-hidden bg-[#F5F2E9] dark:bg-[#12231E]">
                 <img
-                  src={catImgs[k]}
-                  alt={c}
+                  src={category.image}
+                  alt={t.cats[k]}
                   loading="lazy"
                   className="aspect-[10/9] w-full object-cover transition group-hover:scale-105"
                 />
               </div>
 
               <p className="mt-3 font-semibold text-[#17352B] dark:text-[#F3F0E8]">
-                {c}
+                {t.cats[k]}
               </p>
             </Link>
           ))}

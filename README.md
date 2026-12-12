@@ -5,9 +5,9 @@ Official website development project for FAQiRi.
 ## Team Project
 A collaborative website development project.
 
-## Contact email backend
+## API and local development
 
-The contact form posts to `/api/contact`. Start the Node API and Vite together during development:
+The Contact form and AI Assistant use `/api/contact` and `/api/chat`. Locally, run the existing Node HTTP server with Vite:
 
 ```powershell
 npm.cmd run dev
@@ -15,16 +15,18 @@ npm.cmd run dev
 
 This starts the API on port `3001` and Vite on port `5173`.
 
-Configure these values in the backend environment (the root `.env` is ignored by Git):
+The root `.env` is ignored by Git. For local development, set:
 
-- `CONTACT_RECEIVER_EMAIL`: the private inbox that receives contact messages.
-- `RESEND_API_KEY`: a Resend API key with email sending access.
-- `RESEND_FROM_EMAIL`: a sender identity verified in Resend.
-- `CONTACT_ALLOWED_ORIGINS`: comma-separated exact website origins, including scheme (for example `https://example.com`).
-- `CONTACT_PORT`: optional API port; defaults to `3001`.
-- `VITE_CONTACT_API_URL`: public API origin for a separately hosted backend (for example `https://api.example.com`); leave unset when the API is served from the website origin.
+- `GROQ_API_KEY`: private Groq key used by the server.
+- `GROQ_MODEL`: optional model id; defaults to `openai/gpt-oss-120b`.
+- `RESEND_API_KEY`: private Resend key.
+- `RESEND_FROM_EMAIL`: sender address on a domain verified in Resend.
+- `CONTACT_RECEIVER_EMAIL`: destination inbox for Contact form messages.
+- `PORT`: optional local HTTP server port; defaults to `3001`.
 
-The Resend key is never exposed to the frontend, and the contact request does not include a recipient address. Configure the same variables in the production backend host, and set `CONTACT_ALLOWED_ORIGINS` to the deployed website origins. The existing public contact email remains in the site's shared contact details. The sender must be verified with Resend before delivery will work. The API uses Resend's email endpoint and `Idempotency-Key` support so a retry uses the same key and does not intentionally create duplicate messages.
+On Netlify, add the four required production secrets/configuration values (`GROQ_API_KEY`, `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `CONTACT_RECEIVER_EMAIL`) with Functions scope. `GROQ_MODEL` is optional; `PORT`, `CONTACT_PORT`, `CONTACT_ALLOWED_ORIGINS`, and the `VITE_*_API_URL` values are not needed when the site and API use the same Netlify domain. Same-origin requests are allowed. The API request never includes a recipient address, and provider keys stay on the server. Contact emails use Resend's idempotency key so retries do not intentionally create duplicates.
+
+Before production email delivery, verify a domain in the Resend dashboard. Add the DNS records Resend displays at your domain's DNS provider, wait for the domain status to show verified, then set `RESEND_FROM_EMAIL` to an address on that domain, for example `FAQiRi Contact <contact@your-domain.com>`. `onboarding@resend.dev` is for testing and is restricted to the Resend account's own email address. This project cannot inspect the verification state of your Resend account.
 
 ## AI Assistant
 
@@ -32,11 +34,11 @@ The AI Assistant sends chat requests to the backend at `/api/chat`; the browser 
 
 - `GROQ_API_KEY` is required on the backend.
 - `GROQ_MODEL` optionally selects the model; the default is `openai/gpt-oss-120b`.
-- `PORT` or `CONTACT_PORT` optionally selects the shared backend port (default `3001`).
-- `API_PROXY_TARGET` optionally changes the Vite development proxy target.
-- `VITE_API_URL` optionally sets a public API origin when frontend and backend are hosted separately.
+- `PORT` optionally selects the local API port (default `3001`).
 
-The development command also starts the chat API, so the assistant works without opening a second terminal. The backend uses Node's built-in `fetch`, so no additional AI SDK or server dependency is required.
+The development command also starts the API, so the assistant works without opening a second terminal. The deployment reuses this same `server/index.js` logic through `netlify/functions/api.mjs`; Netlify does not run the standalone server process. The backend uses Node's built-in `fetch`, so no provider SDK dependency is required.
+
+Netlify uses `npm run build`, publishes `dist`, and discovers functions in `netlify/functions`. The `/api/chat`, `/api/contact`, and `/api/health` paths are bound directly to the API Function. Other paths use the SPA fallback, which lets React Router serve `/ai-assistant`, `/shop`, `/contact`, and product/order URLs on refresh. Order checkout continues to use WhatsApp; `ORDER_RECEIVER_EMAIL` is not read by the application.
 
 ## Store catalog and administration
 

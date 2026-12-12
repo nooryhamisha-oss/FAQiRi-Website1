@@ -6,6 +6,8 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# The API Function binds its own /api/* paths. Netlify resolves function paths
+# before applying this SPA fallback, so API requests are not served index.html.
 [[redirects]]
   from = "/*"
   to = "/index.html"

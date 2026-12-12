@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, MessageCircle, Minus, PackageCheck, Plus, Trash2, UserRound } from "lucide-react";
+import { ArrowLeft, ChevronDown, MessageCircle, Minus, PackageCheck, Plus, Trash2, UserRound } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { useSite } from "../site/SiteContext.jsx";
@@ -194,6 +194,10 @@ function OrderPage() {
       <section dir={fa ? "rtl" : "ltr"} className="order-page" style={colors}>
       <div className="order-container">
         <header className="order-heading">
+          <Link to="/shop" className="order-back-link">
+            <ArrowLeft aria-hidden="true" />
+            <span>{copy.backToShop}</span>
+          </Link>
           <h1>{copy.title}</h1>
           <p>{copy.subtitle}</p>
         </header>
