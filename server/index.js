@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { createHash, randomUUID } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import seed from "../src/shop/seed.json" with { type: "json" };
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const MAX_BODY_BYTES = 16 * 1024;
@@ -290,7 +291,6 @@ async function handleContact(request, response, origin) {
 async function getAssistantShopContext() {
   if (assistantCatalogCache && Date.now() - assistantCatalogCachedAt < 60_000) return assistantCatalogCache;
 
-  const seedPromise = readFile(path.join(root, "src/shop/seed.json"), "utf8").then((content) => JSON.parse(content));
   const categories = {
     electronics: { en: "Electronics & Appliances", fa: "\u0627\u0644\u06a9\u062a\u0631\u0648\u0646\u06cc\u06a9 \u0648 \u0644\u0648\u0627\u0632\u0645 \u0628\u0631\u0642\u06cc" },
     care: { en: "Care, Medical & Sports", fa: "\u0645\u0631\u0627\u0642\u0628\u062a\u060c \u0637\u0628\u06cc \u0648 \u0648\u0631\u0632\u0634\u06cc" },
@@ -342,7 +342,6 @@ async function getAssistantShopContext() {
   }
 
   if (!catalog) {
-    const seed = await seedPromise;
     catalog = {
       currency: "AFN",
       categories,
@@ -468,10 +467,17 @@ await loadLocalEnv();
 const origins = allowedOrigins();
 const port = Number(process.env.CONTACT_PORT || process.env.PORT || 3001);
 
-const server = createServer(async (request, response) => {
+export async function handleApiRequest(request, response) {
   const url = new URL(request.url || "/", "http://localhost");
   const origin = request.headers.origin;
-  if (origin && !origins.has(origin)) return sendJson(response, 403, { ok: false, error: "Origin not allowed." });
+  const requestHost = request.headers["x-forwarded-host"] || request.headers.host;
+  let sameOrigin = false;
+  try {
+    sameOrigin = Boolean(origin && requestHost && new URL(origin).host === requestHost);
+  } catch {
+    sameOrigin = false;
+  }
+  if (origin && !origins.has(origin) && !sameOrigin) return sendJson(response, 403, { ok: false, error: "Origin not allowed." });
   if (url.pathname === "/api/health" && request.method === "GET") {
     return sendJson(response, 200, { status: "ok", groqConfigured: Boolean(process.env.GROQ_API_KEY) }, origin);
   }
@@ -489,8 +495,11 @@ const server = createServer(async (request, response) => {
       sendJson(response, 500, { ok: false }, origin);
     }
   }
-});
+}
 
-server.listen(port, "0.0.0.0", () => {
-  console.log(`FAQiRi contact API listening on port ${port}.`);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const server = createServer(handleApiRequest);
+  server.listen(port, "0.0.0.0", () => {
+    console.log(`FAQiRi contact API listening on port ${port}.`);
+  });
+}
