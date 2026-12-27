@@ -37,7 +37,7 @@ export default function ProductPage({ p, t, lang, num, money, onAdd, onOpen, onH
 
       <div className="shop-detail-layout">
         <section className="shop-gallery" aria-label={title}>
-          <div className="shop-gallery-main"><ProductImage p={p} lang={lang} idx={img} /></div>
+          <div className="shop-gallery-main"><ProductImage p={p} lang={lang} idx={img} eager /></div>
           {images.length > 1 && <div className="shop-gallery-thumbs" aria-label={copy.images}>
             {images.map((_, index) => <button key={`${p.id}-${index}`} type="button" className={index === img ? "selected" : ""} onClick={() => setImg(index)} aria-label={`${copy.images} ${num(index + 1)}`} aria-pressed={index === img}><ProductImage p={p} lang={lang} idx={index} /></button>)}
           </div>}

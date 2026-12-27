@@ -9,6 +9,9 @@ process.env.GROQ_MODEL = "test-model";
 process.env.RESEND_API_KEY = "test-resend-key";
 process.env.RESEND_FROM_EMAIL = "FAQiRi <contact@example.test>";
 process.env.CONTACT_RECEIVER_EMAIL = "receiver@example.test";
+process.env.VITE_SUPABASE_URL = "https://faqiri-test.supabase.co";
+process.env.VITE_SUPABASE_PUBLISHABLE_KEY = "test-public-key";
+process.env.SUPABASE_SERVICE_ROLE_KEY = "test-server-service-key";
 
 const { handleApiRequest } = await import("../server/index.js");
 const netlifyApi = await import("../netlify/functions/api.mjs");
@@ -53,6 +56,16 @@ test("POST /api/chat sends selected model to Groq and returns the assistant repl
   t.after(() => { globalThis.fetch = originalFetch; });
   let sentRequest;
   globalThis.fetch = async (url, options) => {
+    if (url === "https://faqiri-test.supabase.co/rest/v1/rpc/faqiri_public_catalog") {
+      assert.equal(options.method, "POST");
+      assert.equal(options.headers.apikey, "test-public-key");
+      assert.equal(options.headers.Authorization, undefined);
+      return new Response(JSON.stringify({
+        categories: [{ id: "live-category", name_en: "Live category", name_fa: "دستهٔ زنده" }],
+        products: [{ id: "live-product", legacy_id: 17, category_id: "live-category", name_en: "Live Supabase product", name_fa: "محصول زنده", price: 125, currency: "AFN", status: "published", in_stock: true }],
+        settings: { currency: "AFN", whatsapp: "93700000000" },
+      }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }
     assert.equal(url, "https://api.groq.com/openai/v1/chat/completions");
     sentRequest = { headers: options.headers, body: JSON.parse(options.body) };
     return new Response(JSON.stringify({ choices: [{ message: { content: "Hello from the assistant." } }] }), {
@@ -68,6 +81,7 @@ test("POST /api/chat sends selected model to Groq and returns the assistant repl
   assert.deepEqual(result.body, { reply: "Hello from the assistant." });
   assert.equal(sentRequest.body.model, "test-model");
   assert.equal(sentRequest.headers.Authorization, "Bearer test-groq-key");
+  assert.match(sentRequest.body.messages[0].content, /Live Supabase product/);
 });
 
 test("POST /api/chat rejects malformed conversations before calling Groq", async () => {
@@ -76,8 +90,28 @@ test("POST /api/chat rejects malformed conversations before calling Groq", async
   assert.equal(typeof result.body.error, "string");
 });
 
+test("POST /api/orders sends validated order data to the server-only Supabase RPC", async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  let rpcRequest;
+  globalThis.fetch = async (url, options) => {
+    assert.equal(url, "https://faqiri-test.supabase.co/rest/v1/rpc/faqiri_create_order");
+    rpcRequest = { headers: options.headers, body: JSON.parse(options.body) };
+    return new Response(JSON.stringify({ id: randomUUID(), order_number: 42 }), { status: 200 });
+  };
+  const result = await callApi("/api/orders", { body: { order: {
+    idempotency_key: randomUUID(),
+    items: [{ product_id: randomUUID(), quantity: 1 }],
+    customer: { name: "Test Buyer", phone: "93700000000", province: "Kabul", address: "Test address" },
+  } } });
+  assert.equal(result.status, 201);
+  assert.equal(rpcRequest.headers.apikey, "test-server-service-key");
+  assert.equal(rpcRequest.headers.Authorization, "Bearer test-server-service-key");
+  assert.equal(rpcRequest.body.order_input.customer.name, "Test Buyer");
+});
+
 test("Netlify Function binds API paths and adapts a chat request to the existing backend", async (t) => {
-  assert.deepEqual(netlifyApi.config.path, ["/api/chat", "/api/contact", "/api/health"]);
+  assert.deepEqual(netlifyApi.config.path, ["/api/chat", "/api/contact", "/api/orders", "/api/health"]);
   const originalFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = originalFetch; });
   globalThis.fetch = async () => new Response(JSON.stringify({ choices: [{ message: { content: "Function adapter works." } }] }), {

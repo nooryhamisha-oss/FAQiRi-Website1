@@ -2,7 +2,7 @@ import { Readable } from "node:stream";
 import { handleApiRequest } from "../../server/index.js";
 
 export const config = {
-  path: ["/api/chat", "/api/contact", "/api/health"],
+  path: ["/api/chat", "/api/contact", "/api/orders", "/api/health"],
 };
 
 export default async function api(request) {

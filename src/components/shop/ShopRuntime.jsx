@@ -7,6 +7,8 @@ import { createOrderIntent, productDetailsPath } from "../../shop/order-intent.j
 import seed from "../../shop/seed.json";
 import { CATS } from "../../shop/data.js";
 import { fetchPublicCatalog, isSupabaseConfigured, mapSeedProduct } from "../../shop/supabase.js";
+import { readCatalogCache, writeCatalogCache } from "../../shop/catalogCache.js";
+import { recordCatalogDiagnostic } from "../../shop/catalogDiagnostics.js";
 import { T } from "../../shop/i18n.js";
 import CartDrawer from "./CartDrawer.jsx";
 import "./styles.css";
@@ -39,12 +41,15 @@ export function ShopRuntime({ children, checkoutPage = false }) {
   const fa = lang === "fa";
   const t = T[fa ? "fa" : "en"];
   const [remoteCatalog, setRemoteCatalog] = useState(null);
-  const [catalogError, setCatalogError] = useState(false);
-  const products = remoteCatalog?.products || seedProducts;
-  const settings = remoteCatalog?.settings || seed.settings || {};
+  const [catalogReceivedAt, setCatalogReceivedAt] = useState(0);
+  const [catalogError, setCatalogError] = useState("");
+  const [catalogLoading, setCatalogLoading] = useState(isSupabaseConfigured);
+  const [catalogAttempt, setCatalogAttempt] = useState(0);
+  const products = isSupabaseConfigured ? (remoteCatalog?.products || []) : seedProducts;
+  const settings = isSupabaseConfigured ? (remoteCatalog?.settings || {}) : (seed.settings || {});
   const categories = remoteCatalog?.categories?.map((category) => ({
     id: category.id, icon: category.icon, name: { en: category.name_en, fa: category.name_fa || "" },
-  })) || CATS;
+  })) || (isSupabaseConfigured ? [] : CATS);
 
   const [cart, setCart] = useState(() => load("cart", []));
   const [customer, setCustomer] = useState(() => load("customer", initialCustomer));
@@ -54,17 +59,77 @@ export function ShopRuntime({ children, checkoutPage = false }) {
   const [toast, setToast] = useState("");
 
   useEffect(() => {
-    if (!isSupabaseConfigured) return undefined;
+    if (!isSupabaseConfigured) {
+      recordCatalogDiagnostic({ state: "error", phase: "configuration", endpoint: "/rest/v1/rpc/faqiri_public_catalog",
+        httpStatus: null, supabaseCode: "supabase_not_configured", message: "Supabase URL or publishable key is not configured in this build.",
+        details: "Only variable names are checked; no key value is recorded.", cacheStatus: "not_checked", cacheValid: false });
+      return undefined;
+    }
     let active = true;
-    fetchPublicCatalog().then((catalog) => {
-      if (!active) return;
-      setRemoteCatalog(catalog);
-      setCatalogError(false);
-    }).catch(() => {
-      if (active) setCatalogError(true);
-    });
+    setCatalogLoading(!remoteCatalog);
+    setCatalogError("");
+    let cacheState = { cacheStatus: "checking", cacheValid: false };
+    const refresh = async () => {
+      const cached = await readCatalogCache();
+      cacheState = { cacheStatus: cached.cacheStatus, cacheValid: cached.cacheValid };
+      recordCatalogDiagnostic({ state: "loading", phase: "request_start", endpoint: "/rest/v1/rpc/faqiri_public_catalog",
+        httpStatus: null, supabaseCode: null, message: "Catalog request started.", details: "",
+        cacheStatus: cacheState.cacheStatus, cacheValid: cacheState.cacheValid });
+      if (active && cached?.catalog) {
+        setRemoteCatalog((current) => current || cached.catalog);
+        setCatalogReceivedAt((current) => current || cached.savedAt || 0);
+        setCatalogLoading(false);
+      }
+      try {
+        const catalog = await fetchPublicCatalog(cacheState);
+        await writeCatalogCache(catalog);
+        if (!active) return;
+        setRemoteCatalog(catalog);
+        setCatalogReceivedAt(Date.now());
+        setCatalogError("");
+      } catch (error) {
+        if (!active) return;
+        const code = String(error?.code || "");
+        const status = Number(error?.status || 0);
+        const category = code === "42501" || status === 401 || status === 403
+          ? "access"
+          : code === "PGRST202" || status === 404
+            ? "rpc"
+            : code.startsWith("invalid_catalog_")
+              ? "response"
+              : "connection";
+        setCatalogError(category);
+      } finally {
+        if (active) setCatalogLoading(false);
+      }
+    };
+    refresh();
     return () => { active = false; };
+  }, [catalogAttempt]);
+
+  useEffect(() => {
+    const onJavaScriptError = (event) => {
+      if (!event?.message) return;
+      recordCatalogDiagnostic({ state: "error", phase: "javascript", endpoint: "/shop",
+        httpStatus: null, supabaseCode: null, message: event.message,
+        details: event.error?.stack || "Uncaught browser JavaScript error." });
+    };
+    const onUnhandledRejection = (event) => {
+      const reason = event?.reason;
+      recordCatalogDiagnostic({ state: "error", phase: "unhandled_rejection", endpoint: "/shop",
+        httpStatus: reason?.status || null, supabaseCode: reason?.code || null,
+        message: reason?.message || String(reason || "Unhandled promise rejection."),
+        details: reason?.details || reason?.stack || "Unhandled promise rejection." });
+    };
+    window.addEventListener("error", onJavaScriptError);
+    window.addEventListener("unhandledrejection", onUnhandledRejection);
+    return () => {
+      window.removeEventListener("error", onJavaScriptError);
+      window.removeEventListener("unhandledrejection", onUnhandledRejection);
+    };
   }, []);
+
+  const retryCatalog = useCallback(() => setCatalogAttempt((attempt) => attempt + 1), []);
 
   const num = useCallback(
     (value) => Number(value ?? 0).toLocaleString(fa ? "fa-AF" : "en-US"),
@@ -165,6 +230,10 @@ export function ShopRuntime({ children, checkoutPage = false }) {
     products,
     categories,
     catalogError,
+    catalogIsStale: Boolean(catalogError && remoteCatalog),
+    catalogReceivedAt,
+    catalogLoading,
+    retryCatalog,
     catalogConfigured: isSupabaseConfigured,
     settings,
     lines,

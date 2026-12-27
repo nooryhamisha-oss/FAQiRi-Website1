@@ -12,7 +12,7 @@
   min-height: clamp(36rem, calc(100dvh - 12rem), 52rem);
   flex: 1 1 auto;
   overflow: hidden;
-  margin-block-end: 3cm;
+  margin: 0;
   padding: clamp(.75rem, 1.6vw, 1.5rem);
   color: var(--ai-text);
   background: radial-gradient(ellipse at 78% 42%, rgb(23 107 80 / 8%), transparent 40%), linear-gradient(120deg, #edf2eb 0%, #e8eee7 58%, #e4ece5 100%);
@@ -55,7 +55,7 @@
 .ai-assistant-topbar { display: flex; min-height: 4.5rem; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem clamp(1rem, 2vw, 1.75rem); }
 .ai-assistant-brand { color: var(--ai-text); font-size: 1.1rem; font-weight: 700; letter-spacing: -.04em; }
 .ai-assistant-brand span { color: var(--ai-green); font-size: .75rem; letter-spacing: .04em; }
-.ai-assistant-conversation { display: flex; min-height: 0; flex: 1 1 auto; flex-direction: column; align-items: flex-start; gap: .85rem; overflow-y: auto; overscroll-behavior: contain; padding: clamp(1rem, 3vw, 2rem); scrollbar-width: thin; }
+.ai-assistant-conversation { display: flex; min-height: 0; flex: 1 1 auto; flex-direction: column; align-items: flex-start; gap: .85rem; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; overflow-anchor: none; padding: clamp(1rem, 3vw, 2rem); scrollbar-width: thin; }
 .ai-assistant-greeting,
 .ai-assistant-message,
 .ai-assistant-status { display: flex; max-width: min(92%, 42rem); align-items: flex-start; gap: .55rem; margin: 0; border-radius: 1.15rem; padding: .9rem 1.1rem; line-height: 1.75; overflow-wrap: anywhere; }
@@ -95,9 +95,9 @@
 .ai-assistant :focus-visible { outline: 3px solid #d5a74b; outline-offset: 3px; }
 
 @media (max-width: 760px) {
-  .ai-assistant { min-height: calc(100dvh - 3.5rem); margin-block-end: 0; padding: .65rem; }
+  .ai-assistant { min-height: calc(100dvh - 3.5rem); padding: .65rem; }
   .ai-assistant-layout,
-  .ai-assistant-layout.is-rtl { min-height: calc(100dvh - 5rem); grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(22rem, 1fr); grid-template-areas: "chat"; gap: 0; }
+  .ai-assistant-layout.is-rtl { min-height: calc(100dvh - 5rem); grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); grid-template-areas: "chat"; gap: 0; }
   .ai-assistant-chat { min-height: 22rem; }
   .ai-assistant-robot { display: none; }
   .ai-assistant.is-dark { color: var(--ai-text); background-color: #0a1310; }

@@ -8,6 +8,7 @@ import ProductImage from "../components/shop/ProductImage.jsx";
 import { minQty } from "../shop/pricing.js";
 import { AFGHANISTAN_PROVINCES } from "../shop/provinces.js";
 import { buildCheckoutMessage, normalizeNumber, waUrl } from "../shop/whatsapp.js";
+import { isSupabaseConfigured } from "../shop/supabase.js";
 import "./Order.css";
 
 function asciiDigits(value) {
@@ -40,6 +41,7 @@ function OrderPage() {
   const [errors, setErrors] = useState({});
   const [waState, setWaState] = useState("");
   const [waLink, setWaLink] = useState("");
+  const [recordState, setRecordState] = useState("");
   const [provinceOpen, setProvinceOpen] = useState(false);
   const [provinceActiveIndex, setProvinceActiveIndex] = useState(Math.max(0, AFGHANISTAN_PROVINCES.indexOf(selectedProvince)));
   const [provinceMenuMaxHeight, setProvinceMenuMaxHeight] = useState(256);
@@ -106,6 +108,7 @@ function OrderPage() {
     setErrors((current) => ({ ...current, [field]: undefined }));
     setWaState("");
     setWaLink("");
+    setRecordState("");
   };
 
   const selectProvince = (province) => {
@@ -155,6 +158,7 @@ function OrderPage() {
     event.preventDefault();
     setWaState("");
     setWaLink("");
+    setRecordState("");
 
     const nextErrors = {};
     ["name", "province", "district", "address"].forEach((field) => {
@@ -181,6 +185,29 @@ function OrderPage() {
     const message = buildCheckoutMessage({ lang, t, customer: customerInfo, province, lines, num, money });
     const url = waUrl(receiver, message);
     setWaLink(url);
+    const orderItems = lines.filter((line) => line.p?.dbId && !line.unavailable).map((line) => ({
+      product_id: line.p.dbId, quantity: Number(line.qty),
+      ...(line.variantId ? { variant_id: line.variantId } : {}),
+    }));
+    if (isSupabaseConfigured && orderItems.length === lines.length && orderItems.length) {
+      let key = "";
+      try {
+        key = sessionStorage.getItem("faqiri-order-idempotency") || crypto.randomUUID();
+        sessionStorage.setItem("faqiri-order-idempotency", key);
+      } catch { key = crypto.randomUUID(); }
+      setRecordState("saving");
+      fetch("/api/orders", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ order: { idempotency_key: key, items: orderItems, customer: {
+          name: customerInfo.name, phone, province: province.en, district: customerInfo.district || "",
+          address: customerInfo.address, notes: customerInfo.notes || "",
+        } } }),
+      }).then((result) => {
+        if (!result.ok) throw new Error("order_save_failed");
+        try { sessionStorage.removeItem("faqiri-order-idempotency"); } catch { /* The request was saved. */ }
+        setRecordState("saved");
+      }).catch(() => setRecordState("failed"));
+    }
     const popup = window.open(url, "_blank");
     if (popup) {
       popup.opener = null;
@@ -325,6 +352,9 @@ function OrderPage() {
                       </div>
                     ) : null}
                     {waState === "unavailable" ? <p role="alert" className="order-status order-status--error">{copy.whatsappUnavailable}</p> : null}
+                    {recordState === "saving" ? <p role="status" className="order-status">{lang === "fa" ? "سفارش در حال ثبت است…" : "Saving the order…"}</p> : null}
+                    {recordState === "saved" ? <p role="status" className="order-status order-status--success">{lang === "fa" ? "شمارهٔ سفارش ثبت‌شده نیز آماده است." : "Your order has also been recorded."}</p> : null}
+                    {recordState === "failed" ? <p role="status" className="order-status">{lang === "fa" ? "ثبت آنلاین سفارش انجام نشد؛ ادامهٔ سفارش شما در واتساپ آماده است." : "Online order storage was unavailable; your WhatsApp order is still ready."}</p> : null}
                     <button type="submit" form="order-form" className="order-submit-button" style={{ backgroundColor: dark ? "#1E8A67" : "#176B50", borderColor: dark ? "#1E8A67" : "#176B50", color: "#FFFFFF" }}>
                       <MessageCircle aria-hidden="true" />
                       <span>{copy.submitButton}</span>

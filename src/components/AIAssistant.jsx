@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   ArrowUp,
@@ -74,7 +74,7 @@ export default function AIAssistant() {
     { label: copy.orders, icon: ShoppingBag },
   ];
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const conversation = conversationRef.current;
     if (conversation) conversation.scrollTop = conversation.scrollHeight;
   }, [messages, loading, error]);

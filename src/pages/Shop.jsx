@@ -29,7 +29,7 @@ function readBrowseState() {
 }
 
 function ShopPage() {
-  const { t: baseText, lang, num, money, products, categories, catalogError, q, setQ, onOpen, onOrder } = useShop();
+  const { t: baseText, lang, num, money, products, categories, catalogError, catalogLoading, catalogIsStale, retryCatalog, q, setQ, onOpen, onOrder } = useShop();
   const location = useLocation();
   const navigate = useNavigate();
   const t = { ...baseText, ...SHOP_UI[lang === "fa" ? "fa" : "en"] };
@@ -144,7 +144,19 @@ function ShopPage() {
           <ArrowLeft aria-hidden="true" size={16} className={lang === "fa" ? "rotate-180" : ""} />
           {lang === "fa" ? "بازگشت به دستیار هوشمند" : "Back to assistant"}
         </button>}
-        {catalogError && <p className="shop-data-warning" role="status">{t.catalogFallback}</p>}
+        {catalogLoading && <p className="shop-data-warning" role="status">{lang === "fa" ? "در حال بارگذاری کاتالوگ فروشگاه…" : "Loading the store catalog…"}</p>}
+        {catalogError && <p className="shop-data-warning" role="alert">
+          {catalogIsStale
+            ? (lang === "fa" ? "اطلاعات ذخیره‌شده نمایش داده می‌شود؛ اتصال برای دریافت تغییرات تازه برقرار نشد." : "Showing the last saved catalog. Could not connect to refresh it.")
+            : catalogError === "rpc"
+            ? (lang === "fa" ? "تابع دریافت کاتالوگ در Supabase پیدا نشد یا در دسترس نیست." : "The Supabase catalog function was not found or is unavailable.")
+            : catalogError === "response"
+            ? (lang === "fa" ? "پاسخ کاتالوگ از Supabase قابل‌خواندن نبود." : "Supabase returned an unreadable catalog response.")
+            : catalogError === "access"
+            ? (lang === "fa" ? "دسترسی کاتالوگ از طرف Supabase رد شد. مجوز RPC عمومی و تنظیمات RLS را بررسی کنید." : "Supabase denied catalog access. Check the public catalog RPC grant and RLS configuration.")
+            : (lang === "fa" ? "ارتباط با Supabase برقرار نشد. اتصال شبکه و تنظیمات پروژه را بررسی کنید." : "Could not connect to the Supabase catalog. Check the network and project configuration.")}
+          <button type="button" className="shop-reset" onClick={retryCatalog}>{lang === "fa" ? "تلاش دوباره" : "Try again"}</button>
+        </p>}
         <div className="shop-toolbar">
           <label className="shop-search">
             <Search aria-hidden="true" size={18} />
@@ -178,7 +190,7 @@ function ShopPage() {
         </nav>
 
         <div className="shop-products-area">
-            {slice.length === 0 ? <div className="shop-empty"><h2>{t.noResults}</h2><button type="button" className="shop-reset" onClick={() => setQ("")}>{t.clearSearch}</button></div> :
+            {slice.length === 0 ? <div className="shop-empty"><h2>{catalogLoading ? (lang === "fa" ? "در حال بارگذاری…" : "Loading…") : catalogError ? (lang === "fa" ? "کاتالوگ در دسترس نیست." : "The catalog is unavailable.") : t.noResults}</h2>{!catalogError && !catalogLoading && <button type="button" className="shop-reset" onClick={() => setQ("")}>{t.clearSearch}</button>}</div> :
               <div className="shop-product-grid">
                 {slice.map((product) => <ProductCard key={product.id} p={product} {...{ t, lang, num, money, onOpen, onOrder }} />)}
               </div>}

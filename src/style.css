@@ -126,8 +126,14 @@ html.dark body:has(#form) {
 
 .app-shell > .site-main.ai-assistant-main {
   display: flex;
+  min-height: 0;
   overflow: visible;
   padding: 0;
+}
+
+.app-shell.is-assistant-route {
+  min-height: 100vh;
+  min-height: 100dvh;
 }
 
 .app-shell > footer {
