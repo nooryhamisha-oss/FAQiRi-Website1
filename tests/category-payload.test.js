@@ -21,9 +21,22 @@ test("new category payload trims names, generates its slug and preserves parent 
   assert.equal(result.row.sort_order, 4);
 });
 
-test("category payload requires a Persian name and falls back to it for English", () => {
+test("category payload requires Persian and English names", () => {
   assert.throws(() => createCategoryPayload({ name_fa: "  " }), { message: "category_name_fa_required" });
-  const result = createCategoryPayload({ name_fa: "دسته نو" }, () => "abcdef12-0000");
-  assert.equal(result.row.name_en, "دسته نو");
+  assert.throws(() => createCategoryPayload({ name_fa: "دسته نو" }), { message: "category_name_en_required" });
+  const result = createCategoryPayload({ name_fa: "دسته نو", name_en: "New category" }, () => "abcdef12-0000");
+  assert.equal(result.row.name_en, "New category");
   assert.equal(result.row.parent_id, null);
+});
+
+test("editing a category keeps its existing database ID", () => {
+  const result = createCategoryPayload({
+    originalId: "electronics",
+    slug: "electronics",
+    name_fa: "الکترونیک و لوازم برقی",
+    name_en: "Electronics & Appliances",
+  });
+
+  assert.equal(result.id, "electronics");
+  assert.equal(result.row.id, "electronics");
 });

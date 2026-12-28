@@ -55,7 +55,8 @@ function formRecord(form) {
 }
 
 function adminErrorMessage(error, t) {
-  if (error?.message === "category_name_fa_required") return "\u0646\u0627\u0645 \u0641\u0627\u0631\u0633\u06cc \u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u0631\u0627 \u0648\u0627\u0631\u062f \u06a9\u0646\u06cc\u062f.";
+  if (error?.message === "category_name_fa_required") return t.categoryNameFaRequired;
+  if (error?.message === "category_name_en_required") return t.categoryNameEnRequired;
   if (error?.message === "product_status_conflict") return "\u0648\u0636\u0639\u06cc\u062a \u0645\u062d\u0635\u0648\u0644 \u062a\u063a\u06cc\u06cc\u0631 \u0646\u06a9\u0631\u062f. \u0641\u0647\u0631\u0633\u062a \u0631\u0627 \u062a\u0627\u0632\u0647 \u06a9\u0646\u06cc\u062f \u0648 \u062f\u0648\u0628\u0627\u0631\u0647 \u0627\u0645\u062a\u062d\u0627\u0646 \u06a9\u0646\u06cc\u062f.";
   if (error?.message === "product_update_not_found") return "\u0645\u062d\u0635\u0648\u0644 \u0628\u0631\u0627\u06cc \u0648\u06cc\u0631\u0627\u06cc\u0634 \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f. \u0641\u0647\u0631\u0633\u062a \u0631\u0627 \u062a\u0627\u0632\u0647 \u06a9\u0646\u06cc\u062f.";
   if (error?.message === "product_duplicate_name_fa") return "\u0645\u062d\u0635\u0648\u0644\u06cc \u0628\u0627 \u0647\u0645\u06cc\u0646 \u0646\u0627\u0645 \u0641\u0627\u0631\u0633\u06cc \u0627\u0632 \u0642\u0628\u0644 \u062b\u0628\u062a \u0634\u062f\u0647 \u0627\u0633\u062a.";
@@ -320,8 +321,9 @@ export default function Admin() {
       return;
     }
     const nameFa = String(categoryForm.name_fa || "").trim();
-    const nameEn = String(categoryForm.name_en || "").trim() || nameFa;
-    if (!nameFa || !nameEn) { setError(t.required); return; }
+    const nameEn = String(categoryForm.name_en || "").trim();
+    if (!nameFa) { setError(t.categoryNameFaRequired); return; }
+    if (!nameEn) { setError(t.categoryNameEnRequired); return; }
     await run(async () => {
       await saveCategory({ ...categoryForm, name_fa: nameFa, name_en: nameEn, originalId: categoryEditing || undefined });
       setCategoryEditing(""); setCategoryForm({ id: "", slug: "", parent_id: "", name_en: "", name_fa: "", icon: "image", sort_order: 0, active: true });
@@ -486,7 +488,7 @@ export default function Admin() {
         <fieldset className="admin-form-grid admin-fieldset" disabled={busy}>
           <label>{"\u0646\u0627\u0645 \u0645\u062d\u0635\u0648\u0644 (\u0641\u0627\u0631\u0633\u06cc) *"}<input required value={form.name_fa} onChange={updateForm("name_fa")} autoFocus /></label>
           <label>{"\u0646\u0627\u0645 \u0627\u0646\u06af\u0644\u06cc\u0633\u06cc (\u0627\u062e\u062a\u06cc\u0627\u0631\u06cc)"}<input value={form.name_en} onChange={updateForm("name_en")} /></label>
-          <label>{"\u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc *"}<AdminSelect required ariaLabel={fa ? "دسته‌بندی" : "Category"} dir={fa ? "rtl" : "ltr"} disabled={busy} value={form.category_id} onChange={updateForm("category_id")} options={[{ value: "", label: "انتخاب دسته‌بندی" }, ...catalog.categories.filter((category) => category.active || category.id === form.category_id).map((category) => ({ value: category.id, label: categoryName(category) }))]} /></label>
+          <label>{t.category} *<AdminSelect required ariaLabel={t.category} dir={fa ? "rtl" : "ltr"} disabled={busy} value={form.category_id} onChange={updateForm("category_id")} options={[{ value: "", label: t.selectCategory }, ...catalog.categories.filter((category) => category.active || category.id === form.category_id).map((category) => ({ value: category.id, label: categoryName(category) }))]} /></label>
           <label>{"\u0642\u06cc\u0645\u062a (\u0627\u0641\u063a\u0627\u0646\u06cc) *"}<input required min="0" type="number" step="0.01" value={form.price} onChange={updateForm("price")} /></label>
           <label>{"\u0642\u06cc\u0645\u062a \u0642\u0628\u0644\u06cc (\u0627\u062e\u062a\u06cc\u0627\u0631\u06cc)"}<input min="0" type="number" step="0.01" value={form.old_price} onChange={updateForm("old_price")} /></label>
           {catalog.permissions?.["inventory.manage"] && <><label>{"\u062a\u0639\u062f\u0627\u062f \u0645\u0648\u062c\u0648\u062f"}<input min="0" type="number" value={form.quantity_on_hand} onChange={updateForm("quantity_on_hand")} /></label><label className="admin-check"><input type="checkbox" checked={form.in_stock} onChange={updateForm("in_stock")} />{"\u0645\u0648\u062c\u0648\u062f \u0628\u0631\u0627\u06cc \u0633\u0641\u0627\u0631\u0634"}</label></>}
@@ -522,9 +524,9 @@ export default function Admin() {
       {catalog.permissions?.["categories.manage"] && categoryFormOpen && <form className="admin-form admin-category-form" dir={fa ? "rtl" : "ltr"} onSubmit={saveCategoryForm}>
         <div className="admin-section-heading"><h3>{categoryEditing ? "\u0648\u06cc\u0631\u0627\u06cc\u0634 \u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc" : "\u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u062c\u062f\u06cc\u062f"}</h3><button type="button" className="admin-secondary" disabled={busy} onClick={() => { setCategoryFormOpen(false); setCategoryEditing(""); }}>{"\u0644\u063a\u0648"}</button></div>
         <fieldset className="admin-form-grid admin-fieldset" disabled={busy}>
-          <label>{"\u0646\u0627\u0645 \u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u0628\u0647 \u0641\u0627\u0631\u0633\u06cc *"}<input required value={categoryForm.name_fa || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, name_fa: event.target.value }))} /></label>
-          <label>{"\u0646\u0627\u0645 \u0627\u0646\u06af\u0644\u06cc\u0633\u06cc (\u0627\u062e\u062a\u06cc\u0627\u0631\u06cc)"}<input value={categoryForm.name_en || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, name_en: event.target.value }))} /></label>
-          <label>{"\u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u0648\u0627\u0644\u062f (\u0627\u062e\u062a\u06cc\u0627\u0631\u06cc)"}<AdminSelect ariaLabel={fa ? "دسته‌بندی والد (اختیاری)" : "Parent category (optional)"} dir={fa ? "rtl" : "ltr"} disabled={busy} value={categoryForm.parent_id || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, parent_id: event.target.value }))} options={[{ value: "", label: "بدون والد" }, ...catalog.categories.filter((category) => category.id !== categoryEditing && !category.parent_id).map((category) => ({ value: category.id, label: categoryName(category) }))]} /></label>
+          <label>{t.categoryFa} *<input required value={categoryForm.name_fa || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, name_fa: event.target.value }))} /></label>
+          <label>{t.categoryEn} *<input required value={categoryForm.name_en || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, name_en: event.target.value }))} /></label>
+          <label>{t.parentCategory}<AdminSelect ariaLabel={t.parentCategory} dir={fa ? "rtl" : "ltr"} disabled={busy} value={categoryForm.parent_id || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, parent_id: event.target.value }))} options={[{ value: "", label: t.noParent }, ...catalog.categories.filter((category) => category.id !== categoryEditing && !category.parent_id).map((category) => ({ value: category.id, label: categoryName(category) }))]} /></label>
           <label className="admin-wide">{"\u062a\u0648\u0636\u06cc\u062d \u06a9\u0648\u062a\u0627\u0647 (\u0627\u062e\u062a\u06cc\u0627\u0631\u06cc)"}<textarea rows="3" value={categoryForm.description_fa || ""} onChange={(event) => setCategoryForm((current) => ({ ...current, description_fa: event.target.value }))} /></label>
         </fieldset>
         <p className="admin-help">{"\u0634\u0646\u0627\u0633\u0647 \u0628\u0647\u200c\u0637\u0648\u0631 \u062e\u0648\u062f\u06a9\u0627\u0631 \u0633\u0627\u062e\u062a\u0647 \u0645\u06cc\u200c\u0634\u0648\u062f. \u062f\u0631 \u0633\u0627\u062e\u062a\u0627\u0631 \u0641\u0639\u0644\u06cc \u0628\u0631\u0627\u06cc \u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u0639\u06a9\u0633 \u0648\u062c\u0648\u062f \u0646\u062f\u0627\u0631\u062f."}</p>
@@ -536,7 +538,7 @@ export default function Admin() {
         {testCategoryCheck.state === "loading" && <p role="status">\u062f\u0631 \u062d\u0627\u0644 \u062e\u0648\u0627\u0646\u062f\u0646 \u0641\u0642\u0637\u200c\u062e\u0648\u0627\u0646\u062f\u0646\u06cc \u0627\u0632 Supabase...</p>}
         {testCategoryCheck.state === "not_found" && <p className="admin-help" role="status">\u0627\u06cc\u0646 \u062f\u0633\u062a\u0647\u200c\u0628\u0646\u062f\u06cc \u062f\u0631 \u062c\u062f\u0648\u0644 \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f</p>}
         {testCategoryCheck.state === "found" && <dl className="admin-category-diagnostic-results">{testCategoryCheck.rows.map((row) => <div key={row.id}>
-          <dt>{row.name_fa || row.name_en || row.id}</dt>
+          <dt>{categoryName(row)}</dt>
           <dd>{"\u0634\u0646\u0627\u0633\u0647"}: <code dir="ltr">{row.id}</code></dd>
           <dd>{"\u0646\u0627\u0645 \u0641\u0627\u0631\u0633\u06cc"}: {row.name_fa || "\u062e\u0627\u0644\u06cc"}</dd>
           <dd>{"\u0646\u0627\u0645 \u0627\u0646\u06af\u0644\u06cc\u0633\u06cc"}: {row.name_en || "\u062e\u0627\u0644\u06cc"}</dd>

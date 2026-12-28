@@ -16,9 +16,26 @@ test("admin permission diagnostic exposes only the three requested booleans", ()
   });
 });
 
-test("decor category gets a Persian-only label fallback without changing category data", () => {
-  const category = { id: "decor", name_en: "Decorative Products", name_fa: null };
-  assert.equal(adminCategoryLabel(category, "fa"), "\u0645\u062d\u0635\u0648\u0644\u0627\u062a \u062a\u0632\u0626\u06cc\u0646\u06cc");
-  assert.equal(adminCategoryLabel(category, "en"), "Decorative Products");
-  assert.equal(category.name_fa, null);
+test("admin category labels are localized without changing stored category data", () => {
+  const categories = [
+    { id: "electronics", name_en: "Electronics & Appliances", name_fa: null, expectedFa: "الکترونیک و لوازم برقی" },
+    { id: "care", name_en: "Care, Medical & Sports", name_fa: null, expectedFa: "مراقبت، طبی و ورزشی" },
+    { id: "decor", name_en: "Decorative Products", name_fa: null, expectedFa: "وسایل تزئینی" },
+    { id: "beauty", name_en: "Beauty & Hygiene", name_fa: null, expectedFa: "زیبایی و بهداشت" },
+    { id: "home", name_en: "Home & Miscellaneous", name_fa: null, expectedFa: "خانه و متفرقه" },
+  ];
+
+  for (const category of categories) {
+    assert.equal(adminCategoryLabel(category, "fa"), category.expectedFa);
+    assert.equal(adminCategoryLabel(category, "en"), category.name_en);
+    assert.equal(category.name_fa, null);
+  }
+});
+
+test("admin category labels prefer stored translations and never show English as Persian fallback", () => {
+  const custom = { id: "custom", name_en: "Custom English", name_fa: "نام فارسی" };
+  assert.equal(adminCategoryLabel(custom, "fa"), "نام فارسی");
+  assert.equal(adminCategoryLabel(custom, "en"), "Custom English");
+  assert.equal(adminCategoryLabel({ id: "electronics", name_en: "Electronics & Appliances", name_fa: "Electronics & Appliances" }, "fa"), "الکترونیک و لوازم برقی");
+  assert.equal(adminCategoryLabel({ id: "other", name_en: "Other English" }, "fa"), "دسته‌بندی (other)");
 });

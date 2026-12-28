@@ -1,7 +1,8 @@
 export function createCategoryPayload(category, createId = () => crypto.randomUUID()) {
   const nameFa = String(category.name_fa || "").trim();
-  const nameEn = String(category.name_en || "").trim() || nameFa;
+  const nameEn = String(category.name_en || "").trim();
   if (!nameFa) throw new Error("category_name_fa_required");
+  if (!nameEn) throw new Error("category_name_en_required");
 
   const slugBase = nameEn.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "category";
   const generatedSlug = category.originalId ? category.slug : slugBase + "-" + createId().slice(0, 8);
