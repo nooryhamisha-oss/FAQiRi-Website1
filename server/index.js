@@ -3,7 +3,6 @@ import { readFile } from "node:fs/promises";
 import { createHash, randomUUID } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import seed from "../src/shop/seed.json" with { type: "json" };
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const MAX_BODY_BYTES = 16 * 1024;
@@ -168,10 +167,17 @@ function pruneIdempotencyRecords() {
 }
 
 async function sendWithResend(payload, idempotencyKey) {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.RESEND_FROM_EMAIL;
-  const receiver = process.env.CONTACT_RECEIVER_EMAIL;
-  if (!apiKey || !from || !receiver) return false;
+  const apiKey = String(process.env.RESEND_API_KEY || "").trim();
+  const from = String(process.env.RESEND_FROM_EMAIL || "").trim();
+  const receiver = String(process.env.CONTACT_RECEIVER_EMAIL || "").trim();
+  const missing = [
+    !apiKey && "RESEND_API_KEY",
+    !from && "RESEND_FROM_EMAIL",
+    !receiver && "CONTACT_RECEIVER_EMAIL",
+  ].filter(Boolean);
+  if (missing.length) {
+    throw Object.assign(new Error("email_not_configured"), { code: "email_not_configured", missing });
+  }
 
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -188,16 +194,96 @@ async function sendWithResend(payload, idempotencyKey) {
       text: `Name: ${payload.name}\nEmail: ${payload.email}\n\n${payload.message}`,
     }),
     signal: AbortSignal.timeout(10_000),
+  }).catch((error) => {
+    throw Object.assign(new Error("mail_provider_unavailable"), {
+      code: error.name === "TimeoutError" ? "resend_timeout" : "resend_network_error",
+      cause: error,
+    });
   });
   if (!response.ok) {
-    // Keep provider response bodies private; statuses are enough to diagnose common setup errors.
+    const detail = await response.json().catch(() => ({}));
+    const providerCode = typeof detail?.name === "string" && /^[A-Za-z0-9_.-]{1,80}$/.test(detail.name)
+      ? detail.name
+      : "provider_rejected";
     throw Object.assign(new Error("mail_provider_failed"), {
+      code: providerCode,
       statusCode: response.status,
       requestId: response.headers.get("x-resend-id") || response.headers.get("x-request-id") || "unavailable",
     });
   }
   const result = await response.json().catch(() => null);
-  return Boolean(result?.id);
+  if (typeof result?.id !== "string" || !result.id) {
+    throw Object.assign(new Error("mail_provider_invalid_response"), {
+      code: "invalid_provider_response",
+      statusCode: response.status,
+    });
+  }
+  return true;
+}
+
+async function sendOrderNotification(orderInput, savedOrder, idempotencyKey) {
+  const apiKey = String(process.env.RESEND_API_KEY || "").trim();
+  const from = String(process.env.RESEND_FROM_EMAIL || "").trim();
+  const receiver = String(process.env.ORDER_RECEIVER_EMAIL || "").trim();
+  if (!apiKey || !from || !receiver) {
+    return { sent: false, code: "email_not_configured" };
+  }
+  const items = Array.isArray(savedOrder?.items) ? savedOrder.items : [];
+  const itemLines = items.map((item) => {
+    const name = item.name_en || item.name_fa || "Product";
+    return `- ${name} × ${item.quantity} — ${item.line_total} ${item.currency || savedOrder.currency || "AFN"}`;
+  });
+  const response = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+      "Idempotency-Key": idempotencyKey,
+    },
+    body: JSON.stringify({
+      from,
+      to: [receiver],
+      subject: `FAQiRi order #${savedOrder.order_number || "received"}`,
+      text: [
+        `Order: ${savedOrder.order_number || "unavailable"}`,
+        `Status: ${savedOrder.status || "pending"}`,
+        `Customer: ${String(orderInput.customer.name || "").trim()}`,
+        `Phone: ${String(orderInput.customer.phone || "").trim()}`,
+        `Province: ${String(orderInput.customer.province || "").trim()}`,
+        `District: ${String(orderInput.customer.district || "").trim()}`,
+        `Address: ${String(orderInput.customer.address || "").trim()}`,
+        `Notes: ${String(orderInput.customer.notes || "").trim()}`,
+        "",
+        "Items:",
+        ...itemLines,
+        "",
+        `Total: ${savedOrder.total} ${savedOrder.currency || "AFN"}`,
+      ].join("\n"),
+    }),
+    signal: AbortSignal.timeout(10_000),
+  }).catch((error) => ({
+    ok: false,
+    status: null,
+    requestId: "unavailable",
+    code: error.name === "TimeoutError" ? "resend_timeout" : "resend_network_error",
+  }));
+  if (!response.ok) {
+    let code = response.code;
+    let requestId = response.requestId;
+    if (typeof response.status === "number") {
+      const detail = await response.json().catch(() => ({}));
+      code = typeof detail?.name === "string" && /^[A-Za-z0-9_.-]{1,80}$/.test(detail.name)
+        ? detail.name
+        : "provider_rejected";
+      requestId = response.headers.get("x-resend-id") || response.headers.get("x-request-id") || "unavailable";
+    }
+    return { sent: false, code, status: response.status, requestId };
+  }
+  const detail = await response.json().catch(() => null);
+  if (typeof detail?.id !== "string" || !detail.id) {
+    return { sent: false, code: "invalid_provider_response", status: response.status };
+  }
+  return { sent: true };
 }
 
 async function handleContact(request, response, origin) {
@@ -278,28 +364,50 @@ async function handleContact(request, response, origin) {
   };
   idempotencyRecords.set(key, record);
   try {
-    const sent = await record.result;
-    if (!sent) {
-      idempotencyRecords.delete(key);
-      console.error("Contact email is not configured: set RESEND_API_KEY, RESEND_FROM_EMAIL, and CONTACT_RECEIVER_EMAIL in the server environment.");
-      return sendJson(response, 503, {
-        ok: false,
-        code: "email_not_configured",
-        message: "Contact email is not configured yet. Please try again later.",
-        retryable: false,
-      }, origin);
-    }
+    await record.result;
     return sendJson(response, 200, { ok: true }, origin);
   } catch (error) {
     idempotencyRecords.delete(key);
+    if (error.code === "email_not_configured") {
+      console.error("Contact email is not configured:", { missing: error.missing });
+      return sendJson(response, 503, {
+        ok: false,
+        code: "email_not_configured",
+        missing: error.missing,
+        message: "Contact email is not configured yet. Please ask the site administrator to check the server environment.",
+        retryable: false,
+      }, origin);
+    }
+    const diagnosticCode = Number.isInteger(error.statusCode)
+      ? `resend_http_${error.statusCode}`
+      : (error.code || "resend_network_error");
+    if (error.statusCode === 403) {
+      console.error("Resend rejected the contact email configuration:", {
+        status: 403,
+        providerCode: error.code || "unknown",
+        requestId: error.requestId || "unavailable",
+        action: "Verify a sending domain and use its address in RESEND_FROM_EMAIL; test mode restricts recipients to the account owner.",
+      });
+      return sendJson(response, 503, {
+        ok: false,
+        code: "resend_sender_not_verified",
+        diagnosticCode,
+        providerStatus: 403,
+        message: "Resend rejected this sender or recipient. Verify a sending domain in Resend and set RESEND_FROM_EMAIL to an address on that domain. Test mode only allows delivery to the account owner's email.",
+        retryable: false,
+      }, origin);
+    }
     console.error("Contact email delivery failed:", {
       status: Number.isInteger(error.statusCode) ? error.statusCode : "network_error",
+      providerCode: error.code || "unknown",
       requestId: error.requestId || "unavailable",
       errorType: error.name || "Error",
     });
     return sendJson(response, 502, {
       ok: false,
       code: "email_delivery_failed",
+      diagnosticCode,
+      providerStatus: Number.isInteger(error.statusCode) ? error.statusCode : null,
       message: "Your message could not be delivered right now. Please try again later.",
       retryable: true,
     }, origin);
@@ -342,7 +450,30 @@ async function handleOrder(request, response, origin) {
       return sendJson(response, 502, { ok: false, code: "order_storage_failed" }, origin);
     }
     const result = await upstream.json();
-    return sendJson(response, 201, { ok: true, order_number: result.order_number, order_id: result.id }, origin);
+    if (!result || typeof result !== "object" || Array.isArray(result)
+      || typeof result.id !== "string" || !result.id
+      || !Number.isSafeInteger(Number(result.order_number))
+      || !Array.isArray(result.items)
+      || !Number.isFinite(Number(result.total))
+      || typeof result.currency !== "string" || !result.currency) {
+      console.error("Supabase order RPC returned an unexpected response:", { status: upstream.status, responseType: result === null ? "null" : typeof result });
+      return sendJson(response, 502, { ok: false, code: "order_storage_invalid_response" }, origin);
+    }
+    const notification = await sendOrderNotification(orderInput, result, key);
+    if (!notification.sent) {
+      console.error("Saved order notification was not delivered:", {
+        status: notification.status ?? "not_configured_or_network_error",
+        providerCode: notification.code || "unknown",
+        requestId: notification.requestId || "unavailable",
+      });
+    }
+    return sendJson(response, 201, {
+      ok: true,
+      order_number: result.order_number,
+      order_id: result.id,
+      email_notification_sent: notification.sent,
+      ...(notification.sent ? {} : { email_notification_code: notification.code || "delivery_failed" }),
+    }, origin);
   } catch (error) {
     console.error("Supabase order RPC unavailable:", { errorType: error.name || "Error" });
     return sendJson(response, 502, { ok: false, code: "order_storage_failed" }, origin);
@@ -433,30 +564,11 @@ async function getAssistantShopContext() {
           };
         }
       }
-    } catch { /* Continue with the bundled catalog when neither live catalog endpoint is available. */ }
+    } catch { /* Fall through to the explicit catalog-unavailable response below. */ }
   }
 
   if (!catalog) {
-    catalog = {
-      currency: "AFN",
-      categories,
-      products: seed.products.map((item) => ({
-        id: item.id,
-        category: item.cat,
-        name: item.name,
-        description: item.desc,
-        specifications: item.specifications,
-        price: item.price,
-        oldPrice: item.old,
-        priceNote: item.note,
-        minimumQuantity: item.minQty,
-        deal: item.deal,
-        inStock: item.inStock,
-        badge: item.badge,
-        variants: item.variants,
-      })),
-      contact: { whatsapp: seed.settings?.whatsapp || "" },
-    };
+    throw Object.assign(new Error("assistant_catalog_unavailable"), { code: "assistant_catalog_unavailable" });
   }
 
   assistantCatalogCache = JSON.stringify(catalog);
@@ -569,6 +681,12 @@ async function handleChat(request, response, origin) {
     }
     return sendJson(response, 200, { reply: reply.trim() }, origin);
   } catch (error) {
+    if (error.code === "assistant_catalog_unavailable") {
+      return sendJson(response, 503, {
+        error: "The store catalog is temporarily unavailable. Please try again later.",
+        code: "catalog_unavailable",
+      }, origin);
+    }
     console.error("Groq chat request failed before receiving a valid response:", {
       errorType: error.name || "Error",
       timedOut: error.name === "TimeoutError" || error.name === "AbortError",

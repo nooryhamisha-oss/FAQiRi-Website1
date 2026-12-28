@@ -147,14 +147,8 @@ function ShopPage() {
         {catalogLoading && <p className="shop-data-warning" role="status">{lang === "fa" ? "در حال بارگذاری کاتالوگ فروشگاه…" : "Loading the store catalog…"}</p>}
         {catalogError && <p className="shop-data-warning" role="alert">
           {catalogIsStale
-            ? (lang === "fa" ? "اطلاعات ذخیره‌شده نمایش داده می‌شود؛ اتصال برای دریافت تغییرات تازه برقرار نشد." : "Showing the last saved catalog. Could not connect to refresh it.")
-            : catalogError === "rpc"
-            ? (lang === "fa" ? "تابع دریافت کاتالوگ در Supabase پیدا نشد یا در دسترس نیست." : "The Supabase catalog function was not found or is unavailable.")
-            : catalogError === "response"
-            ? (lang === "fa" ? "پاسخ کاتالوگ از Supabase قابل‌خواندن نبود." : "Supabase returned an unreadable catalog response.")
-            : catalogError === "access"
-            ? (lang === "fa" ? "دسترسی کاتالوگ از طرف Supabase رد شد. مجوز RPC عمومی و تنظیمات RLS را بررسی کنید." : "Supabase denied catalog access. Check the public catalog RPC grant and RLS configuration.")
-            : (lang === "fa" ? "ارتباط با Supabase برقرار نشد. اتصال شبکه و تنظیمات پروژه را بررسی کنید." : "Could not connect to the Supabase catalog. Check the network and project configuration.")}
+            ? (lang === "fa" ? "اطلاعات ذخیره‌شده نمایش داده می‌شود؛ اتصال برای دریافت تغییرات تازه برقرار نشد." : "Showing the last saved catalog. Could not refresh it.")
+            : (lang === "fa" ? "ارتباط با Supabase برقرار نشد. اتصال شبکه و تنظیمات پروژه را بررسی کنید." : "The store catalog is temporarily unavailable. Please try again.")}
           <button type="button" className="shop-reset" onClick={retryCatalog}>{lang === "fa" ? "تلاش دوباره" : "Try again"}</button>
         </p>}
         <div className="shop-toolbar">

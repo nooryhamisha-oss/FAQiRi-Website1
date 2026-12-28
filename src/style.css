@@ -158,6 +158,6 @@ html.dark body:has(#form) {
 
 /* Use square corners and remove the cream focus ring without removing borders. */
 *, *::before, *::after { border-radius: 0 !important; }
-:focus-visible { outline: none !important; box-shadow: none !important; }
+:focus-visible { outline: 3px solid #d98243 !important; outline-offset: 3px; box-shadow: none !important; }
 .faqiri-store-root :focus { border-color: var(--line) !important; }
 .ai-assistant-composer:focus-within { border-color: var(--ai-border); box-shadow: none; }

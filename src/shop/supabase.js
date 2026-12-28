@@ -426,21 +426,29 @@ export async function setCategoryActive(category, active) {
   return updated[0];
 }
 export async function grantAdminRole(userId, roleKey) {
-  return request("/rest/v1/faqiri_user_roles", { method: "POST", body: { user_id: userId, role_key: roleKey }, admin: true, headers: { Prefer: "return=representation" } });
+  const rows = await request("/rest/v1/faqiri_user_roles", { method: "POST", body: { user_id: userId, role_key: roleKey }, admin: true, headers: { Prefer: "return=representation" } });
+  if (!rows[0]?.user_id || rows[0].role_key !== roleKey) throw new Error("admin_role_grant_response_missing");
+  return rows[0];
 }
 export async function revokeAdminRole(userId, roleKey) {
-  return request("/rest/v1/faqiri_user_roles?user_id=eq." + encodeURIComponent(userId) + "&role_key=eq." + encodeURIComponent(roleKey) + "&revoked_at=is.null", {
-    method: "PATCH", body: { revoked_at: new Date().toISOString() }, admin: true,
+  const rows = await request("/rest/v1/faqiri_user_roles?user_id=eq." + encodeURIComponent(userId) + "&role_key=eq." + encodeURIComponent(roleKey) + "&revoked_at=is.null", {
+    method: "PATCH", body: { revoked_at: new Date().toISOString() }, admin: true, headers: { Prefer: "return=representation" },
   });
+  if (!rows[0]?.revoked_at) throw new Error("admin_role_revoke_response_missing");
+  return rows[0];
 }
 export async function saveStoreSettings(settings) {
   const body = { id: 1, whatsapp: settings.whatsapp.trim(), contact_email: settings.contact_email.trim(),
     contact_phone: settings.contact_phone.trim(), hero_image: settings.hero_image.trim(), currency: settings.currency.trim() || "AFN",
     accepting_orders: Boolean(settings.accepting_orders), public_settings: settings.public_settings || {} };
-  return request("/rest/v1/faqiri_store_settings?on_conflict=id", { method: "POST", body, admin: true, headers: { Prefer: "resolution=merge-duplicates,return=representation" } });
+  const rows = await request("/rest/v1/faqiri_store_settings?on_conflict=id", { method: "POST", body, admin: true, headers: { Prefer: "resolution=merge-duplicates,return=representation" } });
+  if (!rows[0] || rows[0].id !== 1) throw new Error("store_settings_save_response_missing");
+  return rows[0];
 }
 export async function updateOrderStatus(orderId, status) {
-  return request("/rest/v1/rpc/faqiri_update_order_status", { method: "POST", body: { order_id: orderId, next_status: status }, admin: true });
+  const result = await request("/rest/v1/rpc/faqiri_update_order_status", { method: "POST", body: { order_id: orderId, next_status: status }, admin: true });
+  if (result !== status) throw new Error("order_status_update_response_missing");
+  return result;
 }
 export async function updateOrderTracking(orderId, values) {
   return request("/rest/v1/rpc/faqiri_update_order_tracking", { method: "POST", body: { order_id: orderId, next_payment_status: values.payment_status, next_fulfillment_status: values.fulfillment_status }, admin: true });

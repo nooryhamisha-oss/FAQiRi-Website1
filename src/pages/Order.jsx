@@ -202,10 +202,11 @@ function OrderPage() {
           name: customerInfo.name, phone, province: province.en, district: customerInfo.district || "",
           address: customerInfo.address, notes: customerInfo.notes || "",
         } } }),
-      }).then((result) => {
-        if (!result.ok) throw new Error("order_save_failed");
+      }).then(async (response) => {
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || result.ok !== true) throw new Error("order_save_failed");
         try { sessionStorage.removeItem("faqiri-order-idempotency"); } catch { /* The request was saved. */ }
-        setRecordState("saved");
+        setRecordState(result.email_notification_sent ? "saved" : "email_failed");
       }).catch(() => setRecordState("failed"));
     }
     const popup = window.open(url, "_blank");
@@ -354,6 +355,7 @@ function OrderPage() {
                     {waState === "unavailable" ? <p role="alert" className="order-status order-status--error">{copy.whatsappUnavailable}</p> : null}
                     {recordState === "saving" ? <p role="status" className="order-status">{lang === "fa" ? "سفارش در حال ثبت است…" : "Saving the order…"}</p> : null}
                     {recordState === "saved" ? <p role="status" className="order-status order-status--success">{lang === "fa" ? "شمارهٔ سفارش ثبت‌شده نیز آماده است." : "Your order has also been recorded."}</p> : null}
+                    {recordState === "email_failed" ? <p role="alert" className="order-status order-status--warning">{lang === "fa" ? "سفارش در پایگاه داده ثبت شد، اما اطلاع‌رسانی ایمیلی به فروشگاه انجام نشد. لطفاً ادامهٔ سفارش را در واتساپ پیگیری کنید." : "Your order was saved, but the store email notification was not delivered. Please continue through WhatsApp."}</p> : null}
                     {recordState === "failed" ? <p role="status" className="order-status">{lang === "fa" ? "ثبت آنلاین سفارش انجام نشد؛ ادامهٔ سفارش شما در واتساپ آماده است." : "Online order storage was unavailable; your WhatsApp order is still ready."}</p> : null}
                     <button type="submit" form="order-form" className="order-submit-button" style={{ backgroundColor: dark ? "#1E8A67" : "#176B50", borderColor: dark ? "#1E8A67" : "#176B50", color: "#FFFFFF" }}>
                       <MessageCircle aria-hidden="true" />

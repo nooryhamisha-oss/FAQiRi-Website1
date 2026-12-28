@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 import { useSite } from "../site/SiteContext.jsx";
-import lightRobot from "../assets/faqiri-ai-robot-light.png";
+import lightRobot from "../assets/faqiri-ai-robot-light.webp";
 import "./AIAssistant.css";
 
 const API_BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");

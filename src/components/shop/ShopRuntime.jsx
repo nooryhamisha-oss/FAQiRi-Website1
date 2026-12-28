@@ -4,9 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { useSite } from "../../site/SiteContext.jsx";
 import { minQty } from "../../shop/pricing.js";
 import { createOrderIntent, productDetailsPath } from "../../shop/order-intent.js";
-import seed from "../../shop/seed.json";
-import { CATS } from "../../shop/data.js";
-import { fetchPublicCatalog, isSupabaseConfigured, mapSeedProduct } from "../../shop/supabase.js";
+import { fetchPublicCatalog, isSupabaseConfigured } from "../../shop/supabase.js";
 import { readCatalogCache, writeCatalogCache } from "../../shop/catalogCache.js";
 import { recordCatalogDiagnostic } from "../../shop/catalogDiagnostics.js";
 import { T } from "../../shop/i18n.js";
@@ -16,8 +14,6 @@ import "./responsive.css";
 
 const ShopContext = createContext(null);
 const initialCustomer = { zone: "", name: "", phone: "", province: "", district: "", address: "", notes: "" };
-
-const seedProducts = seed.products.map(mapSeedProduct);
 
 function sameId(left, right) {
   return String(left) === String(right);
@@ -45,11 +41,11 @@ export function ShopRuntime({ children, checkoutPage = false }) {
   const [catalogError, setCatalogError] = useState("");
   const [catalogLoading, setCatalogLoading] = useState(isSupabaseConfigured);
   const [catalogAttempt, setCatalogAttempt] = useState(0);
-  const products = isSupabaseConfigured ? (remoteCatalog?.products || []) : seedProducts;
-  const settings = isSupabaseConfigured ? (remoteCatalog?.settings || {}) : (seed.settings || {});
+  const products = remoteCatalog?.products || [];
+  const settings = remoteCatalog?.settings || {};
   const categories = remoteCatalog?.categories?.map((category) => ({
     id: category.id, icon: category.icon, name: { en: category.name_en, fa: category.name_fa || "" },
-  })) || (isSupabaseConfigured ? [] : CATS);
+  })) || [];
 
   const [cart, setCart] = useState(() => load("cart", []));
   const [customer, setCustomer] = useState(() => load("customer", initialCustomer));
@@ -59,14 +55,8 @@ export function ShopRuntime({ children, checkoutPage = false }) {
   const [toast, setToast] = useState("");
 
   useEffect(() => {
-    if (!isSupabaseConfigured) {
-      recordCatalogDiagnostic({ state: "error", phase: "configuration", endpoint: "/rest/v1/rpc/faqiri_public_catalog",
-        httpStatus: null, supabaseCode: "supabase_not_configured", message: "Supabase URL or publishable key is not configured in this build.",
-        details: "Only variable names are checked; no key value is recorded.", cacheStatus: "not_checked", cacheValid: false });
-      return undefined;
-    }
     let active = true;
-    setCatalogLoading(!remoteCatalog);
+    setCatalogLoading(isSupabaseConfigured && !remoteCatalog);
     setCatalogError("");
     let cacheState = { cacheStatus: "checking", cacheValid: false };
     const refresh = async () => {
@@ -79,6 +69,16 @@ export function ShopRuntime({ children, checkoutPage = false }) {
         setRemoteCatalog((current) => current || cached.catalog);
         setCatalogReceivedAt((current) => current || cached.savedAt || 0);
         setCatalogLoading(false);
+      }
+      if (!isSupabaseConfigured) {
+        if (!active) return;
+        setCatalogError("configuration");
+        setCatalogLoading(false);
+        recordCatalogDiagnostic({ state: "error", phase: "configuration", endpoint: "/rest/v1/rpc/faqiri_public_catalog",
+          httpStatus: null, supabaseCode: "supabase_not_configured", message: "Supabase URL or publishable key is not configured in this build.",
+          details: "Only variable names are checked; no key value is recorded.",
+          cacheStatus: cacheState.cacheStatus, cacheValid: cacheState.cacheValid });
+        return;
       }
       try {
         const catalog = await fetchPublicCatalog(cacheState);

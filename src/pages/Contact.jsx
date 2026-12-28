@@ -85,9 +85,9 @@ export default function Contact() {
         });
         const result = await response.json().catch(() => ({}));
         if (!response.ok || result.ok !== true) {
-          if (response.status >= 500 && attempt < MAX_ATTEMPTS - 1) continue;
+          if (result.retryable !== false && response.status >= 500 && attempt < MAX_ATTEMPTS - 1) continue;
           setStatus("failed");
-          setFormError(response.status >= 500 ? t.contactFailed : (result.message || t.contactInvalid));
+          setFormError(response.status >= 500 && result.retryable !== false ? t.contactFailed : (result.message || t.contactInvalid));
           return;
         }
         form.reset();
